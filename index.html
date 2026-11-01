@@ -1,1729 +1,2738 @@
 <!DOCTYPE html>
 <html lang="id">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio Bagus Untoro - IT Leader & Full-Stack Developer">
-    <meta name="keywords" content="Bagus Untoro, IT Leader, Full-Stack Developer, Web Developer, Mobile Developer">
-    <meta name="author" content="Bagus Untoro">
-    <title>Bagus Untoro - IT Leader & Full-Stack Developer</title>
-
-    <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- AOS Animation -->
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
-        rel="stylesheet">
-
-    <link rel="stylesheet" href="style.css">
-</head>
-
-<body>
-    <audio id="musik" loop>
-        <source src="manusia_kuat.mp3" type="audio/mp3">
-        Browser Anda tidak mendukung pemutar audio.
-    </audio>
-    <!-- Loading Screen -->
-    <div class="loader" id="loader">
-        <div class="loader-circle"></div>
-        <div class="loader-text">Memuat Portfolio...</div>
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="Portfolio Bagus Untoro - IT Leader &amp; Full-Stack Developer" name="description"/>
+  <meta content="Bagus Untoro, IT Leader, Full-Stack Developer, Web Developer, Mobile Developer" name="keywords"/>
+  <meta content="Bagus Untoro" name="author"/>
+  <title>
+   Bagus Untoro - IT Leader &amp; Full-Stack Developer
+  </title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <a class="skip-link" href="#main">
+   Langsung ke konten
+  </a>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+   <div class="container">
+    <a class="navbar-brand" href="#home">
+     <span class="brand-mark">
+      bu
+      <span>
+       .
+      </span>
+     </span>
+     <span class="brand-name">
+      Bagus Untoro
+     </span>
+    </a>
+    <button aria-controls="navbarNav" aria-expanded="false" aria-label="Buka navigasi" class="navbar-toggler" data-bs-target="#navbarNav" data-bs-toggle="collapse" type="button">
+     <span class="navbar-toggler-icon">
+     </span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+     <ul class="navbar-nav ms-auto">
+      <li class="nav-item">
+       <a class="nav-link" href="#home">
+        Beranda
+       </a>
+      </li>
+      <li class="nav-item">
+       <a class="nav-link" href="#projects">
+        Proyek
+       </a>
+      </li>
+      <li class="nav-item">
+       <a class="nav-link" href="#experience">
+        Pengalaman
+       </a>
+      </li>
+      <li class="nav-item">
+       <a class="nav-link" href="#skills">
+        Keahlian
+       </a>
+      </li>
+      <li class="nav-item">
+       <a class="nav-link" href="#papers-seminars">
+        Publikasi
+       </a>
+      </li>
+      <li class="nav-item">
+       <a class="nav-link" href="#contact">
+        Kontak
+       </a>
+      </li>
+      <li class="nav-item">
+       <button aria-label="Ubah tema warna" class="dark-mode-toggle" id="darkModeToggle">
+        <i class="fas fa-moon">
+        </i>
+       </button>
+      </li>
+     </ul>
     </div>
-
-    <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg fixed-top">
-        <div class="container">
-            <a class="navbar-brand" href="#">Bagus Untoro</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item">
-                        <a class="nav-link" href="#home">Beranda</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#experience">Pengalaman</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#skills">Keahlian</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#projects">Proyek</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#papers-seminars">Pengabdian</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#contact">Kontak</a>
-                    </li>
-                    <li class="nav-item">
-                        <button class="dark-mode-toggle" id="darkModeToggle">
-                            <i class="fas fa-moon"></i>
-                        </button>
-                    </li>
-                </ul>
-            </div>
+   </div>
+  </nav>
+  <main id="main">
+   <section class="hero" id="home">
+    <div class="container hero-grid">
+     <div class="hero-content">
+      <p class="eyebrow">
+       <span class="status-dot">
+       </span>
+       DEVELOPER · LEADER · EDUCATOR
+      </p>
+      <h1>
+       Bagus Untoro
+       <span class="hero-role">
+        Software Developer &amp; Tech Educator
+       </span>
+      </h1>
+      <p class="hero-intro">
+       Saya mengembangkan aplikasi web dan mobile, memimpin tim pengembangan, serta mengisi pelatihan dan seminar IT.
+      </p>
+      <div class="hero-actions">
+       <a class="btn btn-primary" href="#projects">
+        Jelajahi proyek
+        <span aria-hidden="true">
+         ↗
+        </span>
+       </a>
+       <a class="text-link" href="#contact">
+        Mari berdiskusi
+        <span aria-hidden="true">
+         ↗
+        </span>
+       </a>
+      </div>
+      <div class="hero-footnote">
+       <span>
+        BERBASIS DI
+       </span>
+       <span>
+        Sumenep, Jawa Timur · Indonesia
+       </span>
+      </div>
+     </div>
+     <div class="portrait-panel">
+      <div class="portrait-label">
+       <span>
+        BAGUS UNTORO
+       </span>
+       <span aria-hidden="true">
+        ↗
+       </span>
+      </div>
+      <div class="portrait-frame">
+       <img alt="Bagus Untoro mengenakan jas hitam" fetchpriority="high" height="703" src="img/profile-cutout.png" width="703"/>
+      </div>
+      <div class="portrait-caption">
+       <div>
+        <strong>
+         Bagus Untoro
+        </strong>
+        <span>
+         IT Leader &amp; Full-Stack Developer
+        </span>
+       </div>
+       <a aria-label="LinkedIn Bagus Untoro" href="https://www.linkedin.com/in/bagus-itdev" rel="noopener noreferrer" target="_blank">
+        <i aria-hidden="true" class="fab fa-linkedin-in">
+        </i>
+       </a>
+      </div>
+     </div>
+    </div>
+   </section>
+   <div class="expertise-strip">
+    <div class="container">
+     <span>
+      FULL-STACK DEVELOPMENT
+     </span>
+     <span aria-hidden="true">
+      ✳
+     </span>
+     <span>
+      TECH LEADERSHIP
+     </span>
+     <span aria-hidden="true">
+      ✳
+     </span>
+     <span>
+      DATA &amp; ANALYTICS
+     </span>
+     <span aria-hidden="true">
+      ✳
+     </span>
+     <span>
+      TECH EDUCATION
+     </span>
+    </div>
+   </div>
+   <section class="about-section" id="about">
+    <div class="container about-grid">
+     <figure class="about-portrait">
+      <div class="about-portrait-art">
+       <span aria-hidden="true" class="about-orbit">
+       </span>
+       <img alt="Bagus Untoro tersenyum dengan tangan terbuka" decoding="async" height="1024" loading="lazy" src="img/about-bagus.png" width="1536"/>
+      </div>
+      <figcaption>
+       <span class="about-signature">
+        Bagus Untoro
+        <span>
+         .
+        </span>
+       </span>
+       <span>
+        Developer sehari-hari.
+        <br/>
+        Berbagi ilmu di sela kesibukan.
+       </span>
+      </figcaption>
+     </figure>
+     <div class="about-copy">
+      <p aria-hidden="true" class="eyebrow">
+       01
+      </p>
+      <h2>
+       Tentang Saya
+      </h2>
+      <p>
+       Saya Bagus, software developer yang sehari-hari mengerjakan aplikasi web dan mobile. Pekerjaan saya mencakup perancangan sistem, pengembangan, hingga deployment, dengan perhatian pada performa dan kemudahan penggunaan.
+      </p>
+      <p>
+       Di luar pekerjaan, saya rutin mengisi seminar dan pelatihan IT. Saya senang membagikan pengalaman praktik, berdiskusi, dan membantu peserta memahami cara kerja teknologi.
+      </p>
+      <div aria-label="Bidang kegiatan" class="about-focus">
+       <span>
+        <i aria-hidden="true" class="fas fa-code">
+        </i>
+        Web &amp; Mobile
+       </span>
+       <span>
+        <i aria-hidden="true" class="fas fa-users">
+        </i>
+        Team Leadership
+       </span>
+       <span>
+        <i aria-hidden="true" class="fas fa-chalkboard-teacher">
+        </i>
+        Tech Education
+       </span>
+      </div>
+      <a class="text-link" href="#experience">
+       Kenali perjalanan saya
+       <span aria-hidden="true">
+        ↘
+       </span>
+      </a>
+     </div>
+    </div>
+   </section>
+   <section class="bg-light" id="projects">
+    <div class="container">
+     <div class="section-heading">
+      <p aria-hidden="true" class="eyebrow">
+       02
+      </p>
+      <h2>
+       Proyek
+      </h2>
+      <p>
+       Beberapa aplikasi yang pernah saya kerjakan.
+      </p>
+     </div>
+     <div class="row g-4">
+      <!-- Project 1 -->
+      <div class="col-md-6 col-lg-4">
+       <div class="project-card">
+        <div class="project-img">
+         <i class="fas fa-vote-yea">
+         </i>
+         <span class="project-number">
+          01 / SELECTED WORK
+         </span>
+         <span aria-hidden="true" class="project-symbol">
+          ↗
+         </span>
         </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="container">
-            <div class="row align-items-center min-vh-100">
-                <div class="col-lg-6 hero-content" data-aos="fade-right">
-                    <div class="profile-img-container">
-                        <img src="img/profile.png" alt="Bagus Untoro" class="profile-img">
-                    </div>
-                    <h1>Bagus Untoro</h1>
-                    <p class="lead">IT Leader | Full-Stack Web & Mobile Developer | Tech Educator</p>
-                    <div class="social-links">
-                        <a href="tel:+6281907150504"><i class="fas fa-phone"></i></a>
-                        <a href="mailto:untorobagus65@gmail.com"><i class="fas fa-envelope"></i></a>
-                        <a href="https://www.linkedin.com/in/bagus-itdev" target="_blank"><i
-                                class="fab fa-linkedin"></i></a>
-                        <a href="#" target="_blank"><i class="fab fa-github"></i></a>
-                    </div>
-                </div>
-                <div class="col-lg-6" data-aos="fade-left">
-                    <div class="hero-description">
-                        <h3 class="mb-4">Ringkasan Profil</h3>
-                        <p>Saya berpengalaman sebagai IT Leader yang mencakup full-stack, backend, frontend web dan
-                            mobile development, UI/UX design, sistem analis dan analisis data, serta memiliki minat di
-                            dunia pendidikan. Dengan pengalaman dua tahun, saya telah memimpin dan menyelesaikan proyek
-                            penuh dari perencanaan dan arsitektur hingga deployment sekaligus memastikan integrasi,
-                            performa, dan kepuasan pengguna yang mulus di berbagai platform.</p>
-                    </div>
-                </div>
-            </div>
+        <div class="project-content">
+         <h4>
+          E-Voting Blockchain
+         </h4>
+         <p>
+          Aplikasi multi-platform voting menggunakan teknologi blockchain untuk integritas voting
+         </p>
+         <div>
+          <span class="project-tag">
+           Blockchain
+          </span>
+          <span class="project-tag">
+           Web
+          </span>
+          <span class="project-tag">
+           Mobile
+          </span>
+         </div>
         </div>
-    </section>
-
-    <!-- Experience Section -->
-    <section id="experience" class="bg-light">
-        <div class="container">
-            <h2 class="section-title text-center" data-aos="fade-up">Pengalaman Kerja</h2>
-            <div class="timeline">
-                <!-- Experience 1 -->
-                <div class="timeline-item" data-aos="fade-right">
-                    <div class="timeline-content">
-                        <span class="timeline-date">Agustus 2025 - Sekarang</span>
-                        <h4>Software Developer</h4>
-                        <h5>PT Rahadhyan Integrasi Nusantara</h5>
-                        <ul>
-                            <li>
-                                <strong>Pengembangan API:</strong> Mengembangkan dan memelihara kontrak API menggunakan
+       </div>
+      </div>
+      <!-- Project 2 -->
+      <div class="col-md-6 col-lg-4">
+       <div class="project-card">
+        <div class="project-img">
+         <i class="fas fa-shield-alt">
+         </i>
+         <span class="project-number">
+          02 / SELECTED WORK
+         </span>
+         <span aria-hidden="true" class="project-symbol">
+          ↗
+         </span>
+        </div>
+        <div class="project-content">
+         <h4>
+          SMS TNI AU
+         </h4>
+         <p>
+          Sistem manajemen keamanan untuk Markas Besar TNI Angkatan Udara
+         </p>
+         <div>
+          <span class="project-tag">
+           Security
+          </span>
+          <span class="project-tag">
+           Web
+          </span>
+          <span class="project-tag">
+           Government
+          </span>
+         </div>
+        </div>
+       </div>
+      </div>
+      <!-- Project 3 -->
+      <div class="col-md-6 col-lg-4">
+       <div class="project-card">
+        <div class="project-img">
+         <i class="fas fa-chart-line">
+         </i>
+         <span class="project-number">
+          03 / SELECTED WORK
+         </span>
+         <span aria-hidden="true" class="project-symbol">
+          ↗
+         </span>
+        </div>
+        <div class="project-content">
+         <h4>
+          Survey App Disparekraf
+         </h4>
+         <p>
+          Aplikasi survei pariwisata untuk DKI Jakarta dengan analisis data real-time
+         </p>
+         <div>
+          <span class="project-tag">
+           Data Analysis
+          </span>
+          <span class="project-tag">
+           Mobile
+          </span>
+          <span class="project-tag">
+           Government
+          </span>
+         </div>
+        </div>
+       </div>
+      </div>
+      <!-- Project 4 -->
+      <div class="col-md-6 col-lg-4">
+       <div class="project-card">
+        <div class="project-img">
+         <i class="fas fa-robot">
+         </i>
+         <span class="project-number">
+          04 / SELECTED WORK
+         </span>
+         <span aria-hidden="true" class="project-symbol">
+          ↗
+         </span>
+        </div>
+        <div class="project-content">
+         <h4>
+          Alicornbot
+         </h4>
+         <p>
+          Aplikasi robot trader membership dengan AI untuk prediksi pasar
+         </p>
+         <div>
+          <span class="project-tag">
+           AI
+          </span>
+          <span class="project-tag">
+           Mobile
+          </span>
+          <span class="project-tag">
+           Fintech
+          </span>
+         </div>
+        </div>
+       </div>
+      </div>
+      <!-- Project 5 -->
+      <div class="col-md-6 col-lg-4">
+       <div class="project-card">
+        <div class="project-img">
+         <i class="fas fa-graduation-cap">
+         </i>
+         <span class="project-number">
+          05 / SELECTED WORK
+         </span>
+         <span aria-hidden="true" class="project-symbol">
+          ↗
+         </span>
+        </div>
+        <div class="project-content">
+         <h4>
+          Ketong Baca
+         </h4>
+         <p>
+          Platform pembelajaran berbasis web dan mobile untuk siswa SD-SMA
+         </p>
+         <div>
+          <span class="project-tag">
+           Education
+          </span>
+          <span class="project-tag">
+           Web
+          </span>
+          <span class="project-tag">
+           Mobile
+          </span>
+         </div>
+        </div>
+       </div>
+      </div>
+      <!-- Project 6 -->
+      <div class="col-md-6 col-lg-4">
+       <div class="project-card">
+        <div class="project-img">
+         <i class="fas fa-receipt">
+         </i>
+         <span class="project-number">
+          06 / SELECTED WORK
+         </span>
+         <span aria-hidden="true" class="project-symbol">
+          ↗
+         </span>
+        </div>
+        <div class="project-content">
+         <h4>
+          Siapp Bapenda
+         </h4>
+         <p>
+          Aplikasi mobile pembayaran pajak untuk BAPENDA Jawa Timur
+         </p>
+         <div>
+          <span class="project-tag">
+           Fintech
+          </span>
+          <span class="project-tag">
+           Mobile
+          </span>
+          <span class="project-tag">
+           Government
+          </span>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section class="bg-light" id="experience">
+    <div class="container">
+     <div class="section-heading">
+      <p aria-hidden="true" class="eyebrow">
+       03
+      </p>
+      <h2>
+       Pengalaman Kerja
+      </h2>
+      <p>
+       Riwayat pekerjaan, mengajar, dan menjadi pemateri.
+      </p>
+     </div>
+     <div class="timeline">
+      <!-- Experience 1 -->
+      <!-- Experience 1 -->
+      <!-- Experience 2 -->
+      <!-- Experience 3 -->
+      <!-- Experience 4 -->
+      <div class="timeline-item current-role">
+       <div class="timeline-content">
+        <span class="timeline-date">
+         Agustus 2025 - Sekarang
+         <span class="experience-status">
+          Pekerjaan utama
+         </span>
+        </span>
+        <h4>
+         Software Developer
+        </h4>
+        <h5>
+         PT Rahadhyan Integrasi Nusantara
+        </h5>
+        <details class="experience-details">
+         <summary>
+          Lihat kontribusi &amp; tanggung jawab
+         </summary>
+         <ul>
+          <li>
+           <strong>
+            Pengembangan API:
+           </strong>
+           Mengembangkan dan memelihara kontrak API menggunakan
                                 standar OpenAPI (Swagger) untuk memfasilitasi komunikasi yang lancar antar tim.
                                 Memastikan dokumentasi yang jelas dan konsistensi pada berbagai endpoint API, sehingga
                                 meningkatkan kolaborasi tim dan mengurangi masalah integrasi.
-                            </li>
-                            <li>
-                                <strong>Arsitektur Microservice:</strong> Merancang, membangun, dan mengelola API
+          </li>
+          <li>
+           <strong>
+            Arsitektur Microservice:
+           </strong>
+           Merancang, membangun, dan mengelola API
                                 berbasis microservice menggunakan Node.js dan Express untuk memastikan modularitas dan
                                 skalabilitas sistem. Mengintegrasikan MongoDB dan PostgreSQL untuk penyimpanan serta
                                 pengambilan data yang efisien guna mengoptimalkan performa sistem.
-                            </li>
-                            <li>
-                                <strong>Deployment & CI/CD:</strong> Memimpin proses deployment aplikasi menggunakan
+          </li>
+          <li>
+           <strong>
+            Deployment &amp; CI/CD:
+           </strong>
+           Memimpin proses deployment aplikasi menggunakan
                                 Docker untuk containerization serta menyiapkan pipeline CI/CD melalui GitLab CI guna
                                 mengotomatisasi proses testing, build, dan deployment. Berhasil mengurangi waktu
                                 deployment hingga 30% dan meningkatkan reliabilitas sistem.
-                            </li>
-                            <li>
-                                <strong>Kolaborasi Lintas Tim:</strong> Bekerja sama secara erat dengan tim QA dan
+          </li>
+          <li>
+           <strong>
+            Kolaborasi Lintas Tim:
+           </strong>
+           Bekerja sama secara erat dengan tim QA dan
                                 Frontend dalam proses debugging, testing, dan peningkatan performa API. Melakukan code
                                 review secara rutin serta menerapkan optimasi performa yang berhasil mengurangi waktu
                                 respons hingga 20%.
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-                <!-- Experience 1 -->
-                <div class="timeline-item" data-aos="fade-right">
-                    <div class="timeline-content">
-                        <span class="timeline-date">Maret 2024 - Agustus 2025</span>
-                        <h4>IT Leader</h4>
-                        <h5>PT Instinc Technology Solution</h5>
-                        <ul>
-                            <li>
-                                <strong>Kepemimpinan Tim Lintas Fungsi:</strong> Memimpin tim lintas fungsi yang terdiri
+          </li>
+         </ul>
+        </details>
+       </div>
+      </div>
+      <div class="timeline-item">
+       <div class="timeline-content">
+        <span class="timeline-date">
+         Maret 2024 - Agustus 2025
+        </span>
+        <h4>
+         IT Leader
+        </h4>
+        <h5>
+         PT Instinc Technology Solution
+        </h5>
+        <details class="experience-details">
+         <summary>
+          Lihat kontribusi &amp; tanggung jawab
+         </summary>
+         <ul>
+          <li>
+           <strong>
+            Kepemimpinan Tim Lintas Fungsi:
+           </strong>
+           Memimpin tim lintas fungsi yang terdiri
                                 dari developer, designer, dan QA engineer dalam lingkungan Agile untuk memastikan proyek
                                 selesai tepat waktu dan sesuai ruang lingkup. Berhasil meningkatkan produktivitas tim
                                 sebesar 20% dan mengurangi keterlambatan proyek hingga 15%.
-                            </li>
-                            <li>
-                                <strong>Perancangan Arsitektur Sistem:</strong> Merancang dan mengimplementasikan
+          </li>
+          <li>
+           <strong>
+            Perancangan Arsitektur Sistem:
+           </strong>
+           Merancang dan mengimplementasikan
                                 arsitektur sistem yang scalable, aman, dan berkinerja tinggi sesuai dengan tujuan
                                 bisnis. Meningkatkan performa sistem sebesar 30% dengan mengoptimalkan penggunaan
                                 resource serta memastikan keandalan jangka panjang.
-                            </li>
-                            <li>
-                                <strong>Manajemen Proyek Agile:</strong> Mengelola beberapa proyek Agile (Scrum/Kanban)
+          </li>
+          <li>
+           <strong>
+            Manajemen Proyek Agile:
+           </strong>
+           Mengelola beberapa proyek Agile (Scrum/Kanban)
                                 dengan menyederhanakan siklus sprint dan prioritas tugas. Berhasil mengurangi waktu
                                 delivery hingga 25% sambil tetap menjaga kualitas rilis yang konsisten dan tinggi.
-                            </li>
-                            <li>
-                                <strong>Mentoring & Pengembangan Tim:</strong> Membimbing developer junior dan membangun
+          </li>
+          <li>
+           <strong>
+            Mentoring &amp; Pengembangan Tim:
+           </strong>
+           Membimbing developer junior dan membangun
                                 budaya kerja yang mendukung pembelajaran berkelanjutan serta penerapan best practice.
                                 Meningkatkan semangat tim sebesar 40% dan kualitas kode melalui kepatuhan yang lebih
                                 baik terhadap standar pengembangan.
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Experience 2 -->
-                <div class="timeline-item" data-aos="fade-left">
-                    <div class="timeline-content">
-                        <span class="timeline-date">Januari 2024 - Agustus 2025</span>
-                        <h4>Tech Educator</h4>
-                        <h5>SMK Annuqayah</h5>
-                        <ul>
-                            <li>
-                                <strong>Pengajaran Teknologi Layanan Jaringan:</strong> Merancang dan menyampaikan
+          </li>
+         </ul>
+        </details>
+       </div>
+      </div>
+      <div class="timeline-item">
+       <div class="timeline-content">
+        <span class="timeline-date">
+         Januari 2024 - Agustus 2025
+        </span>
+        <h4>
+         Tech Educator
+        </h4>
+        <h5>
+         SMK Annuqayah
+        </h5>
+        <details class="experience-details">
+         <summary>
+          Lihat kontribusi &amp; tanggung jawab
+         </summary>
+         <ul>
+          <li>
+           <strong>
+            Pengajaran Teknologi Layanan Jaringan:
+           </strong>
+           Merancang dan menyampaikan
                                 pembelajaran praktik teknologi layanan jaringan (TLJ) untuk jurusan Teknik Komputer dan
                                 Jaringan (TKJ), termasuk konfigurasi LAN/WAN, protokol jaringan, dan troubleshooting
                                 infrastruktur. Berhasil meningkatkan kemampuan teknis siswa hingga 30%.
-                            </li>
-                            <li>
-                                <strong>Manajemen Kelas:</strong> Mengelola kelas berisi 20–30 siswa dengan menciptakan
+          </li>
+          <li>
+           <strong>
+            Manajemen Kelas:
+           </strong>
+           Mengelola kelas berisi 20–30 siswa dengan menciptakan
                                 lingkungan belajar yang kolaboratif dan interaktif. Melalui partisipasi aktif dan
                                 dukungan individual, tingkat keterlibatan serta penyelesaian pembelajaran siswa
                                 meningkat sebesar 20%.
-                            </li>
-                            <li>
-                                <strong>Pengembangan Proyek Praktik:</strong> Mengembangkan dan menerapkan proyek serta
+          </li>
+          <li>
+           <strong>
+            Pengembangan Proyek Praktik:
+           </strong>
+           Mengembangkan dan menerapkan proyek serta
                                 latihan jaringan berbasis praktik nyata agar siswa mampu menerapkan keterampilan mereka
                                 dalam konteks industri. Sebanyak 70% siswa berhasil memperoleh kesempatan magang atau
                                 pekerjaan entry-level di bidang jaringan setelah lulus.
-                            </li>
-                            <li>
-                                <strong>Bimbingan Karier & Pengembangan Portofolio:</strong> Memberikan dukungan dalam
+          </li>
+          <li>
+           <strong>
+            Bimbingan Karier &amp; Pengembangan Portofolio:
+           </strong>
+           Memberikan dukungan dalam
                                 bimbingan karier dan pengembangan portofolio untuk mempersiapkan siswa menghadapi dunia
                                 kerja maupun pendidikan lanjutan. Upaya ini berkontribusi pada 60% lulusan melanjutkan
                                 pendidikan tinggi di bidang jaringan dan teknologi informasi.
-                            </li>
-                            <li>
-                                <strong>Evaluasi Berbasis Proyek:</strong> Merancang dan menilai evaluasi berbasis
+          </li>
+          <li>
+           <strong>
+            Evaluasi Berbasis Proyek:
+           </strong>
+           Merancang dan menilai evaluasi berbasis
                                 proyek dengan memberikan umpan balik yang konstruktif agar siswa dapat terus berkembang.
                                 Pendekatan ini menghasilkan peningkatan performa siswa sebesar 18% pada penilaian
                                 teknis.
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Experience 3 -->
-                <div class="timeline-item" data-aos="fade-right">
-                    <div class="timeline-content">
-                        <span class="timeline-date">Juni 2024 - November 2024</span>
-                        <h4>Data Analyst</h4>
-                        <h5>Survei Pariwisata Disparekraf DKI Jakarta</h5>
-                        <ul>
-                            <li>
-                                <strong>Analisis Data Survei Pariwisata:</strong> Menganalisis data survei berskala
+          </li>
+         </ul>
+        </details>
+       </div>
+      </div>
+      <div class="timeline-item">
+       <div class="timeline-content">
+        <span class="timeline-date">
+         Juni 2024 - November 2024
+        </span>
+        <h4>
+         Data Analyst
+        </h4>
+        <h5>
+         Survei Pariwisata Disparekraf DKI Jakarta
+        </h5>
+        <details class="experience-details">
+         <summary>
+          Lihat kontribusi &amp; tanggung jawab
+         </summary>
+         <ul>
+          <li>
+           <strong>
+            Analisis Data Survei Pariwisata:
+           </strong>
+           Menganalisis data survei berskala
                                 besar yang dikumpulkan dari berbagai destinasi wisata di seluruh wilayah DKI Jakarta
                                 dengan fokus pada perilaku pengunjung, tingkat kepuasan, dan tren pariwisata.
-                            </li>
-                            <li>
-                                <strong>Pengolahan & Validasi Data:</strong> Membersihkan, memproses, dan mengorganisasi
+          </li>
+          <li>
+           <strong>
+            Pengolahan &amp; Validasi Data:
+           </strong>
+           Membersihkan, memproses, dan mengorganisasi
                                 data survei mentah untuk memastikan akurasi dan konsistensi data sehingga menghasilkan
                                 insight yang relevan dan bermakna.
-                            </li>
-                            <li>
-                                <strong>Visualisasi Data & Pelaporan:</strong> Membuat laporan visual dan dashboard
+          </li>
+          <li>
+           <strong>
+            Visualisasi Data &amp; Pelaporan:
+           </strong>
+           Membuat laporan visual dan dashboard
                                 menggunakan tools visualisasi data untuk mendukung pengambilan keputusan oleh
                                 stakeholder dan pembuat kebijakan.
-                            </li>
-                            <li>
-                                <strong>Analisis Insight Pariwisata:</strong> Mengidentifikasi pola penting dan peluang
+          </li>
+          <li>
+           <strong>
+            Analisis Insight Pariwisata:
+           </strong>
+           Mengidentifikasi pola penting dan peluang
                                 peningkatan layanan pariwisata, infrastruktur, serta strategi keterlibatan pengunjung
                                 berdasarkan hasil analisis data.
-                            </li>
-                            <li>
-                                <strong>Kolaborasi Proyek:</strong> Bekerja sama dengan tim survei lapangan dan
+          </li>
+          <li>
+           <strong>
+            Kolaborasi Proyek:
+           </strong>
+           Bekerja sama dengan tim survei lapangan dan
                                 perwakilan pemerintah untuk memvalidasi keakuratan data serta memastikan keselarasan
                                 dengan tujuan proyek.
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Experience 4 -->
-                <div class="timeline-item" data-aos="fade-left">
-                    <div class="timeline-content">
-                        <span class="timeline-date">Mei 2023 - Maret 2024</span>
-                        <h4>Fullstack Developer</h4>
-                        <h5>Lumira Software House</h5>
-                        <ul>
-                            <li>
-                                <strong>Pengembangan Backend:</strong> Mengembangkan dan memelihara aplikasi sisi server
+          </li>
+         </ul>
+        </details>
+       </div>
+      </div>
+      <div class="timeline-item">
+       <div class="timeline-content">
+        <span class="timeline-date">
+         Mei 2023 - Maret 2024
+        </span>
+        <h4>
+         Fullstack Developer
+        </h4>
+        <h5>
+         Lumira Software House
+        </h5>
+        <details class="experience-details">
+         <summary>
+          Lihat kontribusi &amp; tanggung jawab
+         </summary>
+         <ul>
+          <li>
+           <strong>
+            Pengembangan Backend:
+           </strong>
+           Mengembangkan dan memelihara aplikasi sisi server
                                 yang scalable dan andal untuk memenuhi kebutuhan bisnis yang kompleks. Melakukan
                                 berbagai optimasi sistem yang berhasil meningkatkan performa hingga 30%.
-                            </li>
-                            <li>
-                                <strong>Pengembangan Frontend:</strong> Merancang dan mengimplementasikan antarmuka web
+          </li>
+          <li>
+           <strong>
+            Pengembangan Frontend:
+           </strong>
+           Merancang dan mengimplementasikan antarmuka web
                                 yang responsif dan ramah pengguna menggunakan framework JavaScript modern seperti
                                 Vue.js. Berhasil meningkatkan keterlibatan pengguna sebesar 25% dan mempercepat waktu
                                 muat halaman hingga 40%.
-                            </li>
-                            <li>
-                                <strong>Pengembangan Aplikasi Mobile:</strong> Membangun dan mengoptimalkan aplikasi
+          </li>
+          <li>
+           <strong>
+            Pengembangan Aplikasi Mobile:
+           </strong>
+           Membangun dan mengoptimalkan aplikasi
                                 mobile untuk platform iOS dan Android dengan kompatibilitas lintas platform yang
                                 optimal. Hasilnya, jumlah unduhan aplikasi dan retensi pengguna meningkat sebesar 20%.
-                            </li>
-                            <li>
-                                <strong>Manajemen Database:</strong> Mengelola dan mengoptimalkan database relasional
+          </li>
+          <li>
+           <strong>
+            Manajemen Database:
+           </strong>
+           Mengelola dan mengoptimalkan database relasional
                                 maupun NoSQL untuk meningkatkan kecepatan pengambilan data hingga 50%, sekaligus
                                 memastikan keamanan penyimpanan data dan kepatuhan terhadap standar keamanan.
-                            </li>
-                            <li>
-                                <strong>Deployment Aplikasi:</strong> Memimpin proses deployment end-to-end untuk
+          </li>
+          <li>
+           <strong>
+            Deployment Aplikasi:
+           </strong>
+           Memimpin proses deployment end-to-end untuk
                                 aplikasi web dan mobile guna memastikan peluncuran ke production berjalan lancar dengan
                                 downtime minimal (kurang dari 1%). Langkah ini meningkatkan stabilitas sistem dan
                                 kepuasan pengguna.
-                            </li>
-                            <li>
-                                <strong>Penyelesaian Proyek:</strong> Menyelesaikan 10 proyek pengembangan web dan
+          </li>
+          <li>
+           <strong>
+            Penyelesaian Proyek:
+           </strong>
+           Menyelesaikan 10 proyek pengembangan web dan
                                 mobile tepat waktu sesuai kebutuhan klien dengan menjaga kualitas kode yang tinggi serta
                                 pengalaman pengguna yang optimal.
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
+          </li>
+         </ul>
+        </details>
+       </div>
+      </div>
+     </div>
+     <div class="additional-experience">
+      <div class="experience-group-heading">
+       <h3>
+        Pengalaman Mengajar &amp; Berbicara
+       </h3>
+       <p>
+        Kegiatan sebagai trainer dan pembicara undangan.
+       </p>
+      </div>
+      <div class="timeline" id="teaching-experience">
+       <div class="timeline-item speaker-experience">
+        <div class="timeline-content">
+         <span class="timeline-date">
+          Kegiatan 2025–2026
+          <span class="experience-status">
+           Pembicara undangan
+          </span>
+         </span>
+         <h4>
+          IT Speaker
+         </h4>
+         <h5>
+          Dentech Corporation
+         </h5>
+         <p class="experience-description">
+          Menjadi pemateri undangan dalam seminar dan pelatihan pengembangan web, integrasi database, keamanan API, analisis data, dan mobile development.
+         </p>
+         <a class="text-link" href="#papers-seminars">
+          Lihat seminar &amp; dokumentasi
+          <span aria-hidden="true">
+           ↗
+          </span>
+         </a>
         </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills">
-        <div class="container">
-            <h2 class="section-title text-center" data-aos="fade-up">Keahlian</h2>
-            <div class="row g-4">
-                <!-- Backend Development -->
-                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
-                    <div class="skill-card">
-                        <div class="skill-icon">
-                            <i class="fas fa-server"></i>
-                        </div>
-                        <h4>Backend Development</h4>
-                        <div class="mb-3">
-                            <div class="progress">
-                                <div class="progress-bar" style="width: 90%" data-skill="90%"></div>
-                            </div>
-                            <small>Native Programming, Laravel, Codeigniter, Express.js</small>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Frontend Development -->
-                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
-                    <div class="skill-card">
-                        <div class="skill-icon">
-                            <i class="fas fa-laptop-code"></i>
-                        </div>
-                        <h4>Frontend Development</h4>
-                        <div class="mb-3">
-                            <div class="progress">
-                                <div class="progress-bar" style="width: 85%" data-skill="85%"></div>
-                            </div>
-                            <small>Vue.js, React.js, Next.js, Flutter</small>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Data Science -->
-                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
-                    <div class="skill-card">
-                        <div class="skill-icon">
-                            <i class="fas fa-brain"></i>
-                        </div>
-                        <h4>Data Science</h4>
-                        <div class="mb-3">
-                            <div class="progress">
-                                <div class="progress-bar" style="width: 80%" data-skill="80%"></div>
-                            </div>
-                            <small>Machine Learning, Python, Data Visualization</small>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Cloud & DevOps -->
-                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="400">
-                    <div class="skill-card">
-                        <div class="skill-icon">
-                            <i class="fas fa-cloud"></i>
-                        </div>
-                        <h4>Cloud & DevOps</h4>
-                        <div class="mb-3">
-                            <div class="progress">
-                                <div class="progress-bar" style="width: 75%" data-skill="75%"></div>
-                            </div>
-                            <small>AWS, Docker, Kubernetes, CI/CD</small>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- UI/UX Design -->
-                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="500">
-                    <div class="skill-card">
-                        <div class="skill-icon">
-                            <i class="fas fa-palette"></i>
-                        </div>
-                        <h4>UI/UX Design</h4>
-                        <div class="mb-3">
-                            <div class="progress">
-                                <div class="progress-bar" style="width: 70%" data-skill="70%"></div>
-                            </div>
-                            <small>User Research, Prototyping, Figma</small>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project Management -->
-                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="600">
-                    <div class="skill-card">
-                        <div class="skill-icon">
-                            <i class="fas fa-tasks"></i>
-                        </div>
-                        <h4>Project Management</h4>
-                        <div class="mb-3">
-                            <div class="progress">
-                                <div class="progress-bar" style="width: 85%" data-skill="85%"></div>
-                            </div>
-                            <small>Agile, Scrum, Kanban, Jira</small>
-                        </div>
-                    </div>
-                </div>
-            </div>
+       </div>
+       <div class="timeline-item speaker-experience">
+        <div class="timeline-content">
+         <span class="timeline-date">
+          Kegiatan 2025–2026
+          <span class="experience-status">
+           Pembicara undangan
+          </span>
+         </span>
+         <h4>
+          IT Speaker
+         </h4>
+         <h5>
+          Engineering Edu
+         </h5>
+         <p class="experience-description">
+          Menjadi pemateri undangan dalam seminar dan pelatihan fullstack development, database MySQL dan PHP, Python, serta analisis data.
+         </p>
+         <a class="text-link" href="#papers-seminars">
+          Lihat seminar &amp; dokumentasi
+          <span aria-hidden="true">
+           ↗
+          </span>
+         </a>
         </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects" class="bg-light">
-        <div class="container">
-            <h2 class="section-title text-center" data-aos="fade-up">Proyek Unggulan</h2>
-            <div class="row g-4">
-                <!-- Project 1 -->
-                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
-                    <div class="project-card">
-                        <div class="project-img">
-                            <i class="fas fa-vote-yea"></i>
-                        </div>
-                        <div class="project-content">
-                            <h4>E-Voting Blockchain</h4>
-                            <p>Aplikasi multi-platform voting menggunakan teknologi blockchain untuk integritas voting
-                            </p>
-                            <div>
-                                <span class="project-tag">Blockchain</span>
-                                <span class="project-tag">Web</span>
-                                <span class="project-tag">Mobile</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 2 -->
-                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
-                    <div class="project-card">
-                        <div class="project-img">
-                            <i class="fas fa-shield-alt"></i>
-                        </div>
-                        <div class="project-content">
-                            <h4>SMS TNI AU</h4>
-                            <p>Sistem manajemen keamanan untuk Markas Besar TNI Angkatan Udara</p>
-                            <div>
-                                <span class="project-tag">Security</span>
-                                <span class="project-tag">Web</span>
-                                <span class="project-tag">Government</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 3 -->
-                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
-                    <div class="project-card">
-                        <div class="project-img">
-                            <i class="fas fa-chart-line"></i>
-                        </div>
-                        <div class="project-content">
-                            <h4>Survey App Disparekraf</h4>
-                            <p>Aplikasi survei pariwisata untuk DKI Jakarta dengan analisis data real-time</p>
-                            <div>
-                                <span class="project-tag">Data Analysis</span>
-                                <span class="project-tag">Mobile</span>
-                                <span class="project-tag">Government</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 4 -->
-                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="400">
-                    <div class="project-card">
-                        <div class="project-img">
-                            <i class="fas fa-robot"></i>
-                        </div>
-                        <div class="project-content">
-                            <h4>Alicornbot</h4>
-                            <p>Aplikasi robot trader membership dengan AI untuk prediksi pasar</p>
-                            <div>
-                                <span class="project-tag">AI</span>
-                                <span class="project-tag">Mobile</span>
-                                <span class="project-tag">Fintech</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 5 -->
-                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="500">
-                    <div class="project-card">
-                        <div class="project-img">
-                            <i class="fas fa-graduation-cap"></i>
-                        </div>
-                        <div class="project-content">
-                            <h4>Ketong Baca</h4>
-                            <p>Platform pembelajaran berbasis web dan mobile untuk siswa SD-SMA</p>
-                            <div>
-                                <span class="project-tag">Education</span>
-                                <span class="project-tag">Web</span>
-                                <span class="project-tag">Mobile</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 6 -->
-                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="600">
-                    <div class="project-card">
-                        <div class="project-img">
-                            <i class="fas fa-receipt"></i>
-                        </div>
-                        <div class="project-content">
-                            <h4>Siapp Bapenda</h4>
-                            <p>Aplikasi mobile pembayaran pajak untuk BAPENDA Jawa Timur</p>
-                            <div>
-                                <span class="project-tag">Fintech</span>
-                                <span class="project-tag">Mobile</span>
-                                <span class="project-tag">Government</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+       </div>
+       <div class="timeline-item">
+        <div class="timeline-content">
+         <span class="timeline-date">
+          2026
+          <span class="experience-status">
+           Trainer
+          </span>
+         </span>
+         <h4>
+          Fullstack Developer Trainer
+         </h4>
+         <h5>
+          Jobhun Academy
+         </h5>
+         <p class="trainer-description">
+          Trainer fullstack developer di Jobhun Academy.
+         </p>
+         <button class="text-link experience-documentation" data-bs-target="#jobhunModal" data-bs-toggle="modal" type="button">
+          Lihat dokumentasi pelatihan ↗
+         </button>
         </div>
-    </section>
-
-    <!-- Certifications & Awards -->
-    <section id="certifications">
-        <div class="container">
-            <h2 class="section-title text-center" data-aos="fade-up">Sertifikasi & Penghargaan</h2>
-            <div class="row">
-                <div class="col-lg-6" data-aos="fade-right">
-                    <h3 class="mb-4">Sertifikasi Profesional</h3>
-                    <div class="certification-container">
-                        <!-- BNSP Certifications -->
-                        <div class="certification-group mb-5">
-                            <h5 class="certification-category"><i class="fas fa-award text-warning me-2"></i>BNSP (Badan
-                                Nasional Sertifikasi Profesi)</h5>
-                            <div class="row g-3">
-                                <div class="col-6">
-                                    <div class="certification-card">
-                                        <div class="certification-year">2022</div>
-                                        <div class="certification-content">
-                                            <i class="fas fa-certificate text-primary me-2"></i>
-                                            <span>Junior Web Developer</span>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-6">
-                                    <div class="certification-card">
-                                        <div class="certification-year">2023</div>
-                                        <div class="certification-content">
-                                            <i class="fas fa-certificate text-primary me-2"></i>
-                                            <span>Junior Mobile Developer</span>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-6">
-                                    <div class="certification-card">
-                                        <div class="certification-year">2023</div>
-                                        <div class="certification-content">
-                                            <i class="fas fa-certificate text-primary me-2"></i>
-                                            <span>Web Developer</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Bootcamp Certifications -->
-                        <div class="certification-group mb-5">
-                            <h5 class="certification-category"><i class="fas fa-laptop-code text-info me-2"></i>Bootcamp
-                            </h5>
-                            <div class="row g-3">
-                                <div class="col-6">
-                                    <div class="certification-card">
-                                        <div class="certification-year">2022</div>
-                                        <div class="certification-content">
-                                            <i class="fas fa-code text-primary me-2"></i>
-                                            <span>Frontend Developer</span>
-                                            <small>PT. Inosoft Trans Sistem</small>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-6">
-                                    <div class="certification-card">
-                                        <div class="certification-year">2023</div>
-                                        <div class="certification-content">
-                                            <i class="fas fa-server text-primary me-2"></i>
-                                            <span>Backend Developer</span>
-                                            <small>PT. Inosoft Trans Sistem</small>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Digital Talent Scholarship -->
-                        <div class="certification-group mb-5">
-                            <h5 class="certification-category"><i
-                                    class="fas fa-graduation-cap text-success me-2"></i>Digital Talent Scholarship</h5>
-                            <div class="row g-3">
-                                <div class="col-6">
-                                    <div class="certification-card">
-                                        <div class="certification-year">2022</div>
-                                        <div class="certification-content">
-                                            <i class="fab fa-aws text-warning me-2"></i>
-                                            <span>AWS Cloud Engineer</span>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-6">
-                                    <div class="certification-card">
-                                        <div class="certification-year">2022</div>
-                                        <div class="certification-content">
-                                            <i class="fas fa-brain text-primary me-2"></i>
-                                            <span>Machine Learning</span>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-6">
-                                    <div class="certification-card">
-                                        <div class="certification-year">2022</div>
-                                        <div class="certification-content">
-                                            <i class="fas fa-code text-primary me-2"></i>
-                                            <span>Junior Web Developer</span>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-6">
-                                    <div class="certification-card">
-                                        <div class="certification-year">2023</div>
-                                        <div class="certification-content">
-                                            <i class="fas fa-mobile-alt text-primary me-2"></i>
-                                            <span>Junior Mobile Developer</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Indosat Ooredoo Certifications -->
-                        <div class="certification-group mb-5">
-                            <h5 class="certification-category"><i
-                                    class="fas fa-broadcast-tower text-danger me-2"></i>Indosat Ooredoo (IDCAMP)</h5>
-                            <div class="row g-3">
-                                <div class="col-6">
-                                    <div class="certification-card">
-                                        <div class="certification-year">2022</div>
-                                        <div class="certification-content">
-                                            <i class="fas fa-code text-primary me-2"></i>
-                                            <span>Web Developer</span>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-6">
-                                    <div class="certification-card">
-                                        <div class="certification-year">2023</div>
-                                        <div class="certification-content">
-                                            <i class="fab fa-react text-info me-2"></i>
-                                            <span>React JS</span>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-6">
-                                    <div class="certification-card">
-                                        <div class="certification-year">2023</div>
-                                        <div class="certification-content">
-                                            <i class="fas fa-brain text-primary me-2"></i>
-                                            <span>Machine Learning</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Other Certifications -->
-                        <div class="certification-group">
-                            <h5 class="certification-category"><i
-                                    class="fas fa-certificate text-primary me-2"></i>Sertifikasi Lainnya</h5>
-                            <div class="row g-3">
-                                <div class="col-6">
-                                    <div class="certification-card">
-                                        <div class="certification-year">2022</div>
-                                        <div class="certification-content">
-                                            <i class="fab fa-google text-danger me-2"></i>
-                                            <span>Google IT Support</span>
-                                            <small>YPII</small>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-6">
-                                    <div class="certification-card">
-                                        <div class="certification-year">2023</div>
-                                        <div class="certification-content">
-                                            <i class="fas fa-laptop-code text-primary me-2"></i>
-                                            <span>Fullstack Developer</span>
-                                            <small>Surabaya Webtech</small>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-6">
-                                    <div class="certification-card">
-                                        <div class="certification-year">2023</div>
-                                        <div class="certification-content">
-                                            <i class="fas fa-code text-primary me-2"></i>
-                                            <span>Frontend Developer</span>
-                                            <small>Empower</small>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-6">
-                                    <div class="certification-card">
-                                        <div class="certification-year">2023</div>
-                                        <div class="certification-content">
-                                            <i class="fas fa-globe text-primary me-2"></i>
-                                            <span>Digital Nation Ambassador</span>
-                                            <small>Daily Social</small>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-6">
-                                    <div class="certification-card">
-                                        <div class="certification-year">2023</div>
-                                        <div class="certification-content">
-                                            <i class="fas fa-briefcase text-success me-2"></i>
-                                            <span>Wirausaha Merdeka</span>
-                                            <small>Kampus Merdeka</small>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-6">
-                                    <div class="certification-card">
-                                        <div class="certification-year">2026</div>
-                                        <div class="certification-content">
-                                            <i class="fas fa-briefcase text-success me-2"></i>
-                                            <span>FYEP (Futuremakers Youth Employability Programme)</span>
-                                            <small>Plan Indonesia Internasional</small>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-6" data-aos="fade-left">
-                    <h3 class="mb-4">Penghargaan & Paper</h3>
-                    <div class="custom-card p-4 mb-4">
-                        <h5><i class="fas fa-trophy text-warning me-2"></i>Best Response Intern In DOT</h5>
-                        <h5><i class="fas fa-trophy text-warning me-2"></i>Winner IT Preneur And Web Programming</h5>
-                        <h5><i class="fas fa-trophy text-warning me-2"></i>Group Champion Google IT Support</h5>
-                        <h5><i class="fas fa-file-alt text-info me-2"></i>Enhancing Blockchain E-Voting Privacy (SIET
-                            2024)</h5>
-                    </div>
-
-                </div>
-            </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section id="skills">
+    <div class="container">
+     <div class="section-heading">
+      <p aria-hidden="true" class="eyebrow">
+       04
+      </p>
+      <h2>
+       Keahlian
+      </h2>
+      <p>
+       Bidang teknologi yang saya gunakan dalam pekerjaan.
+      </p>
+     </div>
+     <div class="row g-4">
+      <!-- Backend Development -->
+      <div class="col-md-6 col-lg-4">
+       <div class="skill-card">
+        <div class="skill-icon">
+         <i class="fas fa-server">
+         </i>
         </div>
-    </section>
-
-    <!-- Papers & Seminars Section -->
-    <section id="papers-seminars" class="bg-light">
-        <div class="container">
-            <h2 class="section-title text-center" data-aos="fade-up">Publikasi & Seminar</h2>
-
-            <!-- Papers Subsection -->
-            <div class="mb-5">
-                <h3 class="text-center mb-4" data-aos="fade-up">Paper Ilmiah</h3>
-                <div class="row justify-content-center">
-                    <div class="col-lg-8" data-aos="fade-up">
-                        <div class="custom-card">
-                            <div class="d-flex align-items-center mb-3">
-                                <div class="icon-box bg-primary bg-gradient text-white rounded-circle p-3 me-3">
-                                    <i class="fas fa-file-alt fa-lg"></i>
-                                </div>
-                                <div>
-                                    <h5 class="mb-0">Enhancing Blockchain E-Voting Privacy and Integrity Through Voter
-                                        Anonymity and E-KTP Integration</h5>
-                                    <small class="text-muted">SIET 2024</small>
-                                </div>
-                            </div>
-                            <p class="mb-3">Paper ini membahas pengembangan sistem e-voting berbasis blockchain yang
+        <h4>
+         Backend Development
+        </h4>
+        <div class="mb-3">
+         <div class="progress">
+          <div class="progress-bar" data-skill="90%" style="width: 90%">
+          </div>
+         </div>
+         <small>
+          Native Programming, Laravel, Codeigniter, Express.js
+         </small>
+        </div>
+       </div>
+      </div>
+      <!-- Frontend Development -->
+      <div class="col-md-6 col-lg-4">
+       <div class="skill-card">
+        <div class="skill-icon">
+         <i class="fas fa-laptop-code">
+         </i>
+        </div>
+        <h4>
+         Frontend Development
+        </h4>
+        <div class="mb-3">
+         <div class="progress">
+          <div class="progress-bar" data-skill="85%" style="width: 85%">
+          </div>
+         </div>
+         <small>
+          Vue.js, React.js, Next.js, Flutter
+         </small>
+        </div>
+       </div>
+      </div>
+      <!-- Data Science -->
+      <div class="col-md-6 col-lg-4">
+       <div class="skill-card">
+        <div class="skill-icon">
+         <i class="fas fa-brain">
+         </i>
+        </div>
+        <h4>
+         Data Science
+        </h4>
+        <div class="mb-3">
+         <div class="progress">
+          <div class="progress-bar" data-skill="80%" style="width: 80%">
+          </div>
+         </div>
+         <small>
+          Machine Learning, Python, Data Visualization
+         </small>
+        </div>
+       </div>
+      </div>
+      <!-- Cloud & DevOps -->
+      <div class="col-md-6 col-lg-4">
+       <div class="skill-card">
+        <div class="skill-icon">
+         <i class="fas fa-cloud">
+         </i>
+        </div>
+        <h4>
+         Cloud &amp; DevOps
+        </h4>
+        <div class="mb-3">
+         <div class="progress">
+          <div class="progress-bar" data-skill="75%" style="width: 75%">
+          </div>
+         </div>
+         <small>
+          AWS, Docker, Kubernetes, CI/CD
+         </small>
+        </div>
+       </div>
+      </div>
+      <!-- UI/UX Design -->
+      <div class="col-md-6 col-lg-4">
+       <div class="skill-card">
+        <div class="skill-icon">
+         <i class="fas fa-palette">
+         </i>
+        </div>
+        <h4>
+         UI/UX Design
+        </h4>
+        <div class="mb-3">
+         <div class="progress">
+          <div class="progress-bar" data-skill="70%" style="width: 70%">
+          </div>
+         </div>
+         <small>
+          User Research, Prototyping, Figma
+         </small>
+        </div>
+       </div>
+      </div>
+      <!-- Project Management -->
+      <div class="col-md-6 col-lg-4">
+       <div class="skill-card">
+        <div class="skill-icon">
+         <i class="fas fa-tasks">
+         </i>
+        </div>
+        <h4>
+         Project Management
+        </h4>
+        <div class="mb-3">
+         <div class="progress">
+          <div class="progress-bar" data-skill="85%" style="width: 85%">
+          </div>
+         </div>
+         <small>
+          Agile, Scrum, Kanban, Jira
+         </small>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section id="certifications">
+    <div class="container">
+     <div class="section-heading">
+      <p aria-hidden="true" class="eyebrow">
+       05
+      </p>
+      <h2>
+       Sertifikasi &amp; Penghargaan
+      </h2>
+      <p>
+       Sertifikasi profesional dan penghargaan yang saya peroleh.
+      </p>
+     </div>
+     <div class="row">
+      <div class="col-lg-6">
+       <h3 class="mb-4">
+        Sertifikasi Profesional
+       </h3>
+       <div class="certification-container">
+        <!-- BNSP Certifications -->
+        <div class="certification-group mb-5">
+         <h5 class="certification-category">
+          <i class="fas fa-award text-warning me-2">
+          </i>
+          BNSP (Badan
+                                Nasional Sertifikasi Profesi)
+         </h5>
+         <div class="row g-3">
+          <div class="col-6">
+           <div class="certification-card">
+            <div class="certification-year">
+             2022
+            </div>
+            <div class="certification-content">
+             <i class="fas fa-certificate text-primary me-2">
+             </i>
+             <span>
+              Junior Web Developer
+             </span>
+            </div>
+           </div>
+          </div>
+          <div class="col-6">
+           <div class="certification-card">
+            <div class="certification-year">
+             2023
+            </div>
+            <div class="certification-content">
+             <i class="fas fa-certificate text-primary me-2">
+             </i>
+             <span>
+              Junior Mobile Developer
+             </span>
+            </div>
+           </div>
+          </div>
+          <div class="col-6">
+           <div class="certification-card">
+            <div class="certification-year">
+             2023
+            </div>
+            <div class="certification-content">
+             <i class="fas fa-certificate text-primary me-2">
+             </i>
+             <span>
+              Web Developer
+             </span>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <!-- Bootcamp Certifications -->
+        <div class="certification-group mb-5">
+         <h5 class="certification-category">
+          <i class="fas fa-laptop-code text-info me-2">
+          </i>
+          Bootcamp
+         </h5>
+         <div class="row g-3">
+          <div class="col-6">
+           <div class="certification-card">
+            <div class="certification-year">
+             2022
+            </div>
+            <div class="certification-content">
+             <i class="fas fa-code text-primary me-2">
+             </i>
+             <span>
+              Frontend Developer
+             </span>
+             <small>
+              PT. Inosoft Trans Sistem
+             </small>
+            </div>
+           </div>
+          </div>
+          <div class="col-6">
+           <div class="certification-card">
+            <div class="certification-year">
+             2023
+            </div>
+            <div class="certification-content">
+             <i class="fas fa-server text-primary me-2">
+             </i>
+             <span>
+              Backend Developer
+             </span>
+             <small>
+              PT. Inosoft Trans Sistem
+             </small>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <!-- Digital Talent Scholarship -->
+        <div class="certification-group mb-5">
+         <h5 class="certification-category">
+          <i class="fas fa-graduation-cap text-success me-2">
+          </i>
+          Digital Talent Scholarship
+         </h5>
+         <div class="row g-3">
+          <div class="col-6">
+           <div class="certification-card">
+            <div class="certification-year">
+             2022
+            </div>
+            <div class="certification-content">
+             <i class="fab fa-aws text-warning me-2">
+             </i>
+             <span>
+              AWS Cloud Engineer
+             </span>
+            </div>
+           </div>
+          </div>
+          <div class="col-6">
+           <div class="certification-card">
+            <div class="certification-year">
+             2022
+            </div>
+            <div class="certification-content">
+             <i class="fas fa-brain text-primary me-2">
+             </i>
+             <span>
+              Machine Learning
+             </span>
+            </div>
+           </div>
+          </div>
+          <div class="col-6">
+           <div class="certification-card">
+            <div class="certification-year">
+             2022
+            </div>
+            <div class="certification-content">
+             <i class="fas fa-code text-primary me-2">
+             </i>
+             <span>
+              Junior Web Developer
+             </span>
+            </div>
+           </div>
+          </div>
+          <div class="col-6">
+           <div class="certification-card">
+            <div class="certification-year">
+             2023
+            </div>
+            <div class="certification-content">
+             <i class="fas fa-mobile-alt text-primary me-2">
+             </i>
+             <span>
+              Junior Mobile Developer
+             </span>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <!-- Indosat Ooredoo Certifications -->
+        <div class="certification-group mb-5">
+         <h5 class="certification-category">
+          <i class="fas fa-broadcast-tower text-danger me-2">
+          </i>
+          Indosat Ooredoo (IDCAMP)
+         </h5>
+         <div class="row g-3">
+          <div class="col-6">
+           <div class="certification-card">
+            <div class="certification-year">
+             2022
+            </div>
+            <div class="certification-content">
+             <i class="fas fa-code text-primary me-2">
+             </i>
+             <span>
+              Web Developer
+             </span>
+            </div>
+           </div>
+          </div>
+          <div class="col-6">
+           <div class="certification-card">
+            <div class="certification-year">
+             2023
+            </div>
+            <div class="certification-content">
+             <i class="fab fa-react text-info me-2">
+             </i>
+             <span>
+              React JS
+             </span>
+            </div>
+           </div>
+          </div>
+          <div class="col-6">
+           <div class="certification-card">
+            <div class="certification-year">
+             2023
+            </div>
+            <div class="certification-content">
+             <i class="fas fa-brain text-primary me-2">
+             </i>
+             <span>
+              Machine Learning
+             </span>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <!-- Other Certifications -->
+        <div class="certification-group">
+         <h5 class="certification-category">
+          <i class="fas fa-certificate text-primary me-2">
+          </i>
+          Sertifikasi Lainnya
+         </h5>
+         <div class="row g-3">
+          <div class="col-6">
+           <div class="certification-card">
+            <div class="certification-year">
+             2022
+            </div>
+            <div class="certification-content">
+             <i class="fab fa-google text-danger me-2">
+             </i>
+             <span>
+              Google IT Support
+             </span>
+             <small>
+              YPII
+             </small>
+            </div>
+           </div>
+          </div>
+          <div class="col-6">
+           <div class="certification-card">
+            <div class="certification-year">
+             2023
+            </div>
+            <div class="certification-content">
+             <i class="fas fa-laptop-code text-primary me-2">
+             </i>
+             <span>
+              Fullstack Developer
+             </span>
+             <small>
+              Surabaya Webtech
+             </small>
+            </div>
+           </div>
+          </div>
+          <div class="col-6">
+           <div class="certification-card">
+            <div class="certification-year">
+             2023
+            </div>
+            <div class="certification-content">
+             <i class="fas fa-code text-primary me-2">
+             </i>
+             <span>
+              Frontend Developer
+             </span>
+             <small>
+              Empower
+             </small>
+            </div>
+           </div>
+          </div>
+          <div class="col-6">
+           <div class="certification-card">
+            <div class="certification-year">
+             2023
+            </div>
+            <div class="certification-content">
+             <i class="fas fa-globe text-primary me-2">
+             </i>
+             <span>
+              Digital Nation Ambassador
+             </span>
+             <small>
+              Daily Social
+             </small>
+            </div>
+           </div>
+          </div>
+          <div class="col-6">
+           <div class="certification-card">
+            <div class="certification-year">
+             2023
+            </div>
+            <div class="certification-content">
+             <i class="fas fa-briefcase text-success me-2">
+             </i>
+             <span>
+              Wirausaha Merdeka
+             </span>
+             <small>
+              Kampus Merdeka
+             </small>
+            </div>
+           </div>
+          </div>
+          <div class="col-6">
+           <div class="certification-card">
+            <div class="certification-year">
+             2026
+            </div>
+            <div class="certification-content">
+             <i class="fas fa-briefcase text-success me-2">
+             </i>
+             <span>
+              FYEP (Futuremakers Youth Employability Programme)
+             </span>
+             <small>
+              Plan Indonesia Internasional
+             </small>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+       </div>
+      </div>
+      <div class="col-lg-6">
+       <h3 class="mb-4">
+        Penghargaan &amp; Paper
+       </h3>
+       <div class="custom-card p-4 mb-4">
+        <h5>
+         <i class="fas fa-trophy text-warning me-2">
+         </i>
+         Best Response Intern In DOT
+        </h5>
+        <h5>
+         <i class="fas fa-trophy text-warning me-2">
+         </i>
+         Winner IT Preneur And Web Programming
+        </h5>
+        <h5>
+         <i class="fas fa-trophy text-warning me-2">
+         </i>
+         Group Champion Google IT Support
+        </h5>
+        <h5>
+         <i class="fas fa-file-alt text-info me-2">
+         </i>
+         Enhancing Blockchain E-Voting Privacy (SIET
+                            2024)
+        </h5>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section class="bg-light" id="papers-seminars">
+    <div class="container">
+     <div class="section-heading">
+      <p aria-hidden="true" class="eyebrow">
+       06
+      </p>
+      <h2>
+       Publikasi &amp; Kegiatan
+      </h2>
+      <p>
+       Paper, seminar, dan pelatihan yang saya ikuti sebagai pemateri.
+      </p>
+     </div>
+     <!-- Papers Subsection -->
+     <div class="mb-5">
+      <h3 class="text-center mb-4">
+       Publikasi Ilmiah
+      </h3>
+      <div class="row justify-content-center">
+       <div class="col-lg-8">
+        <div class="custom-card">
+         <div class="d-flex align-items-center mb-3">
+          <div class="icon-box bg-primary bg-gradient text-white rounded-circle p-3 me-3">
+           <i class="fas fa-file-alt fa-lg">
+           </i>
+          </div>
+          <div>
+           <h5 class="mb-0">
+            Enhancing Blockchain E-Voting Privacy and Integrity Through Voter
+                                        Anonymity and E-KTP Integration
+           </h5>
+           <small class="text-muted">
+            SIET 2024
+           </small>
+          </div>
+         </div>
+         <p class="mb-3">
+          Paper ini membahas pengembangan sistem e-voting berbasis blockchain yang
                                 mengintegrasikan anonimitas pemilih dengan E-KTP untuk meningkatkan privasi dan
-                                integritas dalam proses pemungutan suara elektronik.</p>
-                            <div class="d-flex justify-content-between align-items-center">
-                                <div>
-                                    <span class="badge bg-primary me-2">Blockchain</span>
-                                    <span class="badge bg-success me-2">E-Voting</span>
-                                    <span class="badge bg-info">E-KTP Integration</span>
-                                </div>
-                                <a href="#" class="btn btn-sm btn-outline-primary">
-                                    <i class="fas fa-external-link-alt me-1"></i> Lihat Paper
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Seminars Subsection -->
-            <div>
-                <h3 class="text-center mb-4" data-aos="fade-up">Seminar & Webinar</h3>
-                <div class="row g-4">
-                    <!-- Seminar 13 -->
-                    <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="600">
-                        <div class="custom-card seminar-card h-100">
-                            <div class="seminar-img-container">
-                                <img src="img/dentech/6.png" class="seminar-img" alt="Seminar 13">
-                                <div class="seminar-overlay">
-                                    <button class="btn btn-light view-photos" data-bs-toggle="modal"
-                                        data-bs-target="#seminar13Modal">
-                                        <i class="fas fa-images me-2"></i>Lihat Foto
-                                    </button>
-                                </div>
-                            </div>
-                            <div class="card-body">
-                                <h5 class="card-title">SEMINAR NASIONAL PROGRAMMING INTEGRASI MYSQL & REACT.JS Menarik Data dari Basis Data</h5>
-                                <p class="card-text"><small class="text-muted">Dentech Corporation</small></p>
-                                <div class="d-flex justify-content-between align-items-center">
-                                    <span class="badge bg-primary">Speaker</span>
-                                    <small class="text-muted">2026</small>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Seminar 12 -->
-                    <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="600">
-                        <div class="custom-card seminar-card h-100">
-                            <div class="seminar-img-container">
-                                <img src="img/dentech/5.jpg" class="seminar-img" alt="Seminar 12">
-                                <div class="seminar-overlay">
-                                    <button class="btn btn-light view-photos" data-bs-toggle="modal"
-                                        data-bs-target="#seminar12Modal">
-                                        <i class="fas fa-images me-2"></i>Lihat Foto
-                                    </button>
-                                </div>
-                            </div>
-                            <div class="card-body">
-                                <h5 class="card-title">Training Nasional Programming Data Serve. Belajar Langsung Implementasi</h5>
-                                <p class="card-text"><small class="text-muted">Dentech Corporation</small></p>
-                                <div class="d-flex justify-content-between align-items-center">
-                                    <span class="badge bg-primary">Speaker</span>
-                                    <small class="text-muted">2026</small>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Seminar 11 -->
-                    <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="600">
-                        <div class="custom-card seminar-card h-100">
-                            <div class="seminar-img-container">
-                                <img src="img/engineering-edu/10-mei-26_1.jpg" class="seminar-img" alt="Seminar 10">
-                                <div class="seminar-overlay">
-                                    <button class="btn btn-light view-photos" data-bs-toggle="modal"
-                                        data-bs-target="#seminar11Modal">
-                                        <i class="fas fa-images me-2"></i>Lihat Foto
-                                    </button>
-                                </div>
-                            </div>
-                            <div class="card-body">
-                                <h5 class="card-title">TRAINING ANALISIS DATA Ms. EXCEL & PYTHON ANALISIS DATA
-                                    PROFESIONAL EXCEL & PYTHON.</h5>
-                                <p class="card-text"><small class="text-muted">Engineering Education</small></p>
-                                <div class="d-flex justify-content-between align-items-center">
-                                    <span class="badge bg-primary">Speaker</span>
-                                    <small class="text-muted">2026</small>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Seminar 10 -->
-                    <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="600">
-                        <div class="custom-card seminar-card h-100">
-                            <div class="seminar-img-container">
-                                <img src="img/dentech/4.jpg" class="seminar-img" alt="Seminar 10">
-                                <div class="seminar-overlay">
-                                    <button class="btn btn-light view-photos" data-bs-toggle="modal"
-                                        data-bs-target="#seminar10Modal">
-                                        <i class="fas fa-images me-2"></i>Lihat Foto
-                                    </button>
-                                </div>
-                            </div>
-                            <div class="card-body">
-                                <h5 class="card-title">National Seminar “Programming: Advanced Mobile Development”.</h5>
-                                <p class="card-text"><small class="text-muted">DenTech Corporation</small></p>
-                                <div class="d-flex justify-content-between align-items-center">
-                                    <span class="badge bg-primary">Speaker</span>
-                                    <small class="text-muted">2026</small>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Seminar 9 -->
-                    <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="600">
-                        <div class="custom-card seminar-card h-100">
-                            <div class="seminar-img-container">
-                                <img src="img/dentech/3.jpg" class="seminar-img" alt="Seminar 6">
-                                <div class="seminar-overlay">
-                                    <button class="btn btn-light view-photos" data-bs-toggle="modal"
-                                        data-bs-target="#seminar9Modal">
-                                        <i class="fas fa-images me-2"></i>Lihat Foto
-                                    </button>
-                                </div>
-                            </div>
-                            <div class="card-body">
-                                <h5 class="card-title">Seminar Nasional Data Analyst: Integrasi Excel & Python.</h5>
-                                <p class="card-text"><small class="text-muted">DenTech Corporation</small></p>
-                                <div class="d-flex justify-content-between align-items-center">
-                                    <span class="badge bg-primary">Speaker</span>
-                                    <small class="text-muted">2026</small>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Seminar 8 -->
-                    <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="600">
-                        <div class="custom-card seminar-card h-100">
-                            <div class="seminar-img-container">
-                                <img src="img/engineering-edu/jan26-1.jpeg" class="seminar-img" alt="Seminar 6">
-                                <div class="seminar-overlay">
-                                    <button class="btn btn-light view-photos" data-bs-toggle="modal"
-                                        data-bs-target="#seminar8Modal">
-                                        <i class="fas fa-images me-2"></i>Lihat Foto
-                                    </button>
-                                </div>
-                            </div>
-                            <div class="card-body">
-                                <h5 class="card-title">Seminar Nasional Basic Python Untuk Menjadi Web Developer
-                                    Profesional di Era Digital</h5>
-                                <p class="card-text"><small class="text-muted">Engineering Education</small></p>
-                                <div class="d-flex justify-content-between align-items-center">
-                                    <span class="badge bg-primary">Speaker</span>
-                                    <small class="text-muted">2026</small>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Seminar 7 -->
-                    <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="600">
-                        <div class="custom-card seminar-card h-100">
-                            <div class="seminar-img-container">
-                                <img src="img/engineering-edu/1.jpg" class="seminar-img" alt="Seminar 6">
-                                <div class="seminar-overlay">
-                                    <button class="btn btn-light view-photos" data-bs-toggle="modal"
-                                        data-bs-target="#seminar7Modal">
-                                        <i class="fas fa-images me-2"></i>Lihat Foto
-                                    </button>
-                                </div>
-                            </div>
-                            <div class="card-body">
-                                <h5 class="card-title">Dasar Praktek dan Implementasi Database MySQL Pada Aplikasi PHP
-                                </h5>
-                                <p class="card-text"><small class="text-muted">Education Engineering</small></p>
-                                <div class="d-flex justify-content-between align-items-center">
-                                    <span class="badge bg-primary">Speaker</span>
-                                    <small class="text-muted">2026</small>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Seminar 6 -->
-                    <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="600">
-                        <div class="custom-card seminar-card h-100">
-                            <div class="seminar-img-container">
-                                <img src="img/dentech/2.png" class="seminar-img" alt="Seminar 6">
-                                <div class="seminar-overlay">
-                                    <button class="btn btn-light view-photos" data-bs-toggle="modal"
-                                        data-bs-target="#seminar6Modal">
-                                        <i class="fas fa-images me-2"></i>Lihat Foto
-                                    </button>
-                                </div>
-                            </div>
-                            <div class="card-body">
-                                <h5 class="card-title">Implementing JWT Authentication & Data Encryption Using MySQL,
-                                    Laravel, JWT, and Postman</h5>
-                                <p class="card-text"><small class="text-muted">DenTech Corporation</small></p>
-                                <div class="d-flex justify-content-between align-items-center">
-                                    <span class="badge bg-primary">Speaker</span>
-                                    <small class="text-muted">2025</small>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Seminar 5 -->
-                    <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="500">
-                        <div class="custom-card seminar-card h-100">
-                            <div class="seminar-img-container">
-                                <img src="img/uinsa/2.jpeg" class="seminar-img" alt="Seminar 5">
-                                <div class="seminar-overlay">
-                                    <button class="btn btn-light view-photos" data-bs-toggle="modal"
-                                        data-bs-target="#seminar5Modal">
-                                        <i class="fas fa-images me-2"></i>Lihat Foto
-                                    </button>
-                                </div>
-                            </div>
-                            <div class="card-body">
-                                <h5 class="card-title">Fundamental Data Analyst</h5>
-                                <p class="card-text"><small class="text-muted">Universitas Islam Negeri Sunan Ampel
-                                        Surabaya</small></p>
-                                <div class="d-flex justify-content-between align-items-center">
-                                    <span class="badge bg-primary">Speaker</span>
-                                    <small class="text-muted">2025</small>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Seminar 4 -->
-                    <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
-                        <div class="custom-card seminar-card h-100">
-                            <div class="seminar-img-container">
-                                <img src="img/engineering-edu/1.jpeg" class="seminar-img" alt="Seminar 4">
-                                <div class="seminar-overlay">
-                                    <button class="btn btn-light view-photos" data-bs-toggle="modal"
-                                        data-bs-target="#seminar4Modal">
-                                        <i class="fas fa-images me-2"></i>Lihat Foto
-                                    </button>
-                                </div>
-                            </div>
-                            <div class="card-body">
-                                <h5 class="card-title">Fullstack Development Workflow</h5>
-                                <p class="card-text"><small class="text-muted">EngineeringEdu</small></p>
-                                <div class="d-flex justify-content-between align-items-center">
-                                    <span class="badge bg-primary">Speaker</span>
-                                    <small class="text-muted">2025</small>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Seminar 3 -->
-                    <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
-                        <div class="custom-card seminar-card h-100">
-                            <div class="seminar-img-container">
-                                <img src="img/dentech/1.jpg" class="seminar-img" alt="Seminar 3">
-                                <div class="seminar-overlay">
-                                    <button class="btn btn-light view-photos" data-bs-toggle="modal"
-                                        data-bs-target="#seminar3Modal">
-                                        <i class="fas fa-images me-2"></i>Lihat Foto
-                                    </button>
-                                </div>
-                            </div>
-                            <div class="card-body">
-                                <h5 class="card-title">Managing and Integrating MySQL Databases</h5>
-                                <p class="card-text"><small class="text-muted">DenTech Corporation</small></p>
-                                <div class="d-flex justify-content-between align-items-center">
-                                    <span class="badge bg-primary">Speaker</span>
-                                    <small class="text-muted">2025</small>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Seminar 2 -->
-                    <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
-                        <div class="custom-card seminar-card h-100">
-                            <div class="seminar-img-container">
-                                <img src="img/imsii/1.jpg" class="seminar-img" alt="Seminar 2">
-                                <div class="seminar-overlay">
-                                    <button class="btn btn-light view-photos" data-bs-toggle="modal"
-                                        data-bs-target="#seminar2Modal">
-                                        <i class="fas fa-images me-2"></i>Lihat Foto
-                                    </button>
-                                </div>
-                            </div>
-                            <div class="card-body">
-                                <h5 class="card-title">Learning Data Analytics: From Zero to Hero</h5>
-                                <p class="card-text"><small class="text-muted">IMSII (Ikatan Mahasiswa Sistem Informasi
-                                        Indonesia)</small></p>
-                                <div class="d-flex justify-content-between align-items-center">
-                                    <span class="badge bg-primary">Speaker</span>
-                                    <small class="text-muted">2025</small>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Seminar 1 -->
-                    <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
-                        <div class="custom-card seminar-card h-100">
-                            <div class="seminar-img-container">
-                                <img src="img/uniba/1.jpg" class="seminar-img" alt="Seminar 1">
-                                <div class="seminar-overlay">
-                                    <button class="btn btn-light view-photos" data-bs-toggle="modal"
-                                        data-bs-target="#seminar1Modal">
-                                        <i class="fas fa-images me-2"></i>Lihat Foto
-                                    </button>
-                                </div>
-                            </div>
-                            <div class="card-body">
-                                <h5 class="card-title">Innovation and Economic Opportunities in Business Digitalization
-                                </h5>
-                                <p class="card-text"><small class="text-muted">Himpunan Mahasiswa Sistem Informasi Uniba
-                                        Madura</small></p>
-                                <div class="d-flex justify-content-between align-items-center">
-                                    <span class="badge bg-primary">Speaker</span>
-                                    <small class="text-muted">2024</small>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+                                integritas dalam proses pemungutan suara elektronik.
+         </p>
+         <div class="d-flex justify-content-between align-items-center">
+          <div>
+           <span class="badge bg-primary me-2">
+            Blockchain
+           </span>
+           <span class="badge bg-success me-2">
+            E-Voting
+           </span>
+           <span class="badge bg-info">
+            E-KTP Integration
+           </span>
+          </div>
+          <a class="btn btn-sm btn-outline-primary" href="mailto:untorobagus65@gmail.com?subject=Permintaan%20paper%20E-Voting%20Blockchain">
+           <i class="fas fa-external-link-alt me-1">
+           </i>
+           Minta akses paper
+          </a>
+         </div>
         </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact-section">
-        <div class="container">
-            <h2 class="section-title text-center text-white" data-aos="fade-up">Hubungi Saya</h2>
-            <div class="row justify-content-center">
-                <div class="col-lg-8">
-                    <div class="contact-card" data-aos="fade-up">
-                        <div class="contact-info">
-                            <i class="fas fa-phone"></i>
-                            <div>
-                                <h5>Telepon</h5>
-                                <p>+62 819-0715-0504</p>
-                            </div>
-                        </div>
-                        <div class="contact-info">
-                            <i class="fas fa-envelope"></i>
-                            <div>
-                                <h5>Email</h5>
-                                <p>untorobagus65@gmail.com</p>
-                            </div>
-                        </div>
-                        <div class="contact-info">
-                            <i class="fas fa-map-marker-alt"></i>
-                            <div>
-                                <h5>Lokasi</h5>
-                                <p>Sumenep, Jawa Timur</p>
-                            </div>
-                        </div>
-                        <div class="contact-info">
-                            <i class="fab fa-linkedin"></i>
-                            <div>
-                                <h5>LinkedIn</h5>
-                                <p>linkedin.com/in/bagus-itdev</p>
-                            </div>
-                        </div>
-                        <div class="text-center mt-4">
-                            <a href="mailto:untorobagus65@gmail.com" class="btn btn-light btn-lg">
-                                <i class="fas fa-paper-plane me-2"></i>Kirim Pesan
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
+       </div>
+      </div>
+     </div>
+     <!-- Seminars Subsection -->
+     <div>
+      <h3 class="text-center mb-4">
+       Seminar &amp; Webinar
+      </h3>
+      <div class="seminar-toolbar">
+       <div aria-label="Filter penyelenggara kegiatan" class="seminar-filters" role="group">
+        <button aria-controls="seminar-grid" aria-pressed="true" class="seminar-filter active" data-filter="all" type="button">
+         Semua
+        </button>
+        <button aria-controls="seminar-grid" aria-pressed="false" class="seminar-filter" data-filter="dentech" type="button">
+         Dentech
+        </button>
+        <button aria-controls="seminar-grid" aria-pressed="false" class="seminar-filter" data-filter="engineering-edu" type="button">
+         Engineering Edu
+        </button>
+        <button aria-controls="seminar-grid" aria-pressed="false" class="seminar-filter" data-filter="jobhun" type="button">
+         Jobhun
+        </button>
+        <button aria-controls="seminar-grid" aria-pressed="false" class="seminar-filter" data-filter="offline" type="button">
+         Offline
+        </button>
+       </div>
+       <p aria-live="polite" class="seminar-count" role="status">
+        15 kegiatan
+       </p>
+      </div>
+      <div class="row g-4" id="seminar-grid">
+       <div class="col-md-6 col-lg-3 seminar-column" data-mode="online" data-organizer="jobhun">
+        <div class="custom-card seminar-card h-100">
+         <div class="seminar-img-container">
+          <img alt="Dokumentasi pelatihan Fullstack Developer di Jobhun Academy" class="seminar-img jobhun-photo" decoding="async" loading="lazy" src="img/jobhun/1.jpeg"/>
+          <div class="seminar-overlay">
+           <button class="btn btn-light view-photos" data-bs-target="#jobhunModal" data-bs-toggle="modal" type="button">
+            <i aria-hidden="true" class="fas fa-images me-2">
+            </i>
+            Lihat Foto
+           </button>
+          </div>
+         </div>
+         <div class="card-body">
+          <h5 class="card-title">
+           Fullstack Developer Training
+          </h5>
+          <div class="seminar-meta">
+           <span class="organizer-tag">
+            Jobhun Academy
+           </span>
+           <span class="format-tag format-online">
+            <i aria-hidden="true" class="fas fa-laptop">
+            </i>
+            Online
+           </span>
+          </div>
+          <div class="d-flex justify-content-between align-items-center">
+           <span class="badge bg-primary">
+            Trainer
+           </span>
+          </div>
+         </div>
         </div>
-    </section>
-
-    <!-- Modals for Seminar Photos -->
-    <!-- Seminar 1 Modal -->
-    <div class="modal fade" id="seminar1Modal" tabindex="-1" aria-labelledby="seminar1ModalLabel" aria-hidden="true">
-        <div class="modal-dialog modal-lg">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title" id="seminar1ModalLabel">Innovation and Economic Opportunities in Business
-                        Digitalization</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                </div>
-                <div class="modal-body">
-                    <div id="seminar1Carousel" class="carousel slide" data-bs-ride="carousel">
-                        <div class="carousel-indicators">
-                            <button type="button" data-bs-target="#seminar1Carousel" data-bs-slide-to="0" class="active"
-                                aria-current="true" aria-label="Slide 1"></button>
-                            <button type="button" data-bs-target="#seminar1Carousel" data-bs-slide-to="1"
-                                aria-label="Slide 2"></button>
-                        </div>
-                        <div class="carousel-inner">
-                            <div class="carousel-item active">
-                                <img src="img/uniba/1.jpg" class="d-block w-100" alt="Seminar 1 Photo 1">
-                                <div class="carousel-caption d-none d-md-block">
-                                    <p>Foto Bersama</p>
-                                </div>
-                            </div>
-                            <div class="carousel-item">
-                                <img src="img/uniba/2.jpg" class="d-block w-100" alt="Seminar 1 Photo 2">
-                                <div class="carousel-caption d-none d-md-block">
-                                    <p>Pemberian Sertifikat</p>
-                                </div>
-                            </div>
-                        </div>
-                        <button class="carousel-control-prev" type="button" data-bs-target="#seminar1Carousel"
-                            data-bs-slide="prev">
-                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Previous</span>
-                        </button>
-                        <button class="carousel-control-next" type="button" data-bs-target="#seminar1Carousel"
-                            data-bs-slide="next">
-                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Next</span>
-                        </button>
-                    </div>
-                </div>
-                <div class="modal-footer">
-                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
-                </div>
-            </div>
+       </div>
+       <div class="col-md-6 col-lg-3 seminar-column" data-mode="online" data-organizer="engineering-edu">
+        <div class="custom-card seminar-card h-100">
+         <div class="seminar-img-container">
+          <img alt="Poster Seminar Nasional Database Architect with MySQL &amp; PHP, 15 November 2026" class="seminar-img" decoding="async" loading="lazy" src="img/engineering-edu/nov26-15.jpeg"/>
+          <div class="seminar-overlay">
+           <button class="btn btn-light view-photos" data-bs-target="#seminar14Modal" data-bs-toggle="modal" type="button">
+            Lihat poster ↗
+           </button>
+          </div>
+         </div>
+         <div class="card-body">
+          <h5 class="card-title">
+           Seminar Nasional: Database Architect with MySQL &amp; PHP
+          </h5>
+          <div class="seminar-meta">
+           <span class="organizer-tag">
+            Engineering Edu
+           </span>
+           <span class="format-tag format-online">
+            <i aria-hidden="true" class="fas fa-laptop">
+            </i>
+            Online
+           </span>
+          </div>
+          <div class="d-flex justify-content-between align-items-center">
+           <span class="badge bg-primary">
+            Speaker
+           </span>
+           <small class="text-muted">
+            2026
+           </small>
+          </div>
+         </div>
         </div>
+       </div>
+       <!-- Seminar 13 -->
+       <div class="col-md-6 col-lg-3 seminar-column" data-mode="online" data-organizer="dentech">
+        <div class="custom-card seminar-card h-100">
+         <div class="seminar-img-container">
+          <img alt="Seminar 13" class="seminar-img" decoding="async" loading="lazy" src="img/dentech/6.png"/>
+          <div class="seminar-overlay">
+           <button class="btn btn-light view-photos" data-bs-target="#seminar13Modal" data-bs-toggle="modal">
+            <i class="fas fa-images me-2">
+            </i>
+            Lihat Foto
+           </button>
+          </div>
+         </div>
+         <div class="card-body">
+          <h5 class="card-title">
+           SEMINAR NASIONAL PROGRAMMING INTEGRASI MYSQL &amp; REACT.JS Menarik Data dari Basis Data
+          </h5>
+          <div class="seminar-meta">
+           <span class="organizer-tag">
+            Dentech Corporation
+           </span>
+           <span class="format-tag format-online">
+            <i aria-hidden="true" class="fas fa-laptop">
+            </i>
+            Online
+           </span>
+          </div>
+          <div class="d-flex justify-content-between align-items-center">
+           <span class="badge bg-primary">
+            Speaker
+           </span>
+           <small class="text-muted">
+            2026
+           </small>
+          </div>
+         </div>
+        </div>
+       </div>
+       <!-- Seminar 12 -->
+       <div class="col-md-6 col-lg-3 seminar-column" data-mode="online" data-organizer="dentech">
+        <div class="custom-card seminar-card h-100">
+         <div class="seminar-img-container">
+          <img alt="Seminar 12" class="seminar-img" decoding="async" loading="lazy" src="img/dentech/5.jpg"/>
+          <div class="seminar-overlay">
+           <button class="btn btn-light view-photos" data-bs-target="#seminar12Modal" data-bs-toggle="modal">
+            <i class="fas fa-images me-2">
+            </i>
+            Lihat Foto
+           </button>
+          </div>
+         </div>
+         <div class="card-body">
+          <h5 class="card-title">
+           Training Nasional Programming Data Serve. Belajar Langsung Implementasi
+          </h5>
+          <div class="seminar-meta">
+           <span class="organizer-tag">
+            Dentech Corporation
+           </span>
+           <span class="format-tag format-online">
+            <i aria-hidden="true" class="fas fa-laptop">
+            </i>
+            Online
+           </span>
+          </div>
+          <div class="d-flex justify-content-between align-items-center">
+           <span class="badge bg-primary">
+            Speaker
+           </span>
+           <small class="text-muted">
+            2026
+           </small>
+          </div>
+         </div>
+        </div>
+       </div>
+       <!-- Seminar 11 -->
+       <div class="col-md-6 col-lg-3 seminar-column" data-mode="online" data-organizer="engineering-edu">
+        <div class="custom-card seminar-card h-100">
+         <div class="seminar-img-container">
+          <img alt="Seminar 10" class="seminar-img" decoding="async" loading="lazy" src="img/engineering-edu/10-mei-26_1.jpg"/>
+          <div class="seminar-overlay">
+           <button class="btn btn-light view-photos" data-bs-target="#seminar11Modal" data-bs-toggle="modal">
+            <i class="fas fa-images me-2">
+            </i>
+            Lihat Foto
+           </button>
+          </div>
+         </div>
+         <div class="card-body">
+          <h5 class="card-title">
+           TRAINING ANALISIS DATA Ms. EXCEL &amp; PYTHON ANALISIS DATA
+                                    PROFESIONAL EXCEL &amp; PYTHON.
+          </h5>
+          <div class="seminar-meta">
+           <span class="organizer-tag">
+            Engineering Edu
+           </span>
+           <span class="format-tag format-online">
+            <i aria-hidden="true" class="fas fa-laptop">
+            </i>
+            Online
+           </span>
+          </div>
+          <div class="d-flex justify-content-between align-items-center">
+           <span class="badge bg-primary">
+            Speaker
+           </span>
+           <small class="text-muted">
+            2026
+           </small>
+          </div>
+         </div>
+        </div>
+       </div>
+       <!-- Seminar 10 -->
+       <div class="col-md-6 col-lg-3 seminar-column" data-mode="online" data-organizer="dentech">
+        <div class="custom-card seminar-card h-100">
+         <div class="seminar-img-container">
+          <img alt="Seminar 10" class="seminar-img" decoding="async" loading="lazy" src="img/dentech/4.jpg"/>
+          <div class="seminar-overlay">
+           <button class="btn btn-light view-photos" data-bs-target="#seminar10Modal" data-bs-toggle="modal">
+            <i class="fas fa-images me-2">
+            </i>
+            Lihat Foto
+           </button>
+          </div>
+         </div>
+         <div class="card-body">
+          <h5 class="card-title">
+           National Seminar “Programming: Advanced Mobile Development”.
+          </h5>
+          <div class="seminar-meta">
+           <span class="organizer-tag">
+            Dentech Corporation
+           </span>
+           <span class="format-tag format-online">
+            <i aria-hidden="true" class="fas fa-laptop">
+            </i>
+            Online
+           </span>
+          </div>
+          <div class="d-flex justify-content-between align-items-center">
+           <span class="badge bg-primary">
+            Speaker
+           </span>
+           <small class="text-muted">
+            2026
+           </small>
+          </div>
+         </div>
+        </div>
+       </div>
+       <!-- Seminar 9 -->
+       <div class="col-md-6 col-lg-3 seminar-column" data-mode="online" data-organizer="dentech">
+        <div class="custom-card seminar-card h-100">
+         <div class="seminar-img-container">
+          <img alt="Seminar 6" class="seminar-img" decoding="async" loading="lazy" src="img/dentech/3.jpg"/>
+          <div class="seminar-overlay">
+           <button class="btn btn-light view-photos" data-bs-target="#seminar9Modal" data-bs-toggle="modal">
+            <i class="fas fa-images me-2">
+            </i>
+            Lihat Foto
+           </button>
+          </div>
+         </div>
+         <div class="card-body">
+          <h5 class="card-title">
+           Seminar Nasional Data Analyst: Integrasi Excel &amp; Python.
+          </h5>
+          <div class="seminar-meta">
+           <span class="organizer-tag">
+            Dentech Corporation
+           </span>
+           <span class="format-tag format-online">
+            <i aria-hidden="true" class="fas fa-laptop">
+            </i>
+            Online
+           </span>
+          </div>
+          <div class="d-flex justify-content-between align-items-center">
+           <span class="badge bg-primary">
+            Speaker
+           </span>
+           <small class="text-muted">
+            2026
+           </small>
+          </div>
+         </div>
+        </div>
+       </div>
+       <!-- Seminar 8 -->
+       <div class="col-md-6 col-lg-3 seminar-column" data-mode="online" data-organizer="engineering-edu">
+        <div class="custom-card seminar-card h-100">
+         <div class="seminar-img-container">
+          <img alt="Seminar 6" class="seminar-img" decoding="async" loading="lazy" src="img/engineering-edu/jan26-1.jpeg"/>
+          <div class="seminar-overlay">
+           <button class="btn btn-light view-photos" data-bs-target="#seminar8Modal" data-bs-toggle="modal">
+            <i class="fas fa-images me-2">
+            </i>
+            Lihat Foto
+           </button>
+          </div>
+         </div>
+         <div class="card-body">
+          <h5 class="card-title">
+           Seminar Nasional Basic Python Untuk Menjadi Web Developer
+                                    Profesional di Era Digital
+          </h5>
+          <div class="seminar-meta">
+           <span class="organizer-tag">
+            Engineering Edu
+           </span>
+           <span class="format-tag format-online">
+            <i aria-hidden="true" class="fas fa-laptop">
+            </i>
+            Online
+           </span>
+          </div>
+          <div class="d-flex justify-content-between align-items-center">
+           <span class="badge bg-primary">
+            Speaker
+           </span>
+           <small class="text-muted">
+            2026
+           </small>
+          </div>
+         </div>
+        </div>
+       </div>
+       <!-- Seminar 7 -->
+       <div class="col-md-6 col-lg-3 seminar-column" data-mode="online" data-organizer="engineering-edu">
+        <div class="custom-card seminar-card h-100">
+         <div class="seminar-img-container">
+          <img alt="Seminar 6" class="seminar-img" decoding="async" loading="lazy" src="img/engineering-edu/1.jpg"/>
+          <div class="seminar-overlay">
+           <button class="btn btn-light view-photos" data-bs-target="#seminar7Modal" data-bs-toggle="modal">
+            <i class="fas fa-images me-2">
+            </i>
+            Lihat Foto
+           </button>
+          </div>
+         </div>
+         <div class="card-body">
+          <h5 class="card-title">
+           Dasar Praktek dan Implementasi Database MySQL Pada Aplikasi PHP
+          </h5>
+          <div class="seminar-meta">
+           <span class="organizer-tag">
+            Engineering Edu
+           </span>
+           <span class="format-tag format-online">
+            <i aria-hidden="true" class="fas fa-laptop">
+            </i>
+            Online
+           </span>
+          </div>
+          <div class="d-flex justify-content-between align-items-center">
+           <span class="badge bg-primary">
+            Speaker
+           </span>
+           <small class="text-muted">
+            2026
+           </small>
+          </div>
+         </div>
+        </div>
+       </div>
+       <!-- Seminar 6 -->
+       <div class="col-md-6 col-lg-3 seminar-column" data-mode="online" data-organizer="dentech">
+        <div class="custom-card seminar-card h-100">
+         <div class="seminar-img-container">
+          <img alt="Seminar 6" class="seminar-img" decoding="async" loading="lazy" src="img/dentech/2.png"/>
+          <div class="seminar-overlay">
+           <button class="btn btn-light view-photos" data-bs-target="#seminar6Modal" data-bs-toggle="modal">
+            <i class="fas fa-images me-2">
+            </i>
+            Lihat Foto
+           </button>
+          </div>
+         </div>
+         <div class="card-body">
+          <h5 class="card-title">
+           Implementing JWT Authentication &amp; Data Encryption Using MySQL,
+                                    Laravel, JWT, and Postman
+          </h5>
+          <div class="seminar-meta">
+           <span class="organizer-tag">
+            Dentech Corporation
+           </span>
+           <span class="format-tag format-online">
+            <i aria-hidden="true" class="fas fa-laptop">
+            </i>
+            Online
+           </span>
+          </div>
+          <div class="d-flex justify-content-between align-items-center">
+           <span class="badge bg-primary">
+            Speaker
+           </span>
+           <small class="text-muted">
+            2025
+           </small>
+          </div>
+         </div>
+        </div>
+       </div>
+       <!-- Seminar 5 -->
+       <div class="col-md-6 col-lg-3 seminar-column" data-mode="offline" data-organizer="uinsa">
+        <div class="custom-card seminar-card h-100">
+         <div class="seminar-img-container">
+          <img alt="Seminar 5" class="seminar-img" decoding="async" loading="lazy" src="img/uinsa/2.jpeg"/>
+          <div class="seminar-overlay">
+           <button class="btn btn-light view-photos" data-bs-target="#seminar5Modal" data-bs-toggle="modal">
+            <i class="fas fa-images me-2">
+            </i>
+            Lihat Foto
+           </button>
+          </div>
+         </div>
+         <div class="card-body">
+          <h5 class="card-title">
+           Fundamental Data Analyst
+          </h5>
+          <div class="seminar-meta">
+           <span class="organizer-tag">
+            UINSA
+           </span>
+           <span class="format-tag format-offline">
+            <i aria-hidden="true" class="fas fa-map-marker-alt">
+            </i>
+            Offline
+           </span>
+          </div>
+          <div class="d-flex justify-content-between align-items-center">
+           <span class="badge bg-primary">
+            Speaker
+           </span>
+           <small class="text-muted">
+            2025
+           </small>
+          </div>
+         </div>
+        </div>
+       </div>
+       <!-- Seminar 4 -->
+       <div class="col-md-6 col-lg-3 seminar-column" data-mode="online" data-organizer="engineering-edu">
+        <div class="custom-card seminar-card h-100">
+         <div class="seminar-img-container">
+          <img alt="Seminar 4" class="seminar-img" decoding="async" loading="lazy" src="img/engineering-edu/1.jpeg"/>
+          <div class="seminar-overlay">
+           <button class="btn btn-light view-photos" data-bs-target="#seminar4Modal" data-bs-toggle="modal">
+            <i class="fas fa-images me-2">
+            </i>
+            Lihat Foto
+           </button>
+          </div>
+         </div>
+         <div class="card-body">
+          <h5 class="card-title">
+           Fullstack Development Workflow
+          </h5>
+          <div class="seminar-meta">
+           <span class="organizer-tag">
+            Engineering Edu
+           </span>
+           <span class="format-tag format-online">
+            <i aria-hidden="true" class="fas fa-laptop">
+            </i>
+            Online
+           </span>
+          </div>
+          <div class="d-flex justify-content-between align-items-center">
+           <span class="badge bg-primary">
+            Speaker
+           </span>
+           <small class="text-muted">
+            2025
+           </small>
+          </div>
+         </div>
+        </div>
+       </div>
+       <!-- Seminar 3 -->
+       <div class="col-md-6 col-lg-3 seminar-column" data-mode="online" data-organizer="dentech">
+        <div class="custom-card seminar-card h-100">
+         <div class="seminar-img-container">
+          <img alt="Seminar 3" class="seminar-img" decoding="async" loading="lazy" src="img/dentech/1.jpg"/>
+          <div class="seminar-overlay">
+           <button class="btn btn-light view-photos" data-bs-target="#seminar3Modal" data-bs-toggle="modal">
+            <i class="fas fa-images me-2">
+            </i>
+            Lihat Foto
+           </button>
+          </div>
+         </div>
+         <div class="card-body">
+          <h5 class="card-title">
+           Managing and Integrating MySQL Databases
+          </h5>
+          <div class="seminar-meta">
+           <span class="organizer-tag">
+            Dentech Corporation
+           </span>
+           <span class="format-tag format-online">
+            <i aria-hidden="true" class="fas fa-laptop">
+            </i>
+            Online
+           </span>
+          </div>
+          <div class="d-flex justify-content-between align-items-center">
+           <span class="badge bg-primary">
+            Speaker
+           </span>
+           <small class="text-muted">
+            2025
+           </small>
+          </div>
+         </div>
+        </div>
+       </div>
+       <!-- Seminar 2 -->
+       <div class="col-md-6 col-lg-3 seminar-column" data-mode="online" data-organizer="imsii">
+        <div class="custom-card seminar-card h-100">
+         <div class="seminar-img-container">
+          <img alt="Seminar 2" class="seminar-img" decoding="async" loading="lazy" src="img/imsii/1.jpg"/>
+          <div class="seminar-overlay">
+           <button class="btn btn-light view-photos" data-bs-target="#seminar2Modal" data-bs-toggle="modal">
+            <i class="fas fa-images me-2">
+            </i>
+            Lihat Foto
+           </button>
+          </div>
+         </div>
+         <div class="card-body">
+          <h5 class="card-title">
+           Learning Data Analytics: From Zero to Hero
+          </h5>
+          <div class="seminar-meta">
+           <span class="organizer-tag">
+            IMSII
+           </span>
+           <span class="format-tag format-online">
+            <i aria-hidden="true" class="fas fa-laptop">
+            </i>
+            Online
+           </span>
+          </div>
+          <div class="d-flex justify-content-between align-items-center">
+           <span class="badge bg-primary">
+            Speaker
+           </span>
+           <small class="text-muted">
+            2025
+           </small>
+          </div>
+         </div>
+        </div>
+       </div>
+       <!-- Seminar 1 -->
+       <div class="col-md-6 col-lg-3 seminar-column" data-mode="offline" data-organizer="uniba">
+        <div class="custom-card seminar-card h-100">
+         <div class="seminar-img-container">
+          <img alt="Seminar 1" class="seminar-img" decoding="async" loading="lazy" src="img/uniba/1.jpg"/>
+          <div class="seminar-overlay">
+           <button class="btn btn-light view-photos" data-bs-target="#seminar1Modal" data-bs-toggle="modal">
+            <i class="fas fa-images me-2">
+            </i>
+            Lihat Foto
+           </button>
+          </div>
+         </div>
+         <div class="card-body">
+          <h5 class="card-title">
+           Innovation and Economic Opportunities in Business Digitalization
+          </h5>
+          <div class="seminar-meta">
+           <span class="organizer-tag">
+            Uniba Madura
+           </span>
+           <span class="format-tag format-offline">
+            <i aria-hidden="true" class="fas fa-map-marker-alt">
+            </i>
+            Offline
+           </span>
+          </div>
+          <div class="d-flex justify-content-between align-items-center">
+           <span class="badge bg-primary">
+            Speaker
+           </span>
+           <small class="text-muted">
+            2024
+           </small>
+          </div>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
     </div>
-
-    <!-- Seminar 2 Modal -->
-    <div class="modal fade" id="seminar2Modal" tabindex="-1" aria-labelledby="seminar2ModalLabel" aria-hidden="true">
-        <div class="modal-dialog modal-lg">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title" id="seminar2ModalLabel">Learning Data Analytics: From Zero to Hero</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                </div>
-                <div class="modal-body">
-                    <div id="seminar2Carousel" class="carousel slide" data-bs-ride="carousel">
-                        <div class="carousel-indicators">
-                            <button type="button" data-bs-target="#seminar2Carousel" data-bs-slide-to="0" class="active"
-                                aria-current="true" aria-label="Slide 1"></button>
-                        </div>
-                        <div class="carousel-inner">
-                            <div class="carousel-item active">
-                                <img src="img/imsii/1.jpg" class="d-block w-100" alt="Seminar 2 Photo 1">
-                                <div class="carousel-caption d-none d-md-block">
-                                    <p>Poster Acara</p>
-                                </div>
-                            </div>
-                        </div>
-                        <button class="carousel-control-prev" type="button" data-bs-target="#seminar2Carousel"
-                            data-bs-slide="prev">
-                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Previous</span>
-                        </button>
-                        <button class="carousel-control-next" type="button" data-bs-target="#seminar2Carousel"
-                            data-bs-slide="next">
-                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Next</span>
-                        </button>
-                    </div>
-                </div>
-                <div class="modal-footer">
-                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
-                </div>
-            </div>
+   </section>
+   <section class="contact-section" id="contact">
+    <div class="container">
+     <div class="section-heading">
+      <p aria-hidden="true" class="eyebrow">
+       07
+      </p>
+      <h2>
+       Hubungi Saya
+      </h2>
+      <p>
+       Silakan hubungi saya untuk membahas proyek atau undangan mengajar.
+      </p>
+     </div>
+     <div class="row justify-content-center">
+      <div class="col-lg-8">
+       <div class="contact-card">
+        <div class="contact-info">
+         <i class="fas fa-phone">
+         </i>
+         <div>
+          <h5>
+           Telepon
+          </h5>
+          <p>
+           <a href="tel:+6281907150504">
+            +62 819-0715-0504
+           </a>
+          </p>
+         </div>
         </div>
+        <div class="contact-info">
+         <i class="fas fa-envelope">
+         </i>
+         <div>
+          <h5>
+           Email
+          </h5>
+          <p>
+           <a href="mailto:untorobagus65@gmail.com">
+            untorobagus65@gmail.com
+           </a>
+          </p>
+         </div>
+        </div>
+        <div class="contact-info">
+         <i class="fas fa-map-marker-alt">
+         </i>
+         <div>
+          <h5>
+           Lokasi
+          </h5>
+          <p>
+           Sumenep, Jawa Timur
+          </p>
+         </div>
+        </div>
+        <div class="contact-info">
+         <i class="fab fa-linkedin">
+         </i>
+         <div>
+          <h5>
+           LinkedIn
+          </h5>
+          <p>
+           <a href="https://www.linkedin.com/in/bagus-itdev">
+            linkedin.com/in/bagus-itdev
+           </a>
+          </p>
+         </div>
+        </div>
+        <div class="text-center mt-4">
+         <a class="btn btn-light btn-lg" href="mailto:untorobagus65@gmail.com">
+          <i class="fas fa-paper-plane me-2">
+          </i>
+          Kirim Pesan
+         </a>
+        </div>
+       </div>
+      </div>
+     </div>
     </div>
-
-    <!-- Seminar 3 Modal -->
-    <div class="modal fade" id="seminar3Modal" tabindex="-1" aria-labelledby="seminar3ModalLabel" aria-hidden="true">
-        <div class="modal-dialog modal-lg">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title" id="seminar3ModalLabel">Managing and Integrating MySQL Databases</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                </div>
-                <div class="modal-body">
-                    <div id="seminar3Carousel" class="carousel slide" data-bs-ride="carousel">
-                        <div class="carousel-indicators">
-                            <button type="button" data-bs-target="#seminar3Carousel" data-bs-slide-to="0" class="active"
-                                aria-current="true" aria-label="Slide 1"></button>
-                        </div>
-                        <div class="carousel-inner">
-                            <div class="carousel-item active">
-                                <img src="img/dentech/1.jpg" class="d-block w-100" alt="Seminar 3 Photo 1">
-                                <div class="carousel-caption d-none d-md-block">
-                                    <p>Poster Acara</p>
-                                </div>
-                            </div>
-                        </div>
-                        <button class="carousel-control-prev" type="button" data-bs-target="#seminar3Carousel"
-                            data-bs-slide="prev">
-                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Previous</span>
-                        </button>
-                        <button class="carousel-control-next" type="button" data-bs-target="#seminar3Carousel"
-                            data-bs-slide="next">
-                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Next</span>
-                        </button>
-                    </div>
-                </div>
-                <div class="modal-footer">
-                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
-                </div>
-            </div>
+   </section>
+  </main>
+  <!-- Hero Section -->
+  <!-- Experience Section -->
+  <!-- Skills Section -->
+  <!-- Projects Section -->
+  <!-- Certifications & Awards -->
+  <!-- Papers & Seminars Section -->
+  <!-- Contact Section -->
+  <!-- Modals for Seminar Photos -->
+  <!-- Seminar 1 Modal -->
+  <div aria-hidden="true" aria-labelledby="seminar1ModalLabel" class="modal fade" id="seminar1Modal" tabindex="-1">
+   <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+     <div class="modal-header">
+      <h5 class="modal-title" id="seminar1ModalLabel">
+       Innovation and Economic Opportunities in Business
+                        Digitalization
+      </h5>
+      <button aria-label="Close" class="btn-close" data-bs-dismiss="modal" type="button">
+      </button>
+     </div>
+     <div class="modal-body">
+      <div class="carousel slide" id="seminar1Carousel">
+       <div class="carousel-indicators">
+        <button aria-current="true" aria-label="Slide 1" class="active" data-bs-slide-to="0" data-bs-target="#seminar1Carousel" type="button">
+        </button>
+        <button aria-label="Slide 2" data-bs-slide-to="1" data-bs-target="#seminar1Carousel" type="button">
+        </button>
+       </div>
+       <div class="carousel-inner">
+        <div class="carousel-item active">
+         <img alt="Seminar 1 Photo 1" class="d-block w-100" decoding="async" loading="lazy" src="img/uniba/1.jpg"/>
+         <div class="carousel-caption d-none d-md-block">
+          <p>
+           Foto Bersama
+          </p>
+         </div>
         </div>
+        <div class="carousel-item">
+         <img alt="Seminar 1 Photo 2" class="d-block w-100" decoding="async" loading="lazy" src="img/uniba/2.jpg"/>
+         <div class="carousel-caption d-none d-md-block">
+          <p>
+           Pemberian Sertifikat
+          </p>
+         </div>
+        </div>
+       </div>
+       <button class="carousel-control-prev" data-bs-slide="prev" data-bs-target="#seminar1Carousel" type="button">
+        <span aria-hidden="true" class="carousel-control-prev-icon">
+        </span>
+        <span class="visually-hidden">
+         Previous
+        </span>
+       </button>
+       <button class="carousel-control-next" data-bs-slide="next" data-bs-target="#seminar1Carousel" type="button">
+        <span aria-hidden="true" class="carousel-control-next-icon">
+        </span>
+        <span class="visually-hidden">
+         Next
+        </span>
+       </button>
+      </div>
+     </div>
+     <div class="modal-footer">
+      <button class="btn btn-secondary" data-bs-dismiss="modal" type="button">
+       Tutup
+      </button>
+     </div>
     </div>
-
-    <!-- Seminar 4 Modal -->
-    <div class="modal fade" id="seminar4Modal" tabindex="-1" aria-labelledby="seminar4ModalLabel" aria-hidden="true">
-        <div class="modal-dialog modal-lg">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title" id="seminar4ModalLabel">Fullstack Development Workflow</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                </div>
-                <div class="modal-body">
-                    <div id="seminar4Carousel" class="carousel slide" data-bs-ride="carousel">
-                        <div class="carousel-indicators">
-                            <button type="button" data-bs-target="#seminar4Carousel" data-bs-slide-to="0" class="active"
-                                aria-current="true" aria-label="Slide 1"></button>
-                        </div>
-                        <div class="carousel-inner">
-                            <div class="carousel-item active">
-                                <img src="img/engineering-edu/1.jpeg" class="d-block w-100" alt="Seminar 4 Photo 1">
-                                <div class="carousel-caption d-none d-md-block">
-                                    <p>Poster Acara</p>
-                                </div>
-                            </div>
-                        </div>
-                        <button class="carousel-control-prev" type="button" data-bs-target="#seminar4Carousel"
-                            data-bs-slide="prev">
-                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Previous</span>
-                        </button>
-                        <button class="carousel-control-next" type="button" data-bs-target="#seminar4Carousel"
-                            data-bs-slide="next">
-                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Next</span>
-                        </button>
-                    </div>
-                </div>
-                <div class="modal-footer">
-                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
-                </div>
-            </div>
+   </div>
+  </div>
+  <!-- Seminar 2 Modal -->
+  <div aria-hidden="true" aria-labelledby="seminar2ModalLabel" class="modal fade" id="seminar2Modal" tabindex="-1">
+   <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+     <div class="modal-header">
+      <h5 class="modal-title" id="seminar2ModalLabel">
+       Learning Data Analytics: From Zero to Hero
+      </h5>
+      <button aria-label="Close" class="btn-close" data-bs-dismiss="modal" type="button">
+      </button>
+     </div>
+     <div class="modal-body">
+      <div class="carousel slide" id="seminar2Carousel">
+       <div class="carousel-inner">
+        <div class="carousel-item active">
+         <img alt="Seminar 2 Photo 1" class="d-block w-100" decoding="async" loading="lazy" src="img/imsii/1.jpg"/>
+         <div class="carousel-caption d-none d-md-block">
+          <p>
+           Poster Acara
+          </p>
+         </div>
         </div>
+       </div>
+      </div>
+     </div>
+     <div class="modal-footer">
+      <button class="btn btn-secondary" data-bs-dismiss="modal" type="button">
+       Tutup
+      </button>
+     </div>
     </div>
-
-    <!-- Seminar 5 Modal -->
-    <div class="modal fade" id="seminar5Modal" tabindex="-1" aria-labelledby="seminar5ModalLabel" aria-hidden="true">
-        <div class="modal-dialog modal-lg">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title" id="seminar5ModalLabel">Dasar Data Analyst</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                </div>
-                <div class="modal-body">
-                    <div id="seminar5Carousel" class="carousel slide" data-bs-ride="carousel">
-                        <div class="carousel-indicators">
-                            <button type="button" data-bs-target="#seminar5Carousel" data-bs-slide-to="0" class="active"
-                                aria-current="true" aria-label="Slide 1"></button>
-                            <button type="button" data-bs-target="#seminar5Carousel" data-bs-slide-to="1"
-                                aria-label="Slide 2"></button>
-                        </div>
-                        <div class="carousel-inner">
-                            <div class="carousel-item active">
-                                <img src="img/uinsa/1.jpeg" class="d-block w-100" alt="Seminar 5 Photo 1">
-                                <div class="carousel-caption d-none d-md-block">
-                                    <p>Pemberian Sertifikat</p>
-                                </div>
-                            </div>
-                            <div class="carousel-item">
-                                <img src="img/uinsa/1.jpeg" class="d-block w-100" alt="Seminar 5 Photo 2">
-                                <div class="carousel-caption d-none d-md-block">
-                                    <p>Saat Menjelaskan</p>
-                                </div>
-                            </div>
-                        </div>
-                        <button class="carousel-control-prev" type="button" data-bs-target="#seminar5Carousel"
-                            data-bs-slide="prev">
-                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Previous</span>
-                        </button>
-                        <button class="carousel-control-next" type="button" data-bs-target="#seminar5Carousel"
-                            data-bs-slide="next">
-                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Next</span>
-                        </button>
-                    </div>
-                </div>
-                <div class="modal-footer">
-                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
-                </div>
-            </div>
+   </div>
+  </div>
+  <!-- Seminar 3 Modal -->
+  <div aria-hidden="true" aria-labelledby="seminar3ModalLabel" class="modal fade" id="seminar3Modal" tabindex="-1">
+   <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+     <div class="modal-header">
+      <h5 class="modal-title" id="seminar3ModalLabel">
+       Managing and Integrating MySQL Databases
+      </h5>
+      <button aria-label="Close" class="btn-close" data-bs-dismiss="modal" type="button">
+      </button>
+     </div>
+     <div class="modal-body">
+      <div class="carousel slide" id="seminar3Carousel">
+       <div class="carousel-inner">
+        <div class="carousel-item active">
+         <img alt="Seminar 3 Photo 1" class="d-block w-100" decoding="async" loading="lazy" src="img/dentech/1.jpg"/>
+         <div class="carousel-caption d-none d-md-block">
+          <p>
+           Poster Acara
+          </p>
+         </div>
         </div>
+       </div>
+      </div>
+     </div>
+     <div class="modal-footer">
+      <button class="btn btn-secondary" data-bs-dismiss="modal" type="button">
+       Tutup
+      </button>
+     </div>
     </div>
-
-    <!-- Seminar 6 Modal -->
-    <div class="modal fade" id="seminar6Modal" tabindex="-1" aria-labelledby="seminar6ModalLabel" aria-hidden="true">
-        <div class="modal-dialog modal-lg">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title" id="seminar6ModalLabel">Keamanan API dengan JWT dan Enkripsi Data</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                </div>
-                <div class="modal-body">
-                    <div id="seminar6Carousel" class="carousel slide" data-bs-ride="carousel">
-                        <div class="carousel-indicators">
-                            <button type="button" data-bs-target="#seminar6Carousel" data-bs-slide-to="0" class="active"
-                                aria-current="true" aria-label="Slide 1"></button>
-                        </div>
-                        <div class="carousel-inner">
-                            <div class="carousel-item active">
-                                <img src="img/dentech/2.png" class="d-block w-100" alt="Seminar 6 Photo 1">
-                                <div class="carousel-caption d-none d-md-block">
-                                    <p>Poster Acara</p>
-                                </div>
-                            </div>
-                        </div>
-                        <button class="carousel-control-prev" type="button" data-bs-target="#seminar6Carousel"
-                            data-bs-slide="prev">
-                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Previous</span>
-                        </button>
-                        <button class="carousel-control-next" type="button" data-bs-target="#seminar6Carousel"
-                            data-bs-slide="next">
-                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Next</span>
-                        </button>
-                    </div>
-                </div>
-                <div class="modal-footer">
-                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
-                </div>
-            </div>
+   </div>
+  </div>
+  <!-- Seminar 4 Modal -->
+  <div aria-hidden="true" aria-labelledby="seminar4ModalLabel" class="modal fade" id="seminar4Modal" tabindex="-1">
+   <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+     <div class="modal-header">
+      <h5 class="modal-title" id="seminar4ModalLabel">
+       Fullstack Development Workflow
+      </h5>
+      <button aria-label="Close" class="btn-close" data-bs-dismiss="modal" type="button">
+      </button>
+     </div>
+     <div class="modal-body">
+      <div class="carousel slide" id="seminar4Carousel">
+       <div class="carousel-inner">
+        <div class="carousel-item active">
+         <img alt="Seminar 4 Photo 1" class="d-block w-100" decoding="async" loading="lazy" src="img/engineering-edu/1.jpeg"/>
+         <div class="carousel-caption d-none d-md-block">
+          <p>
+           Poster Acara
+          </p>
+         </div>
         </div>
+       </div>
+      </div>
+     </div>
+     <div class="modal-footer">
+      <button class="btn btn-secondary" data-bs-dismiss="modal" type="button">
+       Tutup
+      </button>
+     </div>
     </div>
-
-    <!-- Seminar 7 Modal -->
-    <div class="modal fade" id="seminar7Modal" tabindex="-1" aria-labelledby="seminar7ModalLabel" aria-hidden="true">
-        <div class="modal-dialog modal-lg">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title" id="seminar7ModalLabel">Dasar Praktek dan Implementasi Database MySQL Pada
-                        Aplikasi PHP</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                </div>
-                <div class="modal-body">
-                    <div id="seminar6Carousel" class="carousel slide" data-bs-ride="carousel">
-                        <div class="carousel-indicators">
-                            <button type="button" data-bs-target="#seminar6Carousel" data-bs-slide-to="0" class="active"
-                                aria-current="true" aria-label="Slide 1"></button>
-                        </div>
-                        <div class="carousel-inner">
-                            <div class="carousel-item active">
-                                <img src="img/engineering-edu/1.jpg" class="d-block w-100" alt="Seminar 6 Photo 1">
-                                <div class="carousel-caption d-none d-md-block">
-                                    <p>Poster Acara</p>
-                                </div>
-                            </div>
-                        </div>
-                        <button class="carousel-control-prev" type="button" data-bs-target="#seminar6Carousel"
-                            data-bs-slide="prev">
-                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Previous</span>
-                        </button>
-                        <button class="carousel-control-next" type="button" data-bs-target="#seminar6Carousel"
-                            data-bs-slide="next">
-                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Next</span>
-                        </button>
-                    </div>
-                </div>
-                <div class="modal-footer">
-                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
-                </div>
-            </div>
+   </div>
+  </div>
+  <!-- Seminar 5 Modal -->
+  <div aria-hidden="true" aria-labelledby="seminar5ModalLabel" class="modal fade" id="seminar5Modal" tabindex="-1">
+   <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+     <div class="modal-header">
+      <h5 class="modal-title" id="seminar5ModalLabel">
+       Dasar Data Analyst
+      </h5>
+      <button aria-label="Close" class="btn-close" data-bs-dismiss="modal" type="button">
+      </button>
+     </div>
+     <div class="modal-body">
+      <div class="carousel slide" id="seminar5Carousel">
+       <div class="carousel-indicators">
+        <button aria-current="true" aria-label="Slide 1" class="active" data-bs-slide-to="0" data-bs-target="#seminar5Carousel" type="button">
+        </button>
+        <button aria-label="Slide 2" data-bs-slide-to="1" data-bs-target="#seminar5Carousel" type="button">
+        </button>
+       </div>
+       <div class="carousel-inner">
+        <div class="carousel-item active">
+         <img alt="Seminar 5 Photo 1" class="d-block w-100" decoding="async" loading="lazy" src="img/uinsa/1.jpeg"/>
+         <div class="carousel-caption d-none d-md-block">
+          <p>
+           Pemberian Sertifikat
+          </p>
+         </div>
         </div>
+        <div class="carousel-item">
+         <img alt="Seminar 5 Photo 2" class="d-block w-100" decoding="async" loading="lazy" src="img/uinsa/1.jpeg"/>
+         <div class="carousel-caption d-none d-md-block">
+          <p>
+           Saat Menjelaskan
+          </p>
+         </div>
+        </div>
+       </div>
+       <button class="carousel-control-prev" data-bs-slide="prev" data-bs-target="#seminar5Carousel" type="button">
+        <span aria-hidden="true" class="carousel-control-prev-icon">
+        </span>
+        <span class="visually-hidden">
+         Previous
+        </span>
+       </button>
+       <button class="carousel-control-next" data-bs-slide="next" data-bs-target="#seminar5Carousel" type="button">
+        <span aria-hidden="true" class="carousel-control-next-icon">
+        </span>
+        <span class="visually-hidden">
+         Next
+        </span>
+       </button>
+      </div>
+     </div>
+     <div class="modal-footer">
+      <button class="btn btn-secondary" data-bs-dismiss="modal" type="button">
+       Tutup
+      </button>
+     </div>
     </div>
-
-    <!-- Seminar 8 Modal -->
-    <div class="modal fade" id="seminar8Modal" tabindex="-1" aria-labelledby="seminar8ModalLabel" aria-hidden="true">
-        <div class="modal-dialog modal-lg">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title" id="seminar8ModalLabel">Seminar Nasional Data Analyst: Integrasi Excel &
-                        Python.</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                </div>
-                <div class="modal-body">
-                    <div id="seminar8Carousel" class="carousel slide" data-bs-ride="carousel">
-                        <div class="carousel-indicators">
-                            <button type="button" data-bs-target="#seminar8Carousel" data-bs-slide-to="0" class="active"
-                                aria-current="true" aria-label="Slide 1"></button>
-                        </div>
-                        <div class="carousel-inner">
-                            <div class="carousel-item active">
-                                <img src="img/engineering-edu/jan26-2.jpeg" class="d-block w-100"
-                                    alt="Seminar 8 Photo 1">
-                                <div class="carousel-caption d-none d-md-block">
-                                    <p>Poster Acara</p>
-                                </div>
-                            </div>
-                        </div>
-                        <button class="carousel-control-prev" type="button" data-bs-target="#seminar8Carousel"
-                            data-bs-slide="prev">
-                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Previous</span>
-                        </button>
-                        <button class="carousel-control-next" type="button" data-bs-target="#seminar8Carousel"
-                            data-bs-slide="next">
-                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Next</span>
-                        </button>
-                    </div>
-                </div>
-                <div class="modal-footer">
-                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
-                </div>
-            </div>
+   </div>
+  </div>
+  <!-- Seminar 6 Modal -->
+  <div aria-hidden="true" aria-labelledby="seminar6ModalLabel" class="modal fade" id="seminar6Modal" tabindex="-1">
+   <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+     <div class="modal-header">
+      <h5 class="modal-title" id="seminar6ModalLabel">
+       Keamanan API dengan JWT dan Enkripsi Data
+      </h5>
+      <button aria-label="Close" class="btn-close" data-bs-dismiss="modal" type="button">
+      </button>
+     </div>
+     <div class="modal-body">
+      <div class="carousel slide" id="seminar6Carousel">
+       <div class="carousel-inner">
+        <div class="carousel-item active">
+         <img alt="Seminar 6 Photo 1" class="d-block w-100" decoding="async" loading="lazy" src="img/dentech/2.png"/>
+         <div class="carousel-caption d-none d-md-block">
+          <p>
+           Poster Acara
+          </p>
+         </div>
         </div>
+       </div>
+      </div>
+     </div>
+     <div class="modal-footer">
+      <button class="btn btn-secondary" data-bs-dismiss="modal" type="button">
+       Tutup
+      </button>
+     </div>
     </div>
-
-    <!-- Seminar 9 Modal -->
-    <div class="modal fade" id="seminar9Modal" tabindex="-1" aria-labelledby="seminar9ModalLabel" aria-hidden="true">
-        <div class="modal-dialog modal-lg">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title" id="seminar9ModalLabel">Seminar Nasional Data Analyst: Integrasi Excel &
-                        Python.</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                </div>
-                <div class="modal-body">
-                    <div id="seminar9Carousel" class="carousel slide" data-bs-ride="carousel">
-                        <div class="carousel-indicators">
-                            <button type="button" data-bs-target="#seminar9Carousel" data-bs-slide-to="0" class="active"
-                                aria-current="true" aria-label="Slide 1"></button>
-                        </div>
-                        <div class="carousel-inner">
-                            <div class="carousel-item active">
-                                <img src="img/dentech/maret-07-26.jpeg" class="d-block w-100" alt="Seminar 9 Photo 1">
-                                <div class="carousel-caption d-none d-md-block">
-                                    <p>Poster Acara</p>
-                                </div>
-                            </div>
-                        </div>
-                        <button class="carousel-control-prev" type="button" data-bs-target="#seminar9Carousel"
-                            data-bs-slide="prev">
-                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Previous</span>
-                        </button>
-                        <button class="carousel-control-next" type="button" data-bs-target="#seminar9Carousel"
-                            data-bs-slide="next">
-                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Next</span>
-                        </button>
-                    </div>
-                </div>
-                <div class="modal-footer">
-                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
-                </div>
-            </div>
+   </div>
+  </div>
+  <!-- Seminar 7 Modal -->
+  <div aria-hidden="true" aria-labelledby="seminar7ModalLabel" class="modal fade" id="seminar7Modal" tabindex="-1">
+   <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+     <div class="modal-header">
+      <h5 class="modal-title" id="seminar7ModalLabel">
+       Dasar Praktek dan Implementasi Database MySQL Pada
+                        Aplikasi PHP
+      </h5>
+      <button aria-label="Close" class="btn-close" data-bs-dismiss="modal" type="button">
+      </button>
+     </div>
+     <div class="modal-body">
+      <div class="carousel slide" id="seminar7Carousel">
+       <div class="carousel-inner">
+        <div class="carousel-item active">
+         <img alt="Seminar 6 Photo 1" class="d-block w-100" decoding="async" loading="lazy" src="img/engineering-edu/1.jpg"/>
+         <div class="carousel-caption d-none d-md-block">
+          <p>
+           Poster Acara
+          </p>
+         </div>
         </div>
+       </div>
+      </div>
+     </div>
+     <div class="modal-footer">
+      <button class="btn btn-secondary" data-bs-dismiss="modal" type="button">
+       Tutup
+      </button>
+     </div>
     </div>
-
-    <!-- Seminar 10 Modal -->
-    <div class="modal fade" id="seminar10Modal" tabindex="-1" aria-labelledby="seminar10ModalLabel" aria-hidden="true">
-        <div class="modal-dialog modal-lg">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title" id="seminar10ModalLabel">National Seminar “Programming: Advanced Mobile Development”.</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                </div>
-                <div class="modal-body">
-                    <div id="seminar10Carousel" class="carousel slide" data-bs-ride="carousel">
-                        <div class="carousel-indicators">
-                            <button type="button" data-bs-target="#seminar10Carousel" data-bs-slide-to="0" class="active"
-                                aria-current="true" aria-label="Slide 1"></button>
-                        </div>
-                        <div class="carousel-inner">
-                            <div class="carousel-item active">
-                                <img src="img/dentech/april-25-26.jpeg" class="d-block w-100" alt="Seminar 10 Photo 1">
-                                <div class="carousel-caption d-none d-md-block">
-                                    <p>Poster Acara</p>
-                                </div>
-                            </div>
-                        </div>
-                        <button class="carousel-control-prev" type="button" data-bs-target="#seminar10Carousel"
-                            data-bs-slide="prev">
-                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Previous</span>
-                        </button>
-                        <button class="carousel-control-next" type="button" data-bs-target="#seminar10Carousel"
-                            data-bs-slide="next">
-                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Next</span>
-                        </button>
-                    </div>
-                </div>
-                <div class="modal-footer">
-                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
-                </div>
-            </div>
+   </div>
+  </div>
+  <!-- Seminar 8 Modal -->
+  <div aria-hidden="true" aria-labelledby="seminar8ModalLabel" class="modal fade" id="seminar8Modal" tabindex="-1">
+   <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+     <div class="modal-header">
+      <h5 class="modal-title" id="seminar8ModalLabel">
+       Seminar Nasional Data Analyst: Integrasi Excel &amp;
+                        Python.
+      </h5>
+      <button aria-label="Close" class="btn-close" data-bs-dismiss="modal" type="button">
+      </button>
+     </div>
+     <div class="modal-body">
+      <div class="carousel slide" id="seminar8Carousel">
+       <div class="carousel-inner">
+        <div class="carousel-item active">
+         <img alt="Seminar 8 Photo 1" class="d-block w-100" decoding="async" loading="lazy" src="img/engineering-edu/jan26-2.jpeg"/>
+         <div class="carousel-caption d-none d-md-block">
+          <p>
+           Poster Acara
+          </p>
+         </div>
         </div>
+       </div>
+      </div>
+     </div>
+     <div class="modal-footer">
+      <button class="btn btn-secondary" data-bs-dismiss="modal" type="button">
+       Tutup
+      </button>
+     </div>
     </div>
-
-    <!-- Seminar 11 Modal -->
-    <div class="modal fade" id="seminar11Modal" tabindex="-1" aria-labelledby="seminar11ModalLabel" aria-hidden="true">
-        <div class="modal-dialog modal-lg">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title" id="seminar11ModalLabel">TRAINING ANALISIS DATA Ms. EXCEL & PYTHON ANALISIS DATA PROFESIONAL EXCEL & PYTHON.</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                </div>
-                <div class="modal-body">
-                    <div id="seminar11Carousel" class="carousel slide" data-bs-ride="carousel">
-                        <div class="carousel-indicators">
-                            <button type="button" data-bs-target="#seminar11Carousel" data-bs-slide-to="0" class="active"
-                                aria-current="true" aria-label="Slide 1"></button>
-                        </div>
-                        <div class="carousel-inner">
-                            <div class="carousel-item active">
-                                <img src="img/engineering-edu/mei-10-26.jpeg" class="d-block w-100" alt="Seminar 11 Photo 1">
-                                <div class="carousel-caption d-none d-md-block">
-                                    <p>Poster Acara</p>
-                                </div>
-                            </div>
-                        </div>
-                        <button class="carousel-control-prev" type="button" data-bs-target="#seminar11Carousel"
-                            data-bs-slide="prev">
-                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Previous</span>
-                        </button>
-                        <button class="carousel-control-next" type="button" data-bs-target="#seminar11Carousel"
-                            data-bs-slide="next">
-                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Next</span>
-                        </button>
-                    </div>
-                </div>
-                <div class="modal-footer">
-                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
-                </div>
-            </div>
+   </div>
+  </div>
+  <!-- Seminar 9 Modal -->
+  <div aria-hidden="true" aria-labelledby="seminar9ModalLabel" class="modal fade" id="seminar9Modal" tabindex="-1">
+   <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+     <div class="modal-header">
+      <h5 class="modal-title" id="seminar9ModalLabel">
+       Seminar Nasional Data Analyst: Integrasi Excel &amp;
+                        Python.
+      </h5>
+      <button aria-label="Close" class="btn-close" data-bs-dismiss="modal" type="button">
+      </button>
+     </div>
+     <div class="modal-body">
+      <div class="carousel slide" id="seminar9Carousel">
+       <div class="carousel-inner">
+        <div class="carousel-item active">
+         <img alt="Seminar 9 Photo 1" class="d-block w-100" decoding="async" loading="lazy" src="img/dentech/maret-07-26.jpeg"/>
+         <div class="carousel-caption d-none d-md-block">
+          <p>
+           Poster Acara
+          </p>
+         </div>
         </div>
+       </div>
+      </div>
+     </div>
+     <div class="modal-footer">
+      <button class="btn btn-secondary" data-bs-dismiss="modal" type="button">
+       Tutup
+      </button>
+     </div>
     </div>
-
-    <!-- Seminar 12 Modal -->
-    <div class="modal fade" id="seminar12Modal" tabindex="-1" aria-labelledby="seminar12ModalLabel" aria-hidden="true">
-        <div class="modal-dialog modal-lg">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title" id="seminar12ModalLabel">Training Nasional Programming Data Server Belajar Langsung Implementasi</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                </div>
-                <div class="modal-body">
-                    <div id="seminar12Carousel" class="carousel slide" data-bs-ride="carousel">
-                        <div class="carousel-indicators">
-                            <button type="button" data-bs-target="#seminar12Carousel" data-bs-slide-to="0" class="active"
-                                aria-current="true" aria-label="Slide 1"></button>
-                        </div>
-                        <div class="carousel-inner">
-                            <div class="carousel-item active">
-                                <img src="img/dentech/2026-08-15.jpeg" class="d-block w-100" alt="Seminar 11 Photo 1">
-                                <div class="carousel-caption d-none d-md-block">
-                                    <p>Poster Acara</p>
-                                </div>
-                            </div>
-                        </div>
-                        <button class="carousel-control-prev" type="button" data-bs-target="#seminar12Carousel"
-                            data-bs-slide="prev">
-                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Previous</span>
-                        </button>
-                        <button class="carousel-control-next" type="button" data-bs-target="#seminar12Carousel"
-                            data-bs-slide="next">
-                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Next</span>
-                        </button>
-                    </div>
-                </div>
-                <div class="modal-footer">
-                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
-                </div>
-            </div>
+   </div>
+  </div>
+  <!-- Seminar 10 Modal -->
+  <div aria-hidden="true" aria-labelledby="seminar10ModalLabel" class="modal fade" id="seminar10Modal" tabindex="-1">
+   <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+     <div class="modal-header">
+      <h5 class="modal-title" id="seminar10ModalLabel">
+       National Seminar “Programming: Advanced Mobile Development”.
+      </h5>
+      <button aria-label="Close" class="btn-close" data-bs-dismiss="modal" type="button">
+      </button>
+     </div>
+     <div class="modal-body">
+      <div class="carousel slide" id="seminar10Carousel">
+       <div class="carousel-inner">
+        <div class="carousel-item active">
+         <img alt="Seminar 10 Photo 1" class="d-block w-100" decoding="async" loading="lazy" src="img/dentech/april-25-26.jpeg"/>
+         <div class="carousel-caption d-none d-md-block">
+          <p>
+           Poster Acara
+          </p>
+         </div>
         </div>
+       </div>
+      </div>
+     </div>
+     <div class="modal-footer">
+      <button class="btn btn-secondary" data-bs-dismiss="modal" type="button">
+       Tutup
+      </button>
+     </div>
     </div>
-
-    <!-- Seminar 13 Modal -->
-    <div class="modal fade" id="seminar13Modal" tabindex="-1" aria-labelledby="seminar13ModalLabel" aria-hidden="true">
-        <div class="modal-dialog modal-lg">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title" id="seminar13ModalLabel">SEMINAR NASIONAL PROGRAMMING INTEGRASI MYSQL & REACT.JS Menarik Data dari Basis Data</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                </div>
-                <div class="modal-body">
-                    <div id="seminar13Carousel" class="carousel slide" data-bs-ride="carousel">
-                        <div class="carousel-indicators">
-                            <button type="button" data-bs-target="#seminar13Carousel" data-bs-slide-to="0" class="active"
-                                aria-current="true" aria-label="Slide 1"></button>
-                        </div>
-                        <div class="carousel-inner">
-                            <div class="carousel-item active">
-                                <img src="img/dentech/2026-08-15.jpeg" class="d-block w-100" alt="Seminar 11 Photo 1">
-                                <div class="carousel-caption d-none d-md-block">
-                                    <p>Poster Acara</p>
-                                </div>
-                            </div>
-                        </div>
-                        <button class="carousel-control-prev" type="button" data-bs-target="#seminar13Carousel"
-                            data-bs-slide="prev">
-                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Previous</span>
-                        </button>
-                        <button class="carousel-control-next" type="button" data-bs-target="#seminar13Carousel"
-                            data-bs-slide="next">
-                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Next</span>
-                        </button>
-                    </div>
-                </div>
-                <div class="modal-footer">
-                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
-                </div>
-            </div>
+   </div>
+  </div>
+  <!-- Seminar 11 Modal -->
+  <div aria-hidden="true" aria-labelledby="seminar11ModalLabel" class="modal fade" id="seminar11Modal" tabindex="-1">
+   <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+     <div class="modal-header">
+      <h5 class="modal-title" id="seminar11ModalLabel">
+       TRAINING ANALISIS DATA Ms. EXCEL &amp; PYTHON ANALISIS DATA PROFESIONAL EXCEL &amp; PYTHON.
+      </h5>
+      <button aria-label="Close" class="btn-close" data-bs-dismiss="modal" type="button">
+      </button>
+     </div>
+     <div class="modal-body">
+      <div class="carousel slide" id="seminar11Carousel">
+       <div class="carousel-inner">
+        <div class="carousel-item active">
+         <img alt="Seminar 11 Photo 1" class="d-block w-100" decoding="async" loading="lazy" src="img/engineering-edu/mei-10-26.jpeg"/>
+         <div class="carousel-caption d-none d-md-block">
+          <p>
+           Poster Acara
+          </p>
+         </div>
         </div>
+       </div>
+      </div>
+     </div>
+     <div class="modal-footer">
+      <button class="btn btn-secondary" data-bs-dismiss="modal" type="button">
+       Tutup
+      </button>
+     </div>
     </div>
-
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <p>&copy; 2026 Bagus Untoro. All rights reserved. | Designed with <i class="fas fa-heart text-danger"></i>
-                by Portfolio</p>
+   </div>
+  </div>
+  <!-- Seminar 12 Modal -->
+  <div aria-hidden="true" aria-labelledby="seminar12ModalLabel" class="modal fade" id="seminar12Modal" tabindex="-1">
+   <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+     <div class="modal-header">
+      <h5 class="modal-title" id="seminar12ModalLabel">
+       Training Nasional Programming Data Server Belajar Langsung Implementasi
+      </h5>
+      <button aria-label="Close" class="btn-close" data-bs-dismiss="modal" type="button">
+      </button>
+     </div>
+     <div class="modal-body">
+      <div class="carousel slide" id="seminar12Carousel">
+       <div class="carousel-inner">
+        <div class="carousel-item active">
+         <img alt="Seminar 11 Photo 1" class="d-block w-100" decoding="async" loading="lazy" src="img/dentech/2026-08-15.jpeg"/>
+         <div class="carousel-caption d-none d-md-block">
+          <p>
+           Poster Acara
+          </p>
+         </div>
         </div>
-    </footer>
-
-    <!-- Back to Top Button -->
-    <button class="back-to-top" id="backToTop">
-        <i class="fas fa-arrow-up"></i>
-    </button>
-
-    <!-- Scripts -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script src="script.js"></script>
-
-    <script>
-        // Coba langsung play (kalau diizinkan browser)
-        const musik = document.getElementById('musik');
-        musik.play().catch(() => {
-            // Jika autoplay gagal, tunggu interaksi user
-            document.body.addEventListener('click', () => {
-                musik.play();
-            }, { once: true });
-        });
-    </script>
-</body>
-
+       </div>
+      </div>
+     </div>
+     <div class="modal-footer">
+      <button class="btn btn-secondary" data-bs-dismiss="modal" type="button">
+       Tutup
+      </button>
+     </div>
+    </div>
+   </div>
+  </div>
+  <!-- Seminar 13 Modal -->
+  <div aria-hidden="true" aria-labelledby="seminar13ModalLabel" class="modal fade" id="seminar13Modal" tabindex="-1">
+   <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+     <div class="modal-header">
+      <h5 class="modal-title" id="seminar13ModalLabel">
+       SEMINAR NASIONAL PROGRAMMING INTEGRASI MYSQL &amp; REACT.JS Menarik Data dari Basis Data
+      </h5>
+      <button aria-label="Close" class="btn-close" data-bs-dismiss="modal" type="button">
+      </button>
+     </div>
+     <div class="modal-body">
+      <div class="carousel slide" id="seminar13Carousel">
+       <div class="carousel-inner">
+        <div class="carousel-item active">
+         <img alt="Seminar 11 Photo 1" class="d-block w-100" decoding="async" loading="lazy" src="img/dentech/2026-08-15.jpeg"/>
+         <div class="carousel-caption d-none d-md-block">
+          <p>
+           Poster Acara
+          </p>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+     <div class="modal-footer">
+      <button class="btn btn-secondary" data-bs-dismiss="modal" type="button">
+       Tutup
+      </button>
+     </div>
+    </div>
+   </div>
+  </div>
+  <!-- Footer -->
+  <div aria-hidden="true" aria-labelledby="seminar14ModalLabel" class="modal fade" id="seminar14Modal" tabindex="-1">
+   <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+     <div class="modal-header">
+      <h5 class="modal-title" id="seminar14ModalLabel">
+       Seminar Nasional: Database Architect with MySQL &amp; PHP
+      </h5>
+      <button aria-label="Tutup" class="btn-close" data-bs-dismiss="modal" type="button">
+      </button>
+     </div>
+     <div class="modal-body">
+      <img alt="Poster seminar Engineering Edu, 15 November 2026" class="documentation-image" decoding="async" loading="lazy" src="img/engineering-edu/nov26-15.jpeg"/>
+      <div class="event-details mt-3">
+       <p>
+        Bagus Untoro — Software Developer | Tech Educator
+       </p>
+       <p>
+        <time datetime="2026-11-15T10:00:00+07:00">
+         Minggu, 15 November 2026 · 10.00 WIB–selesai
+        </time>
+        <br/>
+        Online melalui Zoom
+       </p>
+       <p>
+        Pendaftaran ditutup
+        <time datetime="2026-11-14T23:59:00+07:00">
+         14 November 2026, pukul 23.59 WIB
+        </time>
+        .
+       </p>
+      </div>
+     </div>
+     <div class="modal-footer">
+      <button class="btn btn-secondary" data-bs-dismiss="modal" type="button">
+       Tutup
+      </button>
+     </div>
+    </div>
+   </div>
+  </div>
+  <div aria-hidden="true" aria-labelledby="jobhunModalLabel" class="modal fade" id="jobhunModal" tabindex="-1">
+   <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+     <div class="modal-header">
+      <h5 class="modal-title" id="jobhunModalLabel">
+       Fullstack Developer Trainer — Jobhun Academy
+      </h5>
+      <button aria-label="Tutup" class="btn-close" data-bs-dismiss="modal" type="button">
+      </button>
+     </div>
+     <div class="modal-body">
+      <img alt="Dokumentasi pelatihan fullstack developer Jobhun Academy" class="documentation-image" decoding="async" loading="lazy" src="img/jobhun/1.jpeg"/>
+     </div>
+     <div class="modal-footer">
+      <button class="btn btn-secondary" data-bs-dismiss="modal" type="button">
+       Tutup
+      </button>
+     </div>
+    </div>
+   </div>
+  </div>
+  <footer>
+   <div class="container">
+    <a class="footer-brand" href="#home">
+     Bagus Untoro
+     <span>
+      .
+     </span>
+    </a>
+    <p>
+     Software Developer &amp; Tech Educator
+    </p>
+    <span>
+     © 2026 Bagus Untoro
+    </span>
+   </div>
+  </footer>
+  <!-- Back to Top Button -->
+  <button aria-label="Kembali ke atas" class="back-to-top" id="backToTop">
+   <i class="fas fa-arrow-up">
+   </i>
+  </button>
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js">
+  </script>
+  <script defer="" src="script.js">
+  </script>
+  <audio autoplay="" id="musik" loop="" preload="auto">
+   <source src="manusia_kuat.mp3" type="audio/mpeg"/>
+  </audio>
+  <button aria-label="Putar musik" aria-pressed="false" class="music-toggle" id="musicToggle" type="button">
+   <i aria-hidden="true" class="fas fa-play">
+   </i>
+   <span>
+    Putar musik
+   </span>
+  </button>
+ </body>
 </html>

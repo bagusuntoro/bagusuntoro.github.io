@@ -1,130 +1,115 @@
+'use strict';
 
-// Initialize AOS
-AOS.init({
-    duration: 1000,
-    once: true,
-    disable: 'mobile'
-});
-
-// Hide loader when page is loaded
-window.addEventListener('load', function () {
-    setTimeout(function () {
-        document.getElementById('loader').classList.add('hidden');
-    }, 500);
-});
-
-// Navbar scroll effect
-window.addEventListener('scroll', function () {
-    const navbar = document.querySelector('.navbar');
-    if (window.scrollY > 50) {
-        navbar.style.padding = '10px 0';
-        navbar.style.boxShadow = '0 5px 20px rgba(0, 0, 0, 0.1)';
-    } else {
-        navbar.style.padding = '15px 0';
-        navbar.style.boxShadow = '0 2px 20px rgba(0, 0, 0, 0.05)';
-    }
-});
-
-// Dark mode toggle
-const darkModeToggle = document.getElementById('darkModeToggle');
-const body = document.body;
-const darkModeIcon = darkModeToggle.querySelector('i');
-
-// Check for saved user preference
-if (localStorage.getItem('darkMode') === 'enabled') {
-    body.classList.add('dark-mode');
-    darkModeIcon.classList.remove('fa-moon');
-    darkModeIcon.classList.add('fa-sun');
+// Theme preference is optional: the page remains usable when storage is blocked.
+const themeButton = document.querySelector('#darkModeToggle');
+let savedTheme;
+try { savedTheme = localStorage.getItem('darkMode'); } catch {}
+const systemTheme = window.matchMedia('(prefers-color-scheme: dark)');
+function applyTheme(dark) {
+    document.body.classList.toggle('dark-mode', dark);
+    themeButton.setAttribute('aria-pressed', String(dark));
+    themeButton.setAttribute('aria-label', dark ? 'Aktifkan tema terang' : 'Aktifkan tema gelap');
+    themeButton.querySelector('i').className = dark ? 'fas fa-sun' : 'fas fa-moon';
 }
-
-darkModeToggle.addEventListener('click', function () {
-    body.classList.toggle('dark-mode');
-
-    if (body.classList.contains('dark-mode')) {
-        darkModeIcon.classList.remove('fa-moon');
-        darkModeIcon.classList.add('fa-sun');
-        localStorage.setItem('darkMode', 'enabled');
-    } else {
-        darkModeIcon.classList.remove('fa-sun');
-        darkModeIcon.classList.add('fa-moon');
-        localStorage.setItem('darkMode', 'disabled');
-    }
+applyTheme(savedTheme ? savedTheme === 'enabled' : systemTheme.matches);
+themeButton.addEventListener('click', () => {
+    const dark = !document.body.classList.contains('dark-mode');
+    savedTheme = dark ? 'enabled' : 'disabled';
+    applyTheme(dark);
+    try { localStorage.setItem('darkMode', savedTheme); } catch {}
+});
+systemTheme.addEventListener('change', event => {
+    if (!savedTheme) applyTheme(event.matches);
 });
 
-// Smooth scrolling for navigation links
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-    anchor.addEventListener('click', function (e) {
-        e.preventDefault();
-        const target = document.querySelector(this.getAttribute('href'));
-        if (target) {
-            const offsetTop = target.offsetTop - 80;
-            window.scrollTo({
-                top: offsetTop,
-                behavior: 'smooth'
-            });
-        }
-    });
-});
-
-// Progress bar animation
-const progressBars = document.querySelectorAll('.progress-bar');
-const observerOptions = {
-    threshold: 0.5
-};
-
-const progressObserver = new IntersectionObserver(function (entries) {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            const progressBar = entry.target;
-            const width = progressBar.style.width;
-            progressBar.style.width = '0';
-            setTimeout(() => {
-                progressBar.style.width = width;
-            }, 100);
-        }
-    });
-}, observerOptions);
-
-progressBars.forEach(bar => {
-    progressObserver.observe(bar);
-});
-
-// Active navigation link
-const sections = document.querySelectorAll('section');
-const navLinks = document.querySelectorAll('.nav-link');
-
-window.addEventListener('scroll', () => {
-    let current = '';
-    sections.forEach(section => {
-        const sectionTop = section.offsetTop;
-        const sectionHeight = section.clientHeight;
-        if (scrollY >= (sectionTop - 200)) {
-            current = section.getAttribute('id');
-        }
-    });
-
+// One scroll listener for navigation state and the return-to-top control.
+const sections = [...document.querySelectorAll('main section[id]')];
+const navLinks = [...document.querySelectorAll('.nav-link[href^="#"]')];
+const backToTop = document.querySelector('#backToTop');
+let scheduled = false;
+function updateNavigation() {
+    const current = sections.filter(section => section.getBoundingClientRect().top <= 180).at(-1);
     navLinks.forEach(link => {
-        link.classList.remove('active');
-        if (link.getAttribute('href').slice(1) === current) {
-            link.classList.add('active');
-        }
+        const active = link.hash === `#${current?.id}`;
+        link.classList.toggle('active', active);
+        if (active) link.setAttribute('aria-current', 'location');
+        else link.removeAttribute('aria-current');
     });
+    backToTop.classList.toggle('active', window.scrollY > 500);
+    scheduled = false;
+}
+window.addEventListener('scroll', () => {
+    if (!scheduled) {
+        scheduled = true;
+        requestAnimationFrame(updateNavigation);
+    }
+}, { passive: true });
+updateNavigation();
+backToTop.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
 });
 
-// Back to top button
-const backToTopButton = document.getElementById('backToTop');
+// Use native anchors; only dismiss the mobile menu after selecting a destination.
+navLinks.forEach(link => link.addEventListener('click', () => {
+    const menu = document.querySelector('#navbarNav');
+    if (window.bootstrap && menu.classList.contains('show')) {
+        bootstrap.Collapse.getOrCreateInstance(menu).hide();
+    }
+}));
 
-window.addEventListener('scroll', () => {
-    if (window.scrollY > 300) {
-        backToTopButton.classList.add('active');
+// Attempt audible autoplay; browsers may require an intentional user gesture.
+const music = document.querySelector('#musik');
+const musicButton = document.querySelector('#musicToggle');
+let musicPausedByUser = false;
+function updateMusicButton() {
+    const playing = !music.paused;
+    musicButton.setAttribute('aria-pressed', String(playing));
+    musicButton.setAttribute('aria-label', playing ? 'Jeda musik' : 'Putar musik');
+    musicButton.querySelector('i').className = playing ? 'fas fa-pause' : 'fas fa-play';
+    musicButton.querySelector('span').textContent = playing ? 'Jeda musik' : 'Putar musik';
+}
+function attemptAutoplay() {
+    if (!musicPausedByUser && music.paused) {
+        music.play().catch(updateMusicButton);
+    }
+}
+music.addEventListener('play', updateMusicButton);
+music.addEventListener('pause', updateMusicButton);
+musicButton.addEventListener('click', event => {
+    event.stopPropagation();
+    if (music.paused) {
+        musicPausedByUser = false;
+        music.play().catch(updateMusicButton);
     } else {
-        backToTopButton.classList.remove('active');
+        musicPausedByUser = true;
+        music.pause();
     }
 });
-
-backToTopButton.addEventListener('click', () => {
-    window.scrollTo({
-        top: 0,
-        behavior: 'smooth'
-    });
+document.addEventListener('click', attemptAutoplay);
+document.addEventListener('keydown', event => {
+    if (!['Tab', 'Shift', 'Control', 'Alt', 'Meta'].includes(event.key) && event.target !== musicButton) {
+        attemptAutoplay();
+    }
 });
+attemptAutoplay();
+updateMusicButton();
+
+// Filter documented activities by organizer or in-person format.
+const seminarFilters = [...document.querySelectorAll('.seminar-filter')];
+const seminarColumns = [...document.querySelectorAll('.seminar-column')];
+const seminarCount = document.querySelector('.seminar-count');
+seminarFilters.forEach(button => button.addEventListener('click', () => {
+    const filter = button.dataset.filter;
+    let visibleCount = 0;
+    seminarColumns.forEach(column => {
+        const visible = filter === 'all' || column.dataset.organizer === filter || column.dataset.mode === filter;
+        column.hidden = !visible;
+        if (visible) visibleCount++;
+    });
+    seminarFilters.forEach(option => {
+        const selected = option === button;
+        option.classList.toggle('active', selected);
+        option.setAttribute('aria-pressed', String(selected));
+    });
+    seminarCount.textContent = `${visibleCount} kegiatan`;
+}));
