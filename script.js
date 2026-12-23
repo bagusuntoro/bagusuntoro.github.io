@@ -36,6 +36,8 @@ function updateNavigation() {
         else link.removeAttribute('aria-current');
     });
     backToTop.classList.toggle('active', window.scrollY > 500);
+    const scrollRange = document.documentElement.scrollHeight - window.innerHeight;
+    document.querySelector('.reading-progress span').style.transform = `scaleX(${scrollRange > 0 ? Math.min(1, window.scrollY / scrollRange) : 0})`;
     scheduled = false;
 }
 window.addEventListener('scroll', () => {
@@ -98,6 +100,8 @@ updateMusicButton();
 const seminarFilters = [...document.querySelectorAll('.seminar-filter')];
 const seminarColumns = [...document.querySelectorAll('.seminar-column')];
 const seminarCount = document.querySelector('.seminar-count');
+seminarCount.textContent = `${seminarColumns.length} kegiatan`;
+document.querySelector('.portfolio-index a[href="#papers-seminars"] strong').textContent = String(seminarColumns.length).padStart(2, '0');
 seminarFilters.forEach(button => button.addEventListener('click', () => {
     const filter = button.dataset.filter;
     let visibleCount = 0;
@@ -113,3 +117,31 @@ seminarFilters.forEach(button => button.addEventListener('click', () => {
     });
     seminarCount.textContent = `${visibleCount} kegiatan`;
 }));
+
+// Motion is progressive enhancement; hidden content is never a prerequisite.
+if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const revealObserver = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (!entry.isIntersecting) return;
+            entry.target.classList.add('is-visible');
+            revealObserver.unobserve(entry.target);
+        });
+    }, { threshold: 0.08 });
+    document.querySelectorAll('.section-heading, .about-copy, .project-column, .skill-card').forEach(element => {
+        // Content already in view needs no entrance transition.
+        if (element.getBoundingClientRect().top < window.innerHeight) return;
+        element.classList.add('reveal-ready');
+        revealObserver.observe(element);
+    });
+}
+
+const copyEmail = document.querySelector('.copy-email');
+copyEmail.addEventListener('click', async () => {
+    const feedback = document.querySelector('.copy-feedback');
+    try {
+        await navigator.clipboard.writeText(copyEmail.dataset.email);
+        feedback.textContent = 'Email tersalin';
+    } catch {
+        feedback.textContent = copyEmail.dataset.email;
+    }
+});

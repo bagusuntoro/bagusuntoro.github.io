@@ -16,8 +16,13 @@
   <!-- Google Fonts -->
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
   <link href="style.css" rel="stylesheet"/>
+  <link href="studio.css" rel="stylesheet"/>
  </head>
  <body>
+  <div aria-hidden="true" class="reading-progress">
+   <span>
+   </span>
+  </div>
   <a class="skip-link" href="#main">
    Langsung ke konten
   </a>
@@ -86,14 +91,24 @@
     <div class="container hero-grid">
      <div class="hero-content">
       <p class="eyebrow">
-       <span class="status-dot">
+       <span aria-hidden="true" class="status-dot">
        </span>
-       DEVELOPER · LEADER · EDUCATOR
+       PORTOFOLIO / BAGUS UNTORO
       </p>
       <h1>
-       Bagus Untoro
+       <span class="hero-name">
+        Bagus
+        <span>
+         Untoro
+         <span class="name-period">
+          .
+         </span>
+        </span>
+       </span>
        <span class="hero-role">
-        Software Developer &amp; Tech Educator
+        Software Developer
+        <br/>
+        &amp; Tech Educator
        </span>
       </h1>
       <p class="hero-intro">
@@ -113,13 +128,19 @@
         </span>
        </a>
       </div>
-      <div class="hero-footnote">
+      <div class="hero-bottom">
        <span>
-        BERBASIS DI
+        <span class="tiny-label">
+         LOKASI
+        </span>
+        Sumenep, Indonesia
        </span>
-       <span>
-        Sumenep, Jawa Timur · Indonesia
-       </span>
+       <a aria-label="Baca tentang saya" class="scroll-cue" href="#about">
+        <span aria-hidden="true">
+         ↓
+        </span>
+        Kenali saya
+       </a>
       </div>
      </div>
      <div class="portrait-panel">
@@ -147,6 +168,16 @@
         <i aria-hidden="true" class="fab fa-linkedin-in">
         </i>
        </a>
+      </div>
+      <div class="portrait-note">
+       <span aria-hidden="true">
+        ✳
+       </span>
+       <span>
+        Web, mobile,
+        <br/>
+        dan ruang belajar.
+       </span>
       </div>
      </div>
     </div>
@@ -234,6 +265,24 @@
         ↘
        </span>
       </a>
+      <div class="portfolio-index">
+       <a href="#projects">
+        <strong>
+         06
+        </strong>
+        <span>
+         Proyek pilihan ↗
+        </span>
+       </a>
+       <a href="#papers-seminars">
+        <strong>
+         20
+        </strong>
+        <span>
+         Seminar &amp; pelatihan ↗
+        </span>
+       </a>
+      </div>
      </div>
     </div>
    </section>
@@ -250,24 +299,52 @@
        Beberapa aplikasi yang pernah saya kerjakan.
       </p>
      </div>
-     <div class="row g-4">
+     <div class="project-grid">
       <!-- Project 1 -->
-      <div class="col-md-6 col-lg-4">
-       <div class="project-card">
-        <div class="project-img">
-         <i class="fas fa-vote-yea">
-         </i>
-         <span class="project-number">
-          01 / SELECTED WORK
+      <div class="project-column project-column-1">
+       <article aria-labelledby="project-title-1" class="project-card">
+        <div aria-hidden="true" class="project-img project-art-1">
+         <span class="art-index">
+          01 / PROJECT STUDY
          </span>
-         <span aria-hidden="true" class="project-symbol">
-          ↗
+         <div class="chain-art">
+          <span class="chain-node">
+           <i aria-hidden="true" class="fas fa-user">
+           </i>
+           <small>
+            VOTER
+           </small>
+          </span>
+          <span class="chain-line">
+          </span>
+          <span class="chain-node node-main">
+           <i aria-hidden="true" class="fas fa-check">
+           </i>
+           <small>
+            VOTE
+           </small>
+          </span>
+          <span class="chain-line">
+          </span>
+          <span class="chain-node">
+           <i aria-hidden="true" class="fas fa-cube">
+           </i>
+           <small>
+            BLOCK
+           </small>
+          </span>
+         </div>
+         <div class="art-footnote">
+          IDENTITY → VOTE → INTEGRITY
+         </div>
+         <span class="art-description">
+          ILUSTRASI KONSEP
          </span>
         </div>
         <div class="project-content">
-         <h4>
+         <h3 id="project-title-1">
           E-Voting Blockchain
-         </h4>
+         </h3>
          <p>
           Aplikasi multi-platform voting menggunakan teknologi blockchain untuk integritas voting
          </p>
@@ -282,26 +359,48 @@
            Mobile
           </span>
          </div>
+         <a aria-label="Diskusikan proyek E-Voting Blockchain" class="project-enquiry" href="mailto:untorobagus65@gmail.com?subject=Diskusi%20proyek%201">
+          <span>
+           Diskusikan proyek
+          </span>
+          <span aria-hidden="true">
+           ↗
+          </span>
+         </a>
         </div>
-       </div>
+       </article>
       </div>
       <!-- Project 2 -->
-      <div class="col-md-6 col-lg-4">
-       <div class="project-card">
-        <div class="project-img">
-         <i class="fas fa-shield-alt">
-         </i>
-         <span class="project-number">
-          02 / SELECTED WORK
+      <div class="project-column project-column-2">
+       <article aria-labelledby="project-title-2" class="project-card">
+        <div aria-hidden="true" class="project-img project-art-2">
+         <span class="art-index">
+          02 / PROJECT STUDY
          </span>
-         <span aria-hidden="true" class="project-symbol">
-          ↗
+         <div class="security-art">
+          <div class="security-ring ring-two">
+          </div>
+          <div class="security-ring">
+          </div>
+          <div class="security-core">
+           <i aria-hidden="true" class="fas fa-shield-alt">
+           </i>
+          </div>
+          <span class="orbit-label">
+           SECURITY
+          </span>
+          <span class="orbit-label orbit-label-bottom">
+           MANAGEMENT SYSTEM
+          </span>
+         </div>
+         <span class="art-description">
+          ILUSTRASI KONSEP
          </span>
         </div>
         <div class="project-content">
-         <h4>
+         <h3 id="project-title-2">
           SMS TNI AU
-         </h4>
+         </h3>
          <p>
           Sistem manajemen keamanan untuk Markas Besar TNI Angkatan Udara
          </p>
@@ -316,26 +415,49 @@
            Government
           </span>
          </div>
+         <a aria-label="Diskusikan proyek SMS TNI AU" class="project-enquiry" href="mailto:untorobagus65@gmail.com?subject=Diskusi%20proyek%202">
+          <span>
+           Diskusikan proyek
+          </span>
+          <span aria-hidden="true">
+           ↗
+          </span>
+         </a>
         </div>
-       </div>
+       </article>
       </div>
       <!-- Project 3 -->
-      <div class="col-md-6 col-lg-4">
-       <div class="project-card">
-        <div class="project-img">
-         <i class="fas fa-chart-line">
-         </i>
-         <span class="project-number">
-          03 / SELECTED WORK
+      <div class="project-column project-column-3">
+       <article aria-labelledby="project-title-3" class="project-card">
+        <div aria-hidden="true" class="project-img project-art-3">
+         <span class="art-index">
+          03 / PROJECT STUDY
          </span>
-         <span aria-hidden="true" class="project-symbol">
-          ↗
+         <div class="survey-art">
+          <div class="chart-column" style="--bar:35%">
+          </div>
+          <div class="chart-column" style="--bar:58%">
+          </div>
+          <div class="chart-column" style="--bar:46%">
+          </div>
+          <div class="chart-column" style="--bar:78%">
+          </div>
+          <div class="chart-column" style="--bar:64%">
+          </div>
+          <div class="chart-column" style="--bar:90%">
+          </div>
+          <span class="chart-label">
+           SURVEY / DATA / INSIGHT
+          </span>
+         </div>
+         <span class="art-description">
+          ILUSTRASI KONSEP
          </span>
         </div>
         <div class="project-content">
-         <h4>
+         <h3 id="project-title-3">
           Survey App Disparekraf
-         </h4>
+         </h3>
          <p>
           Aplikasi survei pariwisata untuk DKI Jakarta dengan analisis data real-time
          </p>
@@ -350,26 +472,46 @@
            Government
           </span>
          </div>
+         <a aria-label="Diskusikan proyek Survey App Disparekraf" class="project-enquiry" href="mailto:untorobagus65@gmail.com?subject=Diskusi%20proyek%203">
+          <span>
+           Diskusikan proyek
+          </span>
+          <span aria-hidden="true">
+           ↗
+          </span>
+         </a>
         </div>
-       </div>
+       </article>
       </div>
       <!-- Project 4 -->
-      <div class="col-md-6 col-lg-4">
-       <div class="project-card">
-        <div class="project-img">
-         <i class="fas fa-robot">
-         </i>
-         <span class="project-number">
-          04 / SELECTED WORK
+      <div class="project-column project-column-4">
+       <article aria-labelledby="project-title-4" class="project-card">
+        <div aria-hidden="true" class="project-img project-art-4">
+         <span class="art-index">
+          04 / PROJECT STUDY
          </span>
-         <span aria-hidden="true" class="project-symbol">
-          ↗
+         <div class="bot-art">
+          <span class="bot-spark">
+           ✳
+          </span>
+          <span class="bot-title">
+           Alicorn
+           <span>
+            bot
+           </span>
+          </span>
+          <span class="bot-caption">
+           ARTIFICIAL INTELLIGENCE / FINTECH
+          </span>
+         </div>
+         <span class="art-description">
+          ILUSTRASI KONSEP
          </span>
         </div>
         <div class="project-content">
-         <h4>
+         <h3 id="project-title-4">
           Alicornbot
-         </h4>
+         </h3>
          <p>
           Aplikasi robot trader membership dengan AI untuk prediksi pasar
          </p>
@@ -384,26 +526,55 @@
            Fintech
           </span>
          </div>
+         <a aria-label="Diskusikan proyek Alicornbot" class="project-enquiry" href="mailto:untorobagus65@gmail.com?subject=Diskusi%20proyek%204">
+          <span>
+           Diskusikan proyek
+          </span>
+          <span aria-hidden="true">
+           ↗
+          </span>
+         </a>
         </div>
-       </div>
+       </article>
       </div>
       <!-- Project 5 -->
-      <div class="col-md-6 col-lg-4">
-       <div class="project-card">
-        <div class="project-img">
-         <i class="fas fa-graduation-cap">
-         </i>
-         <span class="project-number">
-          05 / SELECTED WORK
+      <div class="project-column project-column-5">
+       <article aria-labelledby="project-title-5" class="project-card">
+        <div aria-hidden="true" class="project-img project-art-5">
+         <span class="art-index">
+          05 / PROJECT STUDY
          </span>
-         <span aria-hidden="true" class="project-symbol">
-          ↗
+         <div class="book-art">
+          <div class="book-page">
+           <span>
+            Aa.
+           </span>
+           <small>
+            KETONG
+            <br/>
+            BACA
+           </small>
+          </div>
+          <div class="book-page book-right">
+           <span class="book-line">
+           </span>
+           <span class="book-line">
+           </span>
+           <span class="book-line short">
+           </span>
+           <span class="book-flower">
+            ✳
+           </span>
+          </div>
+         </div>
+         <span class="art-description">
+          ILUSTRASI KONSEP
          </span>
         </div>
         <div class="project-content">
-         <h4>
+         <h3 id="project-title-5">
           Ketong Baca
-         </h4>
+         </h3>
          <p>
           Platform pembelajaran berbasis web dan mobile untuk siswa SD-SMA
          </p>
@@ -418,26 +589,53 @@
            Mobile
           </span>
          </div>
+         <a aria-label="Diskusikan proyek Ketong Baca" class="project-enquiry" href="mailto:untorobagus65@gmail.com?subject=Diskusi%20proyek%205">
+          <span>
+           Diskusikan proyek
+          </span>
+          <span aria-hidden="true">
+           ↗
+          </span>
+         </a>
         </div>
-       </div>
+       </article>
       </div>
       <!-- Project 6 -->
-      <div class="col-md-6 col-lg-4">
-       <div class="project-card">
-        <div class="project-img">
-         <i class="fas fa-receipt">
-         </i>
-         <span class="project-number">
-          06 / SELECTED WORK
+      <div class="project-column project-column-6">
+       <article aria-labelledby="project-title-6" class="project-card">
+        <div aria-hidden="true" class="project-img project-art-6">
+         <span class="art-index">
+          06 / PROJECT STUDY
          </span>
-         <span aria-hidden="true" class="project-symbol">
-          ↗
+         <div class="receipt-art">
+          <div class="receipt-paper">
+           <i aria-hidden="true" class="fas fa-check-circle">
+           </i>
+           <strong>
+            Siapp.
+           </strong>
+           <span>
+            BAPENDA JAWA TIMUR
+           </span>
+           <div class="receipt-rule">
+           </div>
+           <div class="receipt-rule receipt-short">
+           </div>
+           <small>
+            MOBILE TAX PAYMENT
+           </small>
+          </div>
+          <span class="receipt-circle">
+          </span>
+         </div>
+         <span class="art-description">
+          ILUSTRASI KONSEP
          </span>
         </div>
         <div class="project-content">
-         <h4>
+         <h3 id="project-title-6">
           Siapp Bapenda
-         </h4>
+         </h3>
          <p>
           Aplikasi mobile pembayaran pajak untuk BAPENDA Jawa Timur
          </p>
@@ -452,8 +650,16 @@
            Government
           </span>
          </div>
+         <a aria-label="Diskusikan proyek Siapp Bapenda" class="project-enquiry" href="mailto:untorobagus65@gmail.com?subject=Diskusi%20proyek%206">
+          <span>
+           Diskusikan proyek
+          </span>
+          <span aria-hidden="true">
+           ↗
+          </span>
+         </a>
         </div>
-       </div>
+       </article>
       </div>
      </div>
     </div>
@@ -850,21 +1056,21 @@
        <div class="timeline-item">
         <div class="timeline-content">
          <span class="timeline-date">
-          2026
+          Oktober–November 2026
           <span class="experience-status">
            Trainer
           </span>
          </span>
          <h4>
-          Fullstack Developer Trainer
+          Web &amp; Full-Stack Developer Trainer
          </h4>
          <h5>
           Jobhun Academy
          </h5>
          <p class="trainer-description">
-          Trainer fullstack developer di Jobhun Academy.
+          Trainer pengembangan web dan full-stack di Jobhun Academy. Pada November 2026, mengisi pelatihan persiapan Ujikom sertifikasi kompetensi BNSP untuk skema Full-Stack Developer, Web Developer, dan Junior Web Developer.
          </p>
-         <button class="text-link experience-documentation" data-bs-target="#jobhunModal" data-bs-toggle="modal" type="button">
+         <button class="text-link experience-documentation" data-bs-target="#jobhunGalleryModal" data-bs-toggle="modal" type="button">
           Lihat dokumentasi pelatihan ↗
          </button>
         </div>
@@ -1036,13 +1242,19 @@
        </h3>
        <div class="certification-container">
         <!-- BNSP Certifications -->
-        <div class="certification-group mb-5">
-         <h5 class="certification-category">
-          <i class="fas fa-award text-warning me-2">
-          </i>
-          BNSP (Badan
+        <details class="credential-group" open="">
+         <summary>
+          <span>
+           BNSP (Badan
                                 Nasional Sertifikasi Profesi)
-         </h5>
+          </span>
+          <span class="credential-count">
+           03
+           <span aria-hidden="true">
+            +
+           </span>
+          </span>
+         </summary>
          <div class="row g-3">
           <div class="col-6">
            <div class="certification-card">
@@ -1087,14 +1299,20 @@
            </div>
           </div>
          </div>
-        </div>
+        </details>
         <!-- Bootcamp Certifications -->
-        <div class="certification-group mb-5">
-         <h5 class="certification-category">
-          <i class="fas fa-laptop-code text-info me-2">
-          </i>
-          Bootcamp
-         </h5>
+        <details class="credential-group">
+         <summary>
+          <span>
+           Bootcamp
+          </span>
+          <span class="credential-count">
+           02
+           <span aria-hidden="true">
+            +
+           </span>
+          </span>
+         </summary>
          <div class="row g-3">
           <div class="col-6">
            <div class="certification-card">
@@ -1131,14 +1349,20 @@
            </div>
           </div>
          </div>
-        </div>
+        </details>
         <!-- Digital Talent Scholarship -->
-        <div class="certification-group mb-5">
-         <h5 class="certification-category">
-          <i class="fas fa-graduation-cap text-success me-2">
-          </i>
-          Digital Talent Scholarship
-         </h5>
+        <details class="credential-group">
+         <summary>
+          <span>
+           Digital Talent Scholarship
+          </span>
+          <span class="credential-count">
+           04
+           <span aria-hidden="true">
+            +
+           </span>
+          </span>
+         </summary>
          <div class="row g-3">
           <div class="col-6">
            <div class="certification-card">
@@ -1197,14 +1421,20 @@
            </div>
           </div>
          </div>
-        </div>
+        </details>
         <!-- Indosat Ooredoo Certifications -->
-        <div class="certification-group mb-5">
-         <h5 class="certification-category">
-          <i class="fas fa-broadcast-tower text-danger me-2">
-          </i>
-          Indosat Ooredoo (IDCAMP)
-         </h5>
+        <details class="credential-group">
+         <summary>
+          <span>
+           Indosat Ooredoo (IDCAMP)
+          </span>
+          <span class="credential-count">
+           03
+           <span aria-hidden="true">
+            +
+           </span>
+          </span>
+         </summary>
          <div class="row g-3">
           <div class="col-6">
            <div class="certification-card">
@@ -1249,14 +1479,20 @@
            </div>
           </div>
          </div>
-        </div>
+        </details>
         <!-- Other Certifications -->
-        <div class="certification-group">
-         <h5 class="certification-category">
-          <i class="fas fa-certificate text-primary me-2">
-          </i>
-          Sertifikasi Lainnya
-         </h5>
+        <details class="credential-group">
+         <summary>
+          <span>
+           Sertifikasi Lainnya
+          </span>
+          <span class="credential-count">
+           06
+           <span aria-hidden="true">
+            +
+           </span>
+          </span>
+         </summary>
          <div class="row g-3">
           <div class="col-6">
            <div class="certification-card">
@@ -1361,7 +1597,7 @@
            </div>
           </div>
          </div>
-        </div>
+        </details>
        </div>
       </div>
       <div class="col-lg-6">
@@ -1480,16 +1716,263 @@
         <button aria-controls="seminar-grid" aria-pressed="false" class="seminar-filter" data-filter="offline" type="button">
          Offline
         </button>
+        <button aria-controls="seminar-grid" aria-pressed="false" class="seminar-filter" data-filter="imsii" type="button">
+         IMSII
+        </button>
+        <button aria-controls="seminar-grid" aria-pressed="false" class="seminar-filter" data-filter="uinsa" type="button">
+         UINSA
+        </button>
+        <button aria-controls="seminar-grid" aria-pressed="false" class="seminar-filter" data-filter="uniba" type="button">
+         Uniba
+        </button>
        </div>
        <p aria-live="polite" class="seminar-count" role="status">
-        15 kegiatan
+        20 kegiatan
        </p>
       </div>
       <div class="row g-4" id="seminar-grid">
+       <!-- Seminar 13 -->
+       <!-- Seminar 12 -->
+       <!-- Seminar 11 -->
+       <!-- Seminar 10 -->
+       <!-- Seminar 9 -->
+       <!-- Seminar 8 -->
+       <!-- Seminar 7 -->
+       <!-- Seminar 6 -->
+       <!-- Seminar 5 -->
+       <!-- Seminar 4 -->
+       <!-- Seminar 3 -->
+       <!-- Seminar 2 -->
+       <!-- Seminar 1 -->
+       <div class="col-md-6 col-lg-3 seminar-column" data-mode="online" data-organizer="dentech">
+        <div class="custom-card seminar-card h-100">
+         <div class="seminar-img-container">
+          <img alt="Poster Backend Engineering Masterclass Dentech, 9 Januari 2027" class="seminar-img" decoding="async" loading="lazy" src="img/dentech/8.png"/>
+          <div class="seminar-overlay">
+           <button class="btn btn-light view-photos" data-bs-target="#seminar16Modal" data-bs-toggle="modal" type="button">
+            Lihat poster ↗
+           </button>
+          </div>
+         </div>
+         <div class="card-body">
+          <span class="upcoming-event">
+           Agenda mendatang
+          </span>
+          <h5 class="card-title">
+           Backend Engineering Masterclass
+          </h5>
+          <div class="seminar-meta">
+           <span class="organizer-tag">
+            Dentech Corporation
+           </span>
+           <span class="format-tag format-online">
+            <i aria-hidden="true" class="fas fa-laptop">
+            </i>
+            Online
+           </span>
+          </div>
+          <div class="d-flex justify-content-between align-items-center">
+           <span class="badge bg-primary">
+            Speaker
+           </span>
+           <small class="text-muted">
+            <time datetime="2027-01-09">
+             9 Januari 2027
+            </time>
+           </small>
+          </div>
+         </div>
+        </div>
+       </div>
+       <div class="col-md-6 col-lg-3 seminar-column" data-mode="online" data-organizer="dentech">
+        <div class="custom-card seminar-card h-100">
+         <div class="seminar-img-container">
+          <img alt="Dokumentasi Behind the Code: Backend Architect, 6 Desember 2026" class="seminar-img" decoding="async" loading="lazy" src="img/dentech/2026-12-06.jpg"/>
+          <div class="seminar-overlay">
+           <button class="btn btn-light view-photos" data-bs-target="#seminar15Modal" data-bs-toggle="modal" type="button">
+            Lihat dokumentasi
+           </button>
+          </div>
+         </div>
+         <div class="card-body">
+          <h5 class="card-title">
+           Behind the Code: Backend Architect
+          </h5>
+          <div class="seminar-meta">
+           <span class="organizer-tag">
+            Dentech Corporation
+           </span>
+           <span class="format-tag format-online">
+            <i aria-hidden="true" class="fas fa-laptop">
+            </i>
+            Online
+           </span>
+          </div>
+          <div class="d-flex justify-content-between align-items-center">
+           <span class="badge bg-primary">
+            Speaker
+           </span>
+           <small class="text-muted">
+            <time datetime="2026-12-06">
+             6 Desember 2026
+            </time>
+           </small>
+          </div>
+         </div>
+        </div>
+       </div>
        <div class="col-md-6 col-lg-3 seminar-column" data-mode="online" data-organizer="jobhun">
         <div class="custom-card seminar-card h-100">
          <div class="seminar-img-container">
-          <img alt="Dokumentasi pelatihan Fullstack Developer di Jobhun Academy" class="seminar-img jobhun-photo" decoding="async" loading="lazy" src="img/jobhun/1.jpeg"/>
+          <img alt="Jobhun Academy — Junior Web Developer Trainer, Persiapan Ujikom BNSP, 28 November 2026" class="seminar-img jobhun-photo" decoding="async" loading="lazy" src="img/jobhun/4.png"/>
+          <div class="seminar-overlay">
+           <button class="btn btn-light view-photos" data-bs-target="#jobhunJuniorNovemberModal" data-bs-toggle="modal" type="button">
+            Lihat Foto ↗
+           </button>
+          </div>
+         </div>
+         <div class="card-body">
+          <h5 class="card-title">
+           Junior Web Developer — Persiapan Ujikom BNSP
+          </h5>
+          <div class="seminar-meta">
+           <span class="organizer-tag">
+            Jobhun Academy
+           </span>
+           <span class="format-tag format-online">
+            <i aria-hidden="true" class="fas fa-laptop">
+            </i>
+            Online
+           </span>
+          </div>
+          <div class="d-flex justify-content-between align-items-center">
+           <span class="badge bg-primary">
+            Trainer
+           </span>
+           <small class="text-muted">
+            <time datetime="2026-11-28">
+             28 November 2026
+            </time>
+           </small>
+          </div>
+         </div>
+        </div>
+       </div>
+       <div class="col-md-6 col-lg-3 seminar-column" data-mode="online" data-organizer="jobhun">
+        <div class="custom-card seminar-card h-100">
+         <div class="seminar-img-container">
+          <img alt="Jobhun Academy — Web Developer Trainer, Persiapan Ujikom BNSP, 25 November 2026" class="seminar-img jobhun-photo" decoding="async" loading="lazy" src="img/jobhun/3.jpeg"/>
+          <div class="seminar-overlay">
+           <button class="btn btn-light view-photos" data-bs-target="#jobhunWebNovemberModal" data-bs-toggle="modal" type="button">
+            Lihat Foto ↗
+           </button>
+          </div>
+         </div>
+         <div class="card-body">
+          <h5 class="card-title">
+           Web Developer — Persiapan Ujikom BNSP
+          </h5>
+          <div class="seminar-meta">
+           <span class="organizer-tag">
+            Jobhun Academy
+           </span>
+           <span class="format-tag format-online">
+            <i aria-hidden="true" class="fas fa-laptop">
+            </i>
+            Online
+           </span>
+          </div>
+          <div class="d-flex justify-content-between align-items-center">
+           <span class="badge bg-primary">
+            Trainer
+           </span>
+           <small class="text-muted">
+            <time datetime="2026-11-25">
+             25 November 2026
+            </time>
+           </small>
+          </div>
+         </div>
+        </div>
+       </div>
+       <div class="col-md-6 col-lg-3 seminar-column" data-mode="online" data-organizer="jobhun">
+        <div class="custom-card seminar-card h-100">
+         <div class="seminar-img-container">
+          <img alt="Jobhun Academy — Full-Stack Developer Trainer, Persiapan Ujikom BNSP, 23 November 2026" class="seminar-img jobhun-photo" decoding="async" loading="lazy" src="img/jobhun/2.jpeg"/>
+          <div class="seminar-overlay">
+           <button class="btn btn-light view-photos" data-bs-target="#jobhunNovemberModal" data-bs-toggle="modal" type="button">
+            Lihat Foto ↗
+           </button>
+          </div>
+         </div>
+         <div class="card-body">
+          <h5 class="card-title">
+           Full-Stack Developer — Persiapan Ujikom BNSP
+          </h5>
+          <div class="seminar-meta">
+           <span class="organizer-tag">
+            Jobhun Academy
+           </span>
+           <span class="format-tag format-online">
+            <i aria-hidden="true" class="fas fa-laptop">
+            </i>
+            Online
+           </span>
+          </div>
+          <div class="d-flex justify-content-between align-items-center">
+           <span class="badge bg-primary">
+            Trainer
+           </span>
+           <small class="text-muted">
+            <time datetime="2026-11-23">
+             23 November 2026
+            </time>
+           </small>
+          </div>
+         </div>
+        </div>
+       </div>
+       <div class="col-md-6 col-lg-3 seminar-column" data-mode="online" data-organizer="engineering-edu">
+        <div class="custom-card seminar-card h-100">
+         <div class="seminar-img-container">
+          <img alt="Dokumentasi seminar Database Architect with MySQL &amp; PHP — Engineering Edu, 15 November 2026" class="seminar-img" decoding="async" loading="lazy" src="img/engineering-edu/dokumentasi_15nove2026.jpeg"/>
+          <div class="seminar-overlay">
+           <button class="btn btn-light view-photos" data-bs-target="#seminar14Modal" data-bs-toggle="modal" type="button">
+            Lihat dokumentasi ↗
+           </button>
+          </div>
+         </div>
+         <div class="card-body">
+          <h5 class="card-title">
+           Seminar Nasional: Database Architect with MySQL &amp; PHP
+          </h5>
+          <div class="seminar-meta">
+           <span class="organizer-tag">
+            Engineering Edu
+           </span>
+           <span class="format-tag format-online">
+            <i aria-hidden="true" class="fas fa-laptop">
+            </i>
+            Online
+           </span>
+          </div>
+          <div class="d-flex justify-content-between align-items-center">
+           <span class="badge bg-primary">
+            Speaker
+           </span>
+           <small class="text-muted">
+            <time datetime="2026-11-15">
+             15 November 2026
+            </time>
+           </small>
+          </div>
+         </div>
+        </div>
+       </div>
+       <div class="col-md-6 col-lg-3 seminar-column" data-mode="online" data-organizer="jobhun">
+        <div class="custom-card seminar-card h-100">
+         <div class="seminar-img-container">
+          <img alt="Dokumentasi Fullstack Developer Training — Jobhun Academy, 20 Oktober 2026" class="seminar-img jobhun-photo" decoding="async" loading="lazy" src="img/jobhun/1.jpeg"/>
           <div class="seminar-overlay">
            <button class="btn btn-light view-photos" data-bs-target="#jobhunModal" data-bs-toggle="modal" type="button">
             <i aria-hidden="true" class="fas fa-images me-2">
@@ -1516,55 +1999,22 @@
            <span class="badge bg-primary">
             Trainer
            </span>
-          </div>
-         </div>
-        </div>
-       </div>
-       <div class="col-md-6 col-lg-3 seminar-column" data-mode="online" data-organizer="engineering-edu">
-        <div class="custom-card seminar-card h-100">
-         <div class="seminar-img-container">
-          <img alt="Poster Seminar Nasional Database Architect with MySQL &amp; PHP, 15 November 2026" class="seminar-img" decoding="async" loading="lazy" src="img/engineering-edu/nov26-15.jpeg"/>
-          <div class="seminar-overlay">
-           <button class="btn btn-light view-photos" data-bs-target="#seminar14Modal" data-bs-toggle="modal" type="button">
-            Lihat poster ↗
-           </button>
-          </div>
-         </div>
-         <div class="card-body">
-          <h5 class="card-title">
-           Seminar Nasional: Database Architect with MySQL &amp; PHP
-          </h5>
-          <div class="seminar-meta">
-           <span class="organizer-tag">
-            Engineering Edu
-           </span>
-           <span class="format-tag format-online">
-            <i aria-hidden="true" class="fas fa-laptop">
-            </i>
-            Online
-           </span>
-          </div>
-          <div class="d-flex justify-content-between align-items-center">
-           <span class="badge bg-primary">
-            Speaker
-           </span>
            <small class="text-muted">
-            2026
+            <time datetime="2026-10-20">
+             20 Oktober 2026
+            </time>
            </small>
           </div>
          </div>
         </div>
        </div>
-       <!-- Seminar 13 -->
        <div class="col-md-6 col-lg-3 seminar-column" data-mode="online" data-organizer="dentech">
         <div class="custom-card seminar-card h-100">
          <div class="seminar-img-container">
           <img alt="Seminar 13" class="seminar-img" decoding="async" loading="lazy" src="img/dentech/6.png"/>
           <div class="seminar-overlay">
            <button class="btn btn-light view-photos" data-bs-target="#seminar13Modal" data-bs-toggle="modal">
-            <i class="fas fa-images me-2">
-            </i>
-            Lihat Foto
+            Lihat dokumentasi
            </button>
           </div>
          </div>
@@ -1587,13 +2037,14 @@
             Speaker
            </span>
            <small class="text-muted">
-            2026
+            <time datetime="2026-08-30">
+             30 Agustus 2026
+            </time>
            </small>
           </div>
          </div>
         </div>
        </div>
-       <!-- Seminar 12 -->
        <div class="col-md-6 col-lg-3 seminar-column" data-mode="online" data-organizer="dentech">
         <div class="custom-card seminar-card h-100">
          <div class="seminar-img-container">
@@ -1625,13 +2076,14 @@
             Speaker
            </span>
            <small class="text-muted">
-            2026
+            <time datetime="2026-08-15">
+             15 Agustus 2026
+            </time>
            </small>
           </div>
          </div>
         </div>
        </div>
-       <!-- Seminar 11 -->
        <div class="col-md-6 col-lg-3 seminar-column" data-mode="online" data-organizer="engineering-edu">
         <div class="custom-card seminar-card h-100">
          <div class="seminar-img-container">
@@ -1664,13 +2116,14 @@
             Speaker
            </span>
            <small class="text-muted">
-            2026
+            <time datetime="2026-05-10">
+             10 Mei 2026
+            </time>
            </small>
           </div>
          </div>
         </div>
        </div>
-       <!-- Seminar 10 -->
        <div class="col-md-6 col-lg-3 seminar-column" data-mode="online" data-organizer="dentech">
         <div class="custom-card seminar-card h-100">
          <div class="seminar-img-container">
@@ -1702,13 +2155,14 @@
             Speaker
            </span>
            <small class="text-muted">
-            2026
+            <time datetime="2026-04-25">
+             25 April 2026
+            </time>
            </small>
           </div>
          </div>
         </div>
        </div>
-       <!-- Seminar 9 -->
        <div class="col-md-6 col-lg-3 seminar-column" data-mode="online" data-organizer="dentech">
         <div class="custom-card seminar-card h-100">
          <div class="seminar-img-container">
@@ -1740,13 +2194,14 @@
             Speaker
            </span>
            <small class="text-muted">
-            2026
+            <time datetime="2026-03-07">
+             7 Maret 2026
+            </time>
            </small>
           </div>
          </div>
         </div>
        </div>
-       <!-- Seminar 8 -->
        <div class="col-md-6 col-lg-3 seminar-column" data-mode="online" data-organizer="engineering-edu">
         <div class="custom-card seminar-card h-100">
          <div class="seminar-img-container">
@@ -1779,13 +2234,14 @@
             Speaker
            </span>
            <small class="text-muted">
-            2026
+            <time datetime="2026-01-17">
+             17 Januari 2026
+            </time>
            </small>
           </div>
          </div>
         </div>
        </div>
-       <!-- Seminar 7 -->
        <div class="col-md-6 col-lg-3 seminar-column" data-mode="online" data-organizer="engineering-edu">
         <div class="custom-card seminar-card h-100">
          <div class="seminar-img-container">
@@ -1817,13 +2273,14 @@
             Speaker
            </span>
            <small class="text-muted">
-            2026
+            <time datetime="2025-11-22">
+             22 November 2025
+            </time>
            </small>
           </div>
          </div>
         </div>
        </div>
-       <!-- Seminar 6 -->
        <div class="col-md-6 col-lg-3 seminar-column" data-mode="online" data-organizer="dentech">
         <div class="custom-card seminar-card h-100">
          <div class="seminar-img-container">
@@ -1856,13 +2313,14 @@
             Speaker
            </span>
            <small class="text-muted">
-            2025
+            <time datetime="2025-10-11">
+             11 Oktober 2025
+            </time>
            </small>
           </div>
          </div>
         </div>
        </div>
-       <!-- Seminar 5 -->
        <div class="col-md-6 col-lg-3 seminar-column" data-mode="offline" data-organizer="uinsa">
         <div class="custom-card seminar-card h-100">
          <div class="seminar-img-container">
@@ -1894,13 +2352,14 @@
             Speaker
            </span>
            <small class="text-muted">
-            2025
+            <time datetime="2025-09-14">
+             14 September 2025
+            </time>
            </small>
           </div>
          </div>
         </div>
        </div>
-       <!-- Seminar 4 -->
        <div class="col-md-6 col-lg-3 seminar-column" data-mode="online" data-organizer="engineering-edu">
         <div class="custom-card seminar-card h-100">
          <div class="seminar-img-container">
@@ -1932,13 +2391,14 @@
             Speaker
            </span>
            <small class="text-muted">
-            2025
+            <time datetime="2025-09-07">
+             7 September 2025
+            </time>
            </small>
           </div>
          </div>
         </div>
        </div>
-       <!-- Seminar 3 -->
        <div class="col-md-6 col-lg-3 seminar-column" data-mode="online" data-organizer="dentech">
         <div class="custom-card seminar-card h-100">
          <div class="seminar-img-container">
@@ -1970,13 +2430,14 @@
             Speaker
            </span>
            <small class="text-muted">
-            2025
+            <time datetime="2025-08-17">
+             17 Agustus 2025
+            </time>
            </small>
           </div>
          </div>
         </div>
        </div>
-       <!-- Seminar 2 -->
        <div class="col-md-6 col-lg-3 seminar-column" data-mode="online" data-organizer="imsii">
         <div class="custom-card seminar-card h-100">
          <div class="seminar-img-container">
@@ -2008,13 +2469,14 @@
             Speaker
            </span>
            <small class="text-muted">
-            2025
+            <time datetime="2025-05-15">
+             15 Mei 2025
+            </time>
            </small>
           </div>
          </div>
         </div>
        </div>
-       <!-- Seminar 1 -->
        <div class="col-md-6 col-lg-3 seminar-column" data-mode="offline" data-organizer="uniba">
         <div class="custom-card seminar-card h-100">
          <div class="seminar-img-container">
@@ -2068,6 +2530,24 @@
       <p>
        Silakan hubungi saya untuk membahas proyek atau undangan mengajar.
       </p>
+      <a class="contact-email" href="mailto:untorobagus65@gmail.com">
+       untorobagus65
+       <span>
+        @gmail.com
+       </span>
+       <span aria-hidden="true" class="contact-arrow">
+        ↗
+       </span>
+      </a>
+      <button class="copy-email" data-email="untorobagus65@gmail.com" type="button">
+       <i aria-hidden="true" class="far fa-copy">
+       </i>
+       <span>
+        Salin email
+       </span>
+      </button>
+      <span aria-live="polite" class="copy-feedback" role="status">
+      </span>
      </div>
      <div class="row justify-content-center">
       <div class="col-lg-8">
@@ -2618,7 +3098,7 @@
       <div class="carousel slide" id="seminar13Carousel">
        <div class="carousel-inner">
         <div class="carousel-item active">
-         <img alt="Seminar 11 Photo 1" class="d-block w-100" decoding="async" loading="lazy" src="img/dentech/2026-08-15.jpeg"/>
+         <img alt="Dokumentasi Integrasi MySQL dan React.js, 30 Agustus 2026" class="d-block w-100" decoding="async" loading="lazy" src="img/dentech/2026-08-30.jpeg"/>
          <div class="carousel-caption d-none d-md-block">
           <p>
            Poster Acara
@@ -2627,6 +3107,13 @@
         </div>
        </div>
       </div>
+      <p class="event-details mt-3">
+       Dokumentasi pelaksanaan:
+       <time datetime="2026-08-30">
+        30 Agustus 2026
+       </time>
+       . Poster awal mencantumkan jadwal 1 Agustus 2026.
+      </p>
      </div>
      <div class="modal-footer">
       <button class="btn btn-secondary" data-bs-dismiss="modal" type="button">
@@ -2648,7 +3135,37 @@
       </button>
      </div>
      <div class="modal-body">
-      <img alt="Poster seminar Engineering Edu, 15 November 2026" class="documentation-image" decoding="async" loading="lazy" src="img/engineering-edu/nov26-15.jpeg"/>
+      <div aria-label="Galeri dokumentasi kegiatan" class="carousel slide activity-gallery" data-bs-interval="false" id="engineeringNovemberGallery" role="region">
+       <div class="carousel-inner">
+        <div class="carousel-item active">
+         <figure class="activity-photo">
+          <img alt="Dokumentasi seminar — 15 November 2026" class="documentation-image" decoding="async" loading="lazy" src="img/engineering-edu/dokumentasi_15nove2026.jpeg"/>
+          <figcaption>
+           Dokumentasi seminar — 15 November 2026
+          </figcaption>
+         </figure>
+        </div>
+        <div class="carousel-item">
+         <figure class="activity-photo">
+          <img alt="Poster Database Architect with MySQL &amp; PHP — Engineering Edu" class="documentation-image" decoding="async" loading="lazy" src="img/engineering-edu/nov26-15.jpeg"/>
+          <figcaption>
+           Poster Database Architect with MySQL &amp; PHP — Engineering Edu
+          </figcaption>
+         </figure>
+        </div>
+       </div>
+       <div class="activity-gallery-controls">
+        <button aria-label="Foto sebelumnya" class="btn btn-outline-secondary btn-sm" data-bs-slide="prev" data-bs-target="#engineeringNovemberGallery" type="button">
+         ← Sebelumnya
+        </button>
+        <span>
+         2 foto
+        </span>
+        <button aria-label="Foto berikutnya" class="btn btn-outline-secondary btn-sm" data-bs-slide="next" data-bs-target="#engineeringNovemberGallery" type="button">
+         Berikutnya →
+        </button>
+       </div>
+      </div>
       <div class="event-details mt-3">
        <p>
         Bagus Untoro — Software Developer | Tech Educator
@@ -2682,13 +3199,282 @@
     <div class="modal-content">
      <div class="modal-header">
       <h5 class="modal-title" id="jobhunModalLabel">
-       Fullstack Developer Trainer — Jobhun Academy
+       Fullstack Developer Training — Jobhun Academy, 20 Oktober 2026
       </h5>
       <button aria-label="Tutup" class="btn-close" data-bs-dismiss="modal" type="button">
       </button>
      </div>
      <div class="modal-body">
-      <img alt="Dokumentasi pelatihan fullstack developer Jobhun Academy" class="documentation-image" decoding="async" loading="lazy" src="img/jobhun/1.jpeg"/>
+      <img alt="Dokumentasi Fullstack Developer Training — Jobhun Academy, 20 Oktober 2026" class="documentation-image" decoding="async" loading="lazy" src="img/jobhun/1.jpeg"/>
+      <p class="event-details mt-3">
+       Bagus Untoro sebagai trainer fullstack developer di Jobhun Academy · 20 Oktober 2026 · Online.
+      </p>
+     </div>
+     <div class="modal-footer">
+      <button class="btn btn-secondary" data-bs-dismiss="modal" type="button">
+       Tutup
+      </button>
+     </div>
+    </div>
+   </div>
+  </div>
+  <div aria-hidden="true" aria-labelledby="jobhunNovemberModalLabel" class="modal fade" id="jobhunNovemberModal" tabindex="-1">
+   <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+     <div class="modal-header">
+      <h5 class="modal-title" id="jobhunNovemberModalLabel">
+       Full-Stack Developer — Persiapan Ujikom BNSP — Jobhun Academy, 23 November 2026
+      </h5>
+      <button aria-label="Tutup" class="btn-close" data-bs-dismiss="modal" type="button">
+      </button>
+     </div>
+     <div class="modal-body">
+      <img alt="Jobhun Academy — Full-Stack Developer Trainer, Persiapan Ujikom BNSP, 23 November 2026" class="documentation-image" decoding="async" loading="lazy" src="img/jobhun/2.jpeg"/>
+      <p class="event-details mt-3">
+       Bagus Untoro sebagai Full-Stack Developer Trainer dalam pelatihan persiapan Uji Kompetensi (Ujikom) untuk sertifikasi kompetensi BNSP, diselenggarakan oleh Jobhun Academy. 23 November 2026 · Online.
+      </p>
+     </div>
+     <div class="modal-footer">
+      <button class="btn btn-secondary" data-bs-dismiss="modal" type="button">
+       Tutup
+      </button>
+     </div>
+    </div>
+   </div>
+  </div>
+  <div aria-hidden="true" aria-labelledby="jobhunGalleryModalLabel" class="modal fade" id="jobhunGalleryModal" tabindex="-1">
+   <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+     <div class="modal-header">
+      <h5 class="modal-title" id="jobhunGalleryModalLabel">
+       Web &amp; Full-Stack Developer Trainer — Jobhun Academy
+      </h5>
+      <button aria-label="Tutup" class="btn-close" data-bs-dismiss="modal" type="button">
+      </button>
+     </div>
+     <div class="modal-body">
+      <div aria-label="Galeri dokumentasi kegiatan" class="carousel slide activity-gallery" data-bs-interval="false" id="jobhunGallery" role="region">
+       <div class="carousel-inner">
+        <div class="carousel-item active">
+         <figure class="activity-photo">
+          <img alt="Jobhun Academy — Fullstack Developer Training, 20 Oktober 2026" class="documentation-image" decoding="async" loading="lazy" src="img/jobhun/1.jpeg"/>
+          <figcaption>
+           Jobhun Academy — Fullstack Developer Training, 20 Oktober 2026
+          </figcaption>
+         </figure>
+        </div>
+        <div class="carousel-item">
+         <figure class="activity-photo">
+          <img alt="Jobhun Academy — Full-Stack Developer Trainer, Persiapan Ujikom BNSP, 23 November 2026" class="documentation-image" decoding="async" loading="lazy" src="img/jobhun/2.jpeg"/>
+          <figcaption>
+           Jobhun Academy — Full-Stack Developer Trainer, Persiapan Ujikom BNSP, 23 November 2026
+          </figcaption>
+         </figure>
+        </div>
+        <div class="carousel-item">
+         <figure class="activity-photo">
+          <img alt="Jobhun Academy — Web Developer Trainer, Persiapan Ujikom BNSP, 25 November 2026" class="documentation-image" decoding="async" loading="lazy" src="img/jobhun/3.jpeg"/>
+          <figcaption>
+           Jobhun Academy — Web Developer Trainer, Persiapan Ujikom BNSP, 25 November 2026
+          </figcaption>
+         </figure>
+        </div>
+        <div class="carousel-item">
+         <figure class="activity-photo">
+          <img alt="Jobhun Academy — Junior Web Developer Trainer, Persiapan Ujikom BNSP, 28 November 2026" class="documentation-image" decoding="async" loading="lazy" src="img/jobhun/4.png"/>
+          <figcaption>
+           Jobhun Academy — Junior Web Developer Trainer, Persiapan Ujikom BNSP, 28 November 2026
+          </figcaption>
+         </figure>
+        </div>
+       </div>
+       <div class="activity-gallery-controls">
+        <button aria-label="Foto sebelumnya" class="btn btn-outline-secondary btn-sm" data-bs-slide="prev" data-bs-target="#jobhunGallery" type="button">
+         ← Sebelumnya
+        </button>
+        <span>
+         4 foto
+        </span>
+        <button aria-label="Foto berikutnya" class="btn btn-outline-secondary btn-sm" data-bs-slide="next" data-bs-target="#jobhunGallery" type="button">
+         Berikutnya →
+        </button>
+       </div>
+      </div>
+     </div>
+     <div class="modal-footer">
+      <button class="btn btn-secondary" data-bs-dismiss="modal" type="button">
+       Tutup
+      </button>
+     </div>
+    </div>
+   </div>
+  </div>
+  <div aria-hidden="true" aria-labelledby="seminar15ModalLabel" class="modal fade" id="seminar15Modal" tabindex="-1">
+   <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+     <div class="modal-header">
+      <h5 class="modal-title" id="seminar15ModalLabel">
+       Behind the Code: Backend Architect
+      </h5>
+      <button aria-label="Tutup" class="btn-close" data-bs-dismiss="modal" type="button">
+      </button>
+     </div>
+     <div class="modal-body">
+      <div aria-label="Galeri dokumentasi kegiatan" class="carousel slide activity-gallery" data-bs-interval="false" id="dentechDecemberGallery" role="region">
+       <div class="carousel-inner">
+        <div class="carousel-item active">
+         <figure class="activity-photo">
+          <img alt="Dokumentasi seminar, 6 Desember 2026" class="documentation-image" decoding="async" loading="lazy" src="img/dentech/2026-12-06.jpg"/>
+          <figcaption>
+           Dokumentasi seminar, 6 Desember 2026
+          </figcaption>
+         </figure>
+        </div>
+        <div class="carousel-item">
+         <figure class="activity-photo">
+          <img alt="Poster Behind the Code: Backend Architect" class="documentation-image" decoding="async" loading="lazy" src="img/dentech/7.png"/>
+          <figcaption>
+           Poster Behind the Code: Backend Architect
+          </figcaption>
+         </figure>
+        </div>
+       </div>
+       <div class="activity-gallery-controls">
+        <button aria-label="Foto sebelumnya" class="btn btn-outline-secondary btn-sm" data-bs-slide="prev" data-bs-target="#dentechDecemberGallery" type="button">
+         ← Sebelumnya
+        </button>
+        <span>
+         2 foto
+        </span>
+        <button aria-label="Foto berikutnya" class="btn btn-outline-secondary btn-sm" data-bs-slide="next" data-bs-target="#dentechDecemberGallery" type="button">
+         Berikutnya →
+        </button>
+       </div>
+      </div>
+      <div class="event-details mt-3">
+       <h6>
+        Optimasi Database &amp; Backend Performance di Dunia Industri
+       </h6>
+       <p>
+        Seminar Nasional Programming oleh Dentech Corporation.
+        <br/>
+        Bagus Untoro — Software Developer | Tech Educator.
+       </p>
+       <p>
+        <time datetime="2026-12-06T08:30:00+07:00">
+         Minggu, 6 Desember 2026 · 08.30 WIB–selesai
+        </time>
+        <br/>
+        Online melalui Zoom dan YouTube.
+       </p>
+       <p>
+        Pendaftaran ditutup
+        <time datetime="2026-12-05T23:59:00+07:00">
+         5 Desember 2026, pukul 23.59 WIB
+        </time>
+        .
+       </p>
+       <p>
+        Topik: database management, query optimization, backend performance, serta backend yang efisien dan scalable untuk kebutuhan industri.
+       </p>
+      </div>
+     </div>
+     <div class="modal-footer">
+      <button class="btn btn-secondary" data-bs-dismiss="modal" type="button">
+       Tutup
+      </button>
+     </div>
+    </div>
+   </div>
+  </div>
+  <div aria-hidden="true" aria-labelledby="jobhunWebNovemberModalLabel" class="modal fade" id="jobhunWebNovemberModal" tabindex="-1">
+   <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+     <div class="modal-header">
+      <h5 class="modal-title" id="jobhunWebNovemberModalLabel">
+       Web Developer — Persiapan Ujikom BNSP — Jobhun Academy, 25 November 2026
+      </h5>
+      <button aria-label="Tutup" class="btn-close" data-bs-dismiss="modal" type="button">
+      </button>
+     </div>
+     <div class="modal-body">
+      <img alt="Jobhun Academy — Web Developer Trainer, Persiapan Ujikom BNSP, 25 November 2026" class="documentation-image" decoding="async" loading="lazy" src="img/jobhun/3.jpeg"/>
+      <p class="event-details mt-3">
+       Bagus Untoro sebagai Web Developer Trainer dalam pelatihan persiapan Uji Kompetensi (Ujikom) untuk sertifikasi kompetensi BNSP, diselenggarakan oleh Jobhun Academy. 25 November 2026 · Online.
+      </p>
+     </div>
+     <div class="modal-footer">
+      <button class="btn btn-secondary" data-bs-dismiss="modal" type="button">
+       Tutup
+      </button>
+     </div>
+    </div>
+   </div>
+  </div>
+  <div aria-hidden="true" aria-labelledby="jobhunJuniorNovemberModalLabel" class="modal fade" id="jobhunJuniorNovemberModal" tabindex="-1">
+   <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+     <div class="modal-header">
+      <h5 class="modal-title" id="jobhunJuniorNovemberModalLabel">
+       Junior Web Developer — Persiapan Ujikom BNSP — Jobhun Academy, 28 November 2026
+      </h5>
+      <button aria-label="Tutup" class="btn-close" data-bs-dismiss="modal" type="button">
+      </button>
+     </div>
+     <div class="modal-body">
+      <img alt="Jobhun Academy — Junior Web Developer Trainer, Persiapan Ujikom BNSP, 28 November 2026" class="documentation-image" decoding="async" loading="lazy" src="img/jobhun/4.png"/>
+      <p class="event-details mt-3">
+       Bagus Untoro sebagai Junior Web Developer Trainer dalam pelatihan persiapan Uji Kompetensi (Ujikom) untuk sertifikasi kompetensi BNSP, diselenggarakan oleh Jobhun Academy. 28 November 2026 · Online.
+      </p>
+     </div>
+     <div class="modal-footer">
+      <button class="btn btn-secondary" data-bs-dismiss="modal" type="button">
+       Tutup
+      </button>
+     </div>
+    </div>
+   </div>
+  </div>
+  <div aria-hidden="true" aria-labelledby="seminar16ModalLabel" class="modal fade" id="seminar16Modal" tabindex="-1">
+   <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+     <div class="modal-header">
+      <h5 class="modal-title" id="seminar16ModalLabel">
+       Backend Engineering Masterclass
+      </h5>
+      <button aria-label="Tutup" class="btn-close" data-bs-dismiss="modal" type="button">
+      </button>
+     </div>
+     <div class="modal-body">
+      <img alt="Poster Backend Engineering Masterclass Dentech, 9 Januari 2027" class="documentation-image" decoding="async" loading="lazy" src="img/dentech/8.png"/>
+      <div class="event-details mt-3">
+       <h6>
+        Optimasi Database &amp; Backend Performance di Dunia Industri
+       </h6>
+       <p>
+        Pemateri: Bagus Untoro · Dentech Corporation
+       </p>
+       <p>
+        <time datetime="2027-01-09T08:30:00+07:00">
+         Sabtu, 9 Januari 2027, pukul 08.30 WIB sampai selesai
+        </time>
+        <br/>
+        Online melalui Zoom dan YouTube Live.
+       </p>
+       <p>
+        Pendaftaran gratis ditutup
+        <time datetime="2027-01-08T23:59:00+07:00">
+         8 Januari 2027, pukul 23.59 WIB
+        </time>
+        .
+       </p>
+       <p>
+        Materi mencakup indexing, query tuning, dan arsitektur caching untuk menangani trafik tinggi.
+       </p>
+       <a class="btn btn-primary btn-sm" href="https://bit.ly/ReDSQL4" rel="noopener noreferrer" target="_blank">
+        Daftar masterclass
+       </a>
+      </div>
      </div>
      <div class="modal-footer">
       <button class="btn btn-secondary" data-bs-dismiss="modal" type="button">
@@ -2711,6 +3497,12 @@
     </p>
     <span>
      © 2026 Bagus Untoro
+    </span>
+   </div>
+   <div aria-hidden="true" class="footer-wordmark">
+    BAGUS UNTORO
+    <span>
+     ↗
     </span>
    </div>
   </footer>
